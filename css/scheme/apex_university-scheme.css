@@ -1,0 +1,19 @@
+/**
+ * @file
+ * APEX University: color declarations of the theme's own CSS (website rule CSS-87).
+ *
+ * Only the scheme's own variables are read here; no color value and no new
+ * color variable (CSS-98). Attached last, as the apex_university/scheme
+ * library.
+ */
+
+/* The line under the header bar: the region's border color at 35%, as in the mockup. */
+.apex-header {
+  border-color: color-mix(in sRGB, var(--r-border) 35%, transparent);
+}
+
+/* Main menu and footer link icons: the region's border color, as in the mockup. */
+.hx-sc-main-menu .apex-menu__icon,
+.apex-footer .apex-menu__icon {
+  color: var(--r-border);
+}

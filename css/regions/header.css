@@ -26,4 +26,13 @@
     margin: 0;
     font-weight: var(--apex-font-bold);
   }
+
+  /* The bar is 88px high with a 1px line under it, as in the mockup (line color: css/scheme/apex_university-scheme.css). */
+  .apex-header__inner {
+    min-block-size: calc(var(--apex-px48) + var(--apex-px32) + var(--apex-px8));
+  }
+
+  .apex-header {
+    border-block-end: var(--apex-border-thin) solid;
+  }
 }

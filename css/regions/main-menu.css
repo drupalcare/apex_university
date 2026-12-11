@@ -22,4 +22,22 @@
   .hx-sc-main-menu .apex-menu__link {
     font-weight: var(--apex-font-semibold);
   }
+
+  /* The current page: its label underlined 3px, 6px below the text, as in the mockup. */
+  .hx-sc-main-menu [aria-current="page"] .apex-menu__url-title,
+  .hx-sc-main-menu :where(.is-active > .apex-menu__link:not([href*="#"])) .apex-menu__url-title {
+    text-decoration-line: underline;
+    text-decoration-thickness: calc(var(--apex-px2) + var(--apex-border-thin));
+    text-underline-offset: var(--apex-px6);
+  }
+
+  /* Links to sections of the home page (/#research and the like) are not the current page. APEX's menu marks them
+     active on the home page; the mockup draws only Home as current, so they keep the normal weight. */
+  :where(.hx-sc-main-menu) .is-active > [href^="/#"] {
+    font-weight: var(--apex-font-semibold);
+  }
+
+  :where(.apex-footer) .is-active > [href^="/#"] {
+    font-weight: var(--apex-font-normal);
+  }
 }
