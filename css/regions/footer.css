@@ -24,6 +24,7 @@
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px10);
+    padding-inline: 0;
   }
 
   .hx-sc-social-links .apex-social__icon {
@@ -40,5 +41,12 @@
 
   .hx-sc-menu-block-nav-on-this-site .apex-menu__link {
     min-block-size: var(--apex-px48);
+  }
+
+  /* Footer columns 1fr, 1.1fr and 1.3fr from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */
+  @media (min-width: 62rem) {
+    .apex-footer__inner.apex-grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1.3fr);
+    }
   }
 }
