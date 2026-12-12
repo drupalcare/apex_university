@@ -18,3 +18,11 @@ scheme:
       css/scheme/apex_university-scheme.css: {}
   dependencies:
     - apex_university/global
+
+# Audience rail above the page (feature UNI-M1), attached by partials/_audience-rail.html.twig.
+audience_rail:
+  css:
+    theme:
+      css/components/audience-rail.css: {}
+  dependencies:
+    - apex_university/global

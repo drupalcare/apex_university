@@ -1,0 +1,19 @@
+{#
+/**
+ * @file
+ * APEX University page: the audience rail above the site header.
+ *
+ * Extends apex_theme's page.html.twig and overrides one block,
+ * chrome_leading: the parent's documented, empty extension point above the
+ * page flow. The rail's variable (apex_university_utility_links) is set on
+ * every page by apex_subtheme_helper's ApexUniversity::preprocessPage().
+ */
+#}
+{% extends '@apex_theme/layout/page.html.twig' %}
+
+{% block chrome_leading %}
+  {{ parent() }}
+  {% if apex_university_utility_links %}
+    {{ include('@apex_university/partials/_audience-rail.html.twig') }}
+  {% endif %}
+{% endblock %}

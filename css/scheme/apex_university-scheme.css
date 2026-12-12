@@ -17,3 +17,18 @@
 .apex-footer .apex-menu__icon {
   color: var(--r-border);
 }
+
+/* Audience rail (css/components/audience-rail.css sets its layout): page text and link colors. */
+.apex-university-rail {
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+.apex-university-rail__link {
+  color: var(--r-link);
+}
+
+.apex-university-rail__link:hover,
+.apex-university-rail__link:focus-visible {
+  color: var(--r-link-hover);
+}
