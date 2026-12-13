@@ -1,3 +1,4 @@
+/* cspell:ignore headrow keyline vvjb */
 /**
  * @file
  * APEX University: color declarations of the theme's own CSS (website rule CSS-87).
@@ -38,4 +39,107 @@
   .hx-sc-main-menu .apex-menu__responsive {
     background-color: var(--r-background);
   }
+}
+
+/* Home page content sections (css/pb/sections.css sets their layout). Each ground is a set of
+   the existing --r-* roles from the scheme's own variables (mockup .g-bur, .g-blue, .g-gold,
+   .g-sky and .g-white). The mockup's pale gold border #e9c77d and the dark button text on
+   the blue and gold grounds are derived from the scheme colors; a nearest match, not the
+   exact hex. The tinted bands (colleges, quote) keep the page ground. */
+:is(.hx-sc-hero-keyline, .hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger), .hx-sc-rows-vvjb-ledger, .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple, .hx-sc-features-two-columns-media-row-reverse) {
+  --r-background: var(--apex-scheme-primary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-secondary) 45%, white);
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-primary);
+}
+
+.hx-sc-features-two-columns-media-row {
+  --r-background: var(--apex-scheme-accent);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: var(--apex-scheme-ink-light);
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: color-mix(in sRGB, var(--apex-scheme-accent) 85%, black);
+}
+
+:is(.hx-sc-features-grid-figures, .hx-sc-features-grid-figures + .hx-sc-prose-simple) {
+  --r-background: var(--apex-scheme-secondary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: var(--apex-scheme-ink-light);
+}
+
+:is(.hx-sc-band-grid + .hx-sc-prose-simple, .hx-sc-features-two-columns-layout:has(.hx-it-content-home-rows-news-2-i1)) {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-accent) 10%, white);
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: color-mix(in sRGB, var(--apex-scheme-accent) 85%, black);
+  --r-link-hover: color-mix(in sRGB, var(--apex-scheme-accent) 85%, black);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-accent) 85%, black);
+  --r-button-background: var(--apex-scheme-primary);
+  --r-button-text: var(--apex-scheme-ink-light);
+}
+
+:is(.hx-sc-features-grid-tasks, .hx-sc-band-three-d-carousel-portfolio, .hx-sc-prose-simple:has(+ .hx-sc-band-grid), .hx-sc-band-grid) {
+  --r-background: var(--apex-scheme-ink-light);
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: var(--apex-scheme-accent);
+  --r-link-hover: var(--apex-scheme-accent);
+  --r-border: var(--apex-scheme-secondary);
+  --r-button-background: var(--apex-scheme-accent);
+  --r-button-text: var(--apex-scheme-ink-light);
+}
+
+:is(.hx-sc-hero-keyline, .hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger), .hx-sc-rows-vvjb-ledger, .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple, .hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-media-row, .hx-sc-features-grid-figures, .hx-sc-features-grid-figures + .hx-sc-prose-simple, .hx-sc-band-grid + .hx-sc-prose-simple, .hx-sc-features-two-columns-layout:has(.hx-it-content-home-rows-news-2-i1), .hx-sc-features-grid-tasks, .hx-sc-band-three-d-carousel-portfolio, .hx-sc-prose-simple:has(+ .hx-sc-band-grid), .hx-sc-band-grid) {
+  --pb-tx: var(--r-text);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side),
+.hx-sc-tabs-image-side,
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-graduate-i1) {
+  --pb-tx: var(--r-text);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+/* The headings take the heading role; the hero's picture window gets the border-color ring. */
+:is(.hx-sc-hero-keyline, .hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-layout) :is(h1, h2, h3, .pb-content__title) {
+  color: var(--r-heading);
+}
+
+.hx-sc-hero-keyline .pb-u-image-full img {
+  box-shadow:
+    0 0 0 12px var(--r-background),
+    0 0 0 15px var(--r-border);
+}
+
+.hx-sc-hero-keyline .pb-content__kicker {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-features-two-columns-media-row dl,
+.hx-sc-features-two-columns-media-row-reverse dl {
+  border-color: var(--r-border);
+}
+
+/* The 5px rule under each heading row (.headrow): the style and width are in css/pb/sections.css. */
+.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side) .pb-content__full,
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger) .pb-content__full,
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid) .pb-content__full,
+.hx-sc-band-grid + .hx-sc-prose-simple .pb-content__full {
+  border-block-end-color: var(--r-heading);
 }

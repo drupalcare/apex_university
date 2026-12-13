@@ -1,0 +1,268 @@
+/* cspell:ignore headrow keyline vvjb */
+/**
+ * @file
+ * APEX University: the home page content sections, layout and type only (sections round 1).
+ *
+ * Source: mockups/view/university/v001/home.html, its .y, .headrow, .tasks, .figs, .quote and
+ * .gaz rules, the "parts" block that restyles each Paragraphs Bundles pattern, and the @media
+ * blocks (1199, 899, 699 and 61.99875rem).
+ * Colors are in css/scheme/apex_university-scheme.css (CSS-87, CSS-98).
+ * Outside any cascade layer because Paragraphs Bundles' own CSS is outside any layer and resets
+ * links and buttons inside `.paragraphs-bundles` with `all: unset`
+ * (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99). CSS-88 exception for css/pb/:
+ * where a rule beats a PB or APEX pattern rule, its selector is made of that rule's classes
+ * plus the hx-sc class. Headings are sized by setting the variables the pattern CSS reads
+ * (--apex-text-xl and --apex-text-2xl, apex_patterns css/pb-sl-base.css:141 and :148).
+ * The mockup's clamp() lengths have no token in apex_theme, so they are kept.
+ * Not here (PB settings or content): hero height (pb-hero--h600), tab and column counts,
+ * the figures per row, the news layout (lead story beside three briefs).
+ */
+
+/* Band rhythm: padding-block clamp(3rem, 6vw, 5.5rem) (.y), the page gutter inside the band. */
+.paragraphs-bundles.pb-sl.hx-sc-tabs-image-side,
+.paragraphs-bundles.pb-sl.hx-sc-features-two-columns-media-row,
+.paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout,
+.paragraphs-bundles.pb-sl.hx-sc-features-two-columns-media-row-reverse,
+.paragraphs-bundles.pb-sl.hx-sc-features-grid-figures,
+.paragraphs-bundles.pb-sl + .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-media-row,
+.paragraphs-bundles.pb-sl + .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout,
+.paragraphs-bundles.pb-sl + .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-media-row-reverse,
+.paragraphs-bundles.pb-sl + .paragraphs-bundles.pb-sl.hx-sc-features-grid-figures {
+  padding-block: clamp(3rem, 6vw, 5.5rem);
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+/* The tabs and the news columns sit under their own heading paragraph, so they take no top padding. */
+.paragraphs-bundles.pb-sl.hx-sc-tabs-image-side,
+.paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout:has(.hx-it-content-home-rows-news-2-i1),
+.paragraphs-bundles.pb-sl + .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout:has(.hx-it-content-home-rows-news-2-i1) {
+  padding-block-start: 0;
+}
+
+.hx-sc-features-grid-tasks,
+.hx-sc-band-three-d-carousel-portfolio,
+.hx-sc-band-grid {
+  padding-block: clamp(3rem, 6vw, 5.5rem);
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.hx-sc-features-grid-tasks {
+  padding-block: 0;
+}
+
+.hx-sc-band-grid {
+  padding-block-start: 0;
+}
+
+/* The heading paragraphs: a band top, the heading, then a 5px rule (.headrow). */
+.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side),
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger),
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+.hx-sc-band-grid + .hx-sc-prose-simple {
+  padding-block: clamp(3rem, 6vw, 5.5rem) 1.3rem;
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side) .pb-content__full,
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger) .pb-content__full,
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid) .pb-content__full,
+.hx-sc-band-grid + .hx-sc-prose-simple .pb-content__full {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  padding-block-end: 1.3rem;
+  border-block-end-width: 5px;
+  border-block-end-style: solid;
+  gap: 0.8rem 3rem;
+}
+
+.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side) h2,
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger) h2,
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid) h2,
+.hx-sc-band-grid + .hx-sc-prose-simple h2 {
+  margin: 0;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side) p,
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger) p,
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid) p,
+.hx-sc-band-grid + .hx-sc-prose-simple p {
+  max-inline-size: 40rem;
+  margin: 0;
+}
+
+/* The two heading rows that sit above the ledger and the cost cards: the band's end padding. */
+.hx-sc-rows-vvjb-ledger {
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple {
+  padding-block: 1rem clamp(3rem, 6vw, 5.5rem);
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+/* The figures source line (.src). */
+.hx-sc-features-grid-figures + .hx-sc-prose-simple {
+  padding-block: 0 clamp(3rem, 6vw, 5.5rem);
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+  font-size: 1rem;
+}
+
+/* Section headings: the mockup's h2 size inside the pattern sections (pb-sl-base.css:141 and :148). */
+.paragraphs-bundles.pb-sl.hx-sc-features-two-columns-media-row,
+.paragraphs-bundles.pb-sl.hx-sc-features-two-columns-media-row-reverse,
+.paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout {
+  --apex-text-xl: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+  --apex-text-2xl: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+}
+
+.hx-sc-band-three-d-carousel-portfolio {
+  --apex-text-xl: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+  --apex-text-2xl: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+
+  /* The section title is a direct h2 of .pb-content__full (no pb-sl class, so pb-sl-base.css:141 does not reach it): only apex_theme css/typography/apex-typography-base.css:166-167 sizes it. */
+  --apex-h2-font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+}
+
+/* Heading color: PB makes every heading inherit the section text color (paragraphs_bundles css/paragraphs-bundles-custom.css:119-121, 0,2,0); the mockup's h2 use the heading role. Main content only, so the footer block keeps its own. */
+.hx-pg-home main .paragraphs-bundles .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
+
+/* Tasks: the heading is 1.4rem (22.4px in the mockup at every width; the theme root shrinks on phones, so max() keeps 22.4px, measured by the lead 2026-12-12), four across with a hairline between; phone: one column. */
+.hx-sc-features-grid-tasks {
+  --apex-text-xl: max(1.4rem, 22.4px);
+  --apex-text-2xl: max(1.4rem, 22.4px);
+
+  /* The card title reads --apex-text-lg (apex_patterns css/pb-sl-base.css:618-623, nested, outside any layer). */
+  --apex-text-lg: max(1.4rem, 22.4px);
+}
+
+/* The card padding sits on .pb-icon__inner (pb-sl-grid.css:21, a :where() rule); the selector names the same PB classes. */
+.paragraphs-bundles.pb-sl-grid--tasks.hx-sc-features-grid-tasks .pb-icon__inner {
+  padding: 2rem 1.5rem 2.1rem;
+}
+
+.paragraphs-bundles.pb-sl-grid--tasks.hx-sc-features-grid-tasks .pb-grid__wrapper > .pb-icon:first-child .pb-icon__inner {
+  padding-inline-start: 0;
+}
+
+/* Figures: 40px numbers; six across, three below 1200px, two below 700px. */
+.hx-sc-features-grid-figures {
+  --apex-text-4xl: clamp(1.8rem, 1rem + 1.7vw, 2.5rem);
+}
+
+.paragraphs-bundles.pb-grid.hx-sc-features-grid-figures .pb-grid__wrapper.col-3 {
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0 clamp(1rem, 2vw, 2rem);
+}
+
+@media (max-width: 1199px) {
+  .paragraphs-bundles.pb-grid.hx-sc-features-grid-figures .pb-grid__wrapper.col-3 {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 2rem;
+  }
+}
+
+@media (max-width: 699px) {
+  .paragraphs-bundles.pb-grid.hx-sc-features-grid-figures .pb-grid__wrapper.col-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Media rows: the title above the words, the words at 1.25rem (the mockup's #main .pb-sl-two-col rules). */
+.paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row :is(p, li),
+.paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row-reverse :is(p, li) {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row dl,
+.paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row-reverse dl {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block: 1.6rem;
+  padding-block: 1.2rem;
+  border-block: 1px solid;
+}
+
+@media (min-width: 62rem) {
+  .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row .pb-two-columns--l6-l6,
+  .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row-reverse .pb-two-columns--l6-l6 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(2rem, 4.5vw, 4.5rem);
+  }
+
+  .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row-reverse .pb-svg img {
+    aspect-ratio: 8 / 5;
+    object-fit: cover;
+  }
+
+  .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row-reverse .field--name-pb-content-body p {
+    font-size: 1.4rem;
+  }
+}
+
+/* Hero (paragraphs_bundles_patterns hero_bundle/keyline/pb-pattern-hero-keyline.css:88, :84, :101; the hx-sc class adds one class to beat them): larger type, the kicker at 1rem, the lede at 1.25rem. */
+.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline.hx-sc-hero-keyline .pb-content__title {
+  font-size: clamp(2.3rem, 1.1rem + 3.9vw, 4.4rem);
+  font-weight: 750;
+}
+
+.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner .pb-content__kicker {
+  font-size: 1rem;
+}
+
+.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner p {
+  font-size: 1.25rem;
+}
+
+@media (min-width: 62rem) {
+  .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline.hx-sc-hero-keyline .pb-content__title {
+    font-size: clamp(2.3rem, 1.1rem + 4.6vw, 5.4rem);
+  }
+
+  .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner p {
+    font-size: 1.6rem;
+  }
+}
+
+/* The picture sits in a U window: square top, round bottom, a 12px ring (colors in the scheme file). */
+.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline.hx-sc-hero-keyline .pb-u-image-full img {
+  border-radius: 0 0 999px 999px;
+}
+
+/* Tabs (the mockup's .pb-sl-tabs--image rules): panel text 1.125rem, rows fill the column on desktop. */
+.paragraphs-bundles.pb-sl-tabs--image .pb-tabs__panel .pb-simple {
+  margin-block-start: 1.4rem;
+}
+
+@media (min-width: 62rem) {
+  .paragraphs-bundles.pb-sl-tabs--image .pb-tabs__tablist {
+    align-self: stretch;
+  }
+}
+
+/* Quote band: the mockup's words are Bitter 500 at 1.45 to 2.45rem; the heading font stands in for Bitter. */
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-graduate-i1) {
+  font-family: var(--apex-font-heading, inherit);
+}
+
+/* Phone (mockup 699px): the quote stacks, the buttons fill the row. */
+@media (max-width: 699px) {
+  .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row-reverse .field--name-pb-content-link a {
+    inline-size: 100%;
+    justify-content: center;
+  }
+}
