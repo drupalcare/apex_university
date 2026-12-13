@@ -39,7 +39,13 @@
     gap: 0 var(--apex-px24);
   }
 
+  /* Padding set on the menu itself (apex-menu-variables.css:46) so the line is 48px, not 50px. */
+  :is(.hx-sc-menu-block-nav-on-this-site, .hx-sc-menu-block-nav-on-this-site .apex-menu) {
+    --apex-menu-padding-block: var(--apex-px8);
+  }
+
   .hx-sc-menu-block-nav-on-this-site .apex-menu__link {
+    align-items: center;
     min-block-size: var(--apex-px48);
   }
 

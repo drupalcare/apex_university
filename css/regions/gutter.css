@@ -1,0 +1,16 @@
+/**
+ * @file
+ * APEX University: the side gutter of every region, fluid as in the mockup.
+ *
+ * Source: the approved mockup, mockups/view/university/v001/home.html (.wrap:
+ * padding-inline clamp(1.25rem, 4vw, 4rem), line 67). Verdict (CSS-10): SUB; APEX's
+ * region padding setting is one fixed value or a fluid scale, not this one. This sets the
+ * variable APEX's regions read (--apex-region-padding-inline, apex_theme/css/base/apex-tokens.css:191),
+ * inside the page only (.apex-page). 4rem has no --apex-px token, so it is twice --apex-px32.
+ */
+
+@layer apex.subtheme {
+  .apex-page {
+    --apex-region-padding-inline: clamp(var(--apex-px20), 4vw, calc(var(--apex-px32) * 2));
+  }
+}

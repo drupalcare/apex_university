@@ -8,23 +8,27 @@
  */
 
 @layer apex.subtheme {
-  /* 24px between labels: 8px gap plus APEX's own 8px label padding on each side (mockup 26px), as in the mockup. */
-  .hx-sc-main-menu {
+  /* About 22px between labels: 6px gap plus APEX's own label padding on each side (mockup 21.6px); links 48px high
+     (padding-block set on the menu itself, where apex_menu declares it: apex-menu-variables.css:46). */
+  :is(.hx-sc-main-menu, .hx-sc-main-menu .apex-menu) {
     --apex-menu-toggler-size: var(--apex-px24);
     --apex-menu-toggler-icon-size: var(--apex-px16);
+    --apex-menu-padding-block: var(--apex-px8);
   }
 
   .hx-sc-main-menu .apex-menu__menubar {
-    gap: var(--apex-px8);
+    gap: var(--apex-px6);
   }
 
   /* Semibold labels, as in the mockup. */
   .hx-sc-main-menu .apex-menu__link {
+    align-items: center;
+    min-block-size: var(--apex-px48);
     font-weight: var(--apex-font-semibold);
   }
 
   /* The current page: its label underlined 3px, 6px below the text, as in the mockup. */
-  .hx-sc-main-menu [aria-current="page"] .apex-menu__url-title,
+  .hx-sc-main-menu :where([aria-current="page"]:not([href*="#"])) .apex-menu__url-title,
   .hx-sc-main-menu :where(.is-active > .apex-menu__link:not([href*="#"])) .apex-menu__url-title {
     text-decoration-line: underline;
     text-decoration-thickness: calc(var(--apex-px2) + var(--apex-border-thin));
@@ -39,5 +43,43 @@
 
   :where(.apex-footer) .is-active > [href^="/#"] {
     font-weight: var(--apex-font-normal);
+  }
+
+  /* Footer links are all normal weight in the mockup, the current page included. */
+  :where(.apex-footer) [aria-current="page"],
+  :where(.apex-footer) [aria-current="page"] .apex-menu__url-title {
+    font-weight: var(--apex-font-normal);
+  }
+
+  /* Below the fold (APEX's 1200 menu breakpoint) the menu button stays in the header row, as in the mockup (95px
+   * "Menu"); the open list drops under the header at full width. APEX puts the whole
+   * nav on its own row (apex_menu breakpoints/standard/apex-menu-standard-1200.css:138) and stretches the button
+   * (apex_theme css/base/apex-svg-toggle.css:21). */
+  @media (max-width: 74.9988rem) {
+    .apex-header__inner {
+      position: relative;
+      z-index: var(--apex-z-dropdown);
+    }
+
+    .apex-header__inner > .hx-sc-main-menu {
+      position: static;
+      inline-size: auto;
+    }
+
+    .hx-sc-main-menu .apex-menu__inner {
+      position: static;
+    }
+
+    .hx-sc-main-menu .apex-menu__mobile,
+    .hx-sc-main-menu .mobile-menubar-toggler-button {
+      inline-size: auto;
+    }
+
+    .hx-sc-main-menu .apex-menu__responsive {
+      position: absolute;
+      inset-block-start: 100%;
+      inset-inline: 0;
+      z-index: var(--apex-menu-z-base);
+    }
   }
 }

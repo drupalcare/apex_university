@@ -7,6 +7,16 @@
  */
 
 @layer apex.subtheme {
+  /* Links 44px high, as in the mockup (padding set on the menu itself: apex-menu-variables.css:46). */
+  :is(.hx-sc-menu-block-footer-menu, .hx-sc-menu-block-footer-menu .apex-menu) {
+    --apex-menu-padding-block: var(--apex-px8);
+  }
+
+  .hx-sc-menu-block-footer-menu .apex-menu__link {
+    align-items: center;
+    min-block-size: calc(var(--apex-px48) - var(--apex-px4));
+  }
+
   /* One row from the left, 24px between links, as in the mockup. */
   .hx-sc-menu-block-footer-menu .apex-menu__menubar {
     justify-content: space-between;
