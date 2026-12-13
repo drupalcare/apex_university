@@ -1,6 +1,6 @@
 name: 'APEX University'
 type: theme
-description: 'Sub-theme of APEX Theme for universities and colleges.'
+description: 'Sub-theme of APEX Theme for universities and colleges. <a href="https://docs.flashwebcenter.com/apex-university">Documentation</a>, <a href="https://university.flashwebcenter.com">Live demo</a>'
 package: APEX
 base theme: apex_theme
 core_version_requirement: ^11.3 || ^12

@@ -46,5 +46,11 @@
     .hx-sc-site-logo .apex-branding__wrapper {
       gap: var(--apex-px10);
     }
+
+    /* The bar is 76px high with 0.9rem above and below (mockup .bar at max-width 699px: min-height 76px, padding-block .9rem). */
+    .apex-header__inner {
+      padding-block: 0.9rem;
+      min-block-size: calc(var(--apex-px48) + var(--apex-px24) + var(--apex-px4));
+    }
   }
 }

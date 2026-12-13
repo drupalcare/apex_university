@@ -7,19 +7,62 @@
  */
 
 @layer apex.subtheme {
-  /* Links 44px high, as in the mockup (padding set on the menu itself: apex-menu-variables.css:46). */
+  /* The row has 0.7rem above and below its links and a 1px line on top (mockup .low, .low ul; line color: css/scheme/apex_university-scheme.css). */
+  .apex-nav-footer__inner {
+    padding-block: 0.7rem;
+  }
+
+  .apex-nav-footer {
+    border-block-start: var(--apex-border-thin) solid;
+  }
+
+  /* Links at least 44px high with no padding, so a wrapped label is two 28px lines, as in the mockup (padding set on the menu itself: apex-menu-variables.css:46). */
   :is(.hx-sc-menu-block-footer-menu, .hx-sc-menu-block-footer-menu .apex-menu) {
-    --apex-menu-padding-block: var(--apex-px8);
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+  }
+
+  /* Icons 23px (1.25em at 18px) with 8px before the label, as in the mockup. Each icon carries its own inline 16px width
+   * from the menu link, so the box is sized here. */
+  .hx-sc-menu-block-footer-menu .apex-menu__icon {
+    inline-size: 1.25em;
+    block-size: 1.25em;
+    margin-inline-end: var(--apex-px8);
   }
 
   .hx-sc-menu-block-footer-menu .apex-menu__link {
     align-items: center;
+    font-weight: var(--apex-font-normal);
     min-block-size: calc(var(--apex-px48) - var(--apex-px4));
+    line-height: 1.55;
   }
 
   /* One row from the left, 24px between links, as in the mockup. */
   .hx-sc-menu-block-footer-menu .apex-menu__menubar {
     justify-content: space-between;
     gap: 0 var(--apex-px24);
+  }
+
+  /* The copyright line: 1rem text, 1rem above and below (mockup .copy: padding-block 1rem, font-size 1rem). */
+  .apex-copyright__inner {
+    padding-block: var(--apex-px16);
+  }
+
+  .apex-copyright .apex-copyright-block {
+    font-size: 1rem;
+  }
+
+  /* Under 700px two columns, 1rem between (mockup .low ul at max-width 699px). */
+  @media (max-width: 43.6875rem) {
+    .hx-sc-menu-block-footer-menu .apex-menu__menubar {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 var(--apex-px16);
+    }
+
+    /* A long label wraps inside its column, as in the mockup ("Terms and conditions" takes two lines at 390px). */
+    .hx-sc-menu-block-footer-menu .apex-menu__link {
+      white-space: normal;
+    }
   }
 }

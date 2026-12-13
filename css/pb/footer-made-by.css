@@ -26,3 +26,31 @@
   display: inline-flex;
   vertical-align: middle;
 }
+
+/* The credit text is 16px on a 1.55 line, as in the mockup (its legal line). */
+.hx-sc-footer-block-block-socialicons-text .field p,
+.hx-sc-footer-block-block-socialicons-text .field p a {
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+/* Social icons: a 46px square with a 1px line and a 23px logo in the middle, as in the mockup (.soc a: 46px, 1px border).
+ * Set outside any layer because APEX's outline ring and its 55% logo are
+ * (apex_social css/features/apex-social-fill-outline.css:18-28); the ring is on the icon, so the icon is the square. */
+.hx-sc-social-links .apex-social--fill-outline .apex-social__icon {
+  inline-size: calc(var(--apex-px48) - var(--apex-px2));
+  block-size: calc(var(--apex-px48) - var(--apex-px2));
+  border-width: var(--apex-border-thin);
+}
+
+.hx-sc-social-links .apex-social--fill-outline .apex-social__icon svg {
+  inline-size: 50%;
+  block-size: 50%;
+}
+
+/* The link icons in the credit are 18px, as in the mockup. */
+.hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon .pb-svg,
+.hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon .pb-svg svg {
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+}

@@ -19,6 +19,11 @@
   color: var(--r-border);
 }
 
+/* The line above the footer menu row: the region's border color at 45%, as in the mockup (.low). */
+.apex-nav-footer {
+  border-color: color-mix(in sRGB, var(--r-border) 45%, transparent);
+}
+
 /* Audience rail (css/components/audience-rail.css sets its layout): page text and link colors. */
 .apex-university-rail {
   color: var(--r-text);
@@ -43,16 +48,16 @@
 
 /* Home page content sections (css/pb/sections.css sets their layout). Each ground is a set of
    the existing --r-* roles from the scheme's own variables (mockup .g-bur, .g-blue, .g-gold,
-   .g-sky and .g-white). The mockup's pale gold border #e9c77d and the dark button text on
-   the blue and gold grounds are derived from the scheme colors; a nearest match, not the
-   exact hex. The tinted bands (colleges, quote) keep the page ground. */
+   .g-sky and .g-white). Where the mockup uses a hex the scheme seeds do not give, that exact
+   hex is set as the role: #e9c77d border, #0d547d and #5e4c22 button text, #e6f0f6 sky,
+   #f9f9f9 tint (the colleges and quote bands). */
 :is(.hx-sc-hero-keyline, .hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger), .hx-sc-rows-vvjb-ledger, .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple, .hx-sc-features-two-columns-media-row-reverse) {
   --r-background: var(--apex-scheme-primary);
   --r-text: var(--apex-scheme-ink-light);
   --r-heading: var(--apex-scheme-ink-light);
   --r-link: var(--apex-scheme-ink-light);
   --r-link-hover: var(--apex-scheme-ink-light);
-  --r-border: color-mix(in sRGB, var(--apex-scheme-secondary) 45%, white);
+  --r-border: #e9c77d;
   --r-button-background: var(--apex-scheme-ink-light);
   --r-button-text: var(--apex-scheme-primary);
 }
@@ -65,10 +70,11 @@
   --r-link-hover: var(--apex-scheme-ink-light);
   --r-border: var(--apex-scheme-ink-light);
   --r-button-background: var(--apex-scheme-ink-light);
-  --r-button-text: color-mix(in sRGB, var(--apex-scheme-accent) 85%, black);
+  --r-button-text: #0d547d;
 }
 
 :is(.hx-sc-features-grid-figures, .hx-sc-features-grid-figures + .hx-sc-prose-simple) {
+  --r-button-text: #5e4c22;
   --r-background: var(--apex-scheme-secondary);
   --r-text: var(--apex-scheme-ink-light);
   --r-heading: var(--apex-scheme-ink-light);
@@ -78,14 +84,19 @@
 }
 
 :is(.hx-sc-band-grid + .hx-sc-prose-simple, .hx-sc-features-two-columns-layout:has(.hx-it-content-home-rows-news-2-i1)) {
-  --r-background: color-mix(in sRGB, var(--apex-scheme-accent) 10%, white);
+  --r-background: #e6f0f6;
   --r-text: var(--apex-scheme-ink-dark);
   --r-heading: var(--apex-scheme-primary);
-  --r-link: color-mix(in sRGB, var(--apex-scheme-accent) 85%, black);
-  --r-link-hover: color-mix(in sRGB, var(--apex-scheme-accent) 85%, black);
-  --r-border: color-mix(in sRGB, var(--apex-scheme-accent) 85%, black);
+  --r-link: #0d547d;
+  --r-link-hover: #0d547d;
+  --r-border: #0d547d;
   --r-button-background: var(--apex-scheme-primary);
   --r-button-text: var(--apex-scheme-ink-light);
+}
+
+/* The tinted bands (mockup .g-tint, #f9f9f9): colleges heading row, the tabs and the quote. */
+:is(.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side), .hx-sc-tabs-image-side, .hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-graduate-i1)) {
+  --r-background: #f9f9f9;
 }
 
 :is(.hx-sc-features-grid-tasks, .hx-sc-band-three-d-carousel-portfolio, .hx-sc-prose-simple:has(+ .hx-sc-band-grid), .hx-sc-band-grid) {
