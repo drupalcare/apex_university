@@ -1,0 +1,56 @@
+/**
+ * @file
+ * APEX University: the page heading (h1) of inner pages built from Paragraphs Bundles sections, drawn as in the mockup.
+ *
+ * Source: the approved mockup, mockups/view/university/v001: the Mist hero heads (`#main .pb-pattern--hero-mist .pb-content__title`: 2.2rem to
+ * 3.2rem, weight 750), the help desk head (`#main .pb-sl-three-col--desk h1`: 2.3rem to 4.4rem, 750, a 5px rule
+ * under it), the news list head (`#main .pb-sl-listing--gazette h1`: 2.3rem to 5.4rem, 750), the lede, essay and
+ * caption heads (`#main .pb-sl-text--lede h1`, `.pb-sl-text--essay h1`, `.pb-sl-hero--caption h1`) and the system pages' `.sys h1.sys__title`
+ * (2.1rem to 3.2rem, 1.1 line, the same on all 12 sites).
+ * Outside any cascade layer: apex_patterns sets these titles outside any layer (css/pb-sl-base.css at 0,3,0, the hero
+ * pattern files), so a
+ * layered rule loses (measured 2026-12-13). Each selector names `.paragraphs-bundles` and the pattern's class (CSS-88
+ * exception for css/pb/).
+ */
+
+/* Mist hero heads (about this design, contact, dates, how to apply). */
+.apex-main .paragraphs-bundles.pb-hero.hx-sc-hero-mist .pb-hero__text-inner h1.pb-content__title.pb-content__title {
+  font-size: clamp(2.2rem, 1.2rem + 2.2vw, 3.2rem);
+  font-weight: 750;
+}
+
+/* Help desk head (three columns). */
+.apex-main .paragraphs-bundles.pb-sl.hx-sc-features-three-columns-desk h1.pb-content__title.pb-content__title {
+  border-block-end: 5px solid var(--apex-scheme-heading, currentcolor);
+  font-size: clamp(2.3rem, 1.1rem + 3.9vw, 4.4rem);
+  font-weight: 750;
+}
+
+/* News list head (gazette listing). */
+.apex-main .paragraphs-bundles.hx-sc-rows-views-gazette h1.pb-content__title {
+  font-size: clamp(2.3rem, 1.1rem + 4.6vw, 5.4rem);
+  font-weight: 750;
+  line-height: 1;
+}
+
+/* Lede heads (event detail, where the heading sits in the text field): `#main .pb-sl-text--lede h1`. */
+.paragraphs-bundles.pb-sl.hx-sc-intro-simple-lede :is(h1.pb-content__title, .field--name-pb-content-body h1) {
+  font-size: clamp(2.3rem, 1.1rem + 3.9vw, 4.4rem);
+}
+
+/* Article heads (Essay pattern placed in the hero region): `#main .pb-sl-text--essay h1`, weight 750. */
+.paragraphs-bundles.pb-sl.pb-sl-text--essay h1.pb-content__title {
+  font-weight: 750;
+}
+
+/* Research centre head (Caption pattern): `#main .pb-sl-hero--caption h1.pb-content__title`. */
+.apex-main .paragraphs-bundles.pb-sl-hero.hx-sc-hero-caption .pb-hero__text-inner h1.pb-content__title.pb-content__title {
+  font-size: clamp(1.7rem, 1.2rem + 1.8vw, 3rem);
+  line-height: 1.12;
+}
+
+/* The system pages (page not found, site map). */
+:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
+  font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
+  line-height: 1.1;
+}
