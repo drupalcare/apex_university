@@ -1,0 +1,877 @@
+/* cspell:ignore vvja vvjb vvjf vvjh vvjl vvjp vvjr vvjs vvjt */
+/**
+ * @file
+ * APEX University: how the approved mockups set the Paragraphs Bundles and VVJ patterns.
+ *
+ * Ported from the mockup pages' own style rules on 2026-12-15 (round 21): the mockup wrapper classes are left out, the
+ * mockup variables are written as values, fonts stay the site's font settings. Each rule was kept only when it brought
+ * the built pages nearer to their mockups at 1440 and 390 pixels. Colors are in css/scheme. Loaded before
+ * sections.css, which holds the site's own sections and wins where both speak.
+ */
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-grid {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-tide {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-figures {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-three-columns-desk {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-docked {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-aperture {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-masthead {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-links-link-quick-links {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple-action-band {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjb-ledger {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjt-contents {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-image-side {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-index {
+    --apex-region-padding-inline: 0px;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-grid {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-tide {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-three-columns-desk {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-docked {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-aperture {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-masthead {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-links-link-quick-links {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple-action-band {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjb-ledger {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjt-contents {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-image-side {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-index {
+    --apex-region-padding-inline: 0px;
+  }
+}
+
+.apex-page .apex-main .pb-sl-two-col dt,
+.apex-page .apex-main .pb-tabs__tab span {
+  font-size: max(1rem, 16px);
+}
+
+.apex-page .apex-main .pb-sl-two-col :is(p, li) {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .pb-sl-two-col .pb-two-columns--l6-l6 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(2rem, 4.5vw, 4.5rem);
+  }
+}
+
+body:is(.hx-pg-about-design, .hx-pg-contact, .hx-pg-guide-apply, .hx-pg-listing-dates, .hx-pg-listing-programs) .apex-main .pb-pattern--hero-mist .pb-hero__text-inner {
+  padding-inline-start: 0;
+}
+
+body:is(.hx-pg-about-design, .hx-pg-contact, .hx-pg-guide-apply, .hx-pg-listing-dates, .hx-pg-listing-programs) .apex-main .pb-pattern--hero-mist p {
+  font-size: 1.35rem;
+}
+
+body.hx-pg-about-design .apex-main .pb-sl-two-col--sticky-aside .pb-col-right :is(.pb-ui-inner, .pb-content__full) {
+  padding: 0;
+}
+
+body.hx-pg-about-design .apex-main .pb-sl-two-col--sticky-aside p {
+  max-width: 48rem;
+}
+
+body.hx-pg-about-design .apex-main .pb-sl-two-col--sticky-aside .pb-link :is(a, .field--name-pb-content-link-section-title) {
+  font-size: 1.125rem;
+}
+
+body.hx-pg-about-design .apex-main .pb-sl-two-col--sticky-aside .pb-link h2 {
+  font-size: 1.75rem;
+}
+
+body.hx-pg-about-design .apex-main .pb-sl-two-col--sticky-aside .pb-link a {
+  min-height: 44px;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-about-design .apex-main .pb-sl-two-col--sticky-aside .pb-col-left {
+    position: sticky;
+    top: 2rem;
+    align-self: start;
+  }
+}
+
+body:is(.hx-pg-about, .hx-pg-error-page, .hx-pg-landing-admissions, .hx-pg-landing-research, .hx-pg-page-cost-aid, .hx-pg-page-help, .hx-pg-page-sitemap) .apex-main :is(.pb-pattern--simple-action-band) p {
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+
+body:is(.hx-pg-about, .hx-pg-landing-research, .hx-pg-listing-academics) .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-aperture .pb-content__kicker {
+  letter-spacing: 0.06em;
+  font-size: 1rem;
+}
+
+body:is(.hx-pg-about, .hx-pg-landing-research, .hx-pg-listing-academics) .apex-main .pb-pattern--hero-aperture .pb-content__title {
+  font-size: clamp(2.1rem, 1.2rem + 3.2vw, 4.2rem);
+}
+
+@media (min-width: 62rem) {
+  body:is(.hx-pg-about, .hx-pg-landing-research, .hx-pg-listing-academics) .apex-main .pb-pattern--hero-aperture .pb-hero__text-inner {
+    margin-inline: max(0px, (100vw - 1440px)/2) 0;
+    padding-inline-start: min(4vw, 4rem);
+    padding-inline-end: 2.5rem;
+  }
+}
+
+@media (max-width: 61.99875rem) {
+  body:is(.hx-pg-about, .hx-pg-landing-research, .hx-pg-listing-academics) .apex-main .pb-pattern--hero-aperture .hero-bundle-inner {
+    display: block;
+  }
+}
+
+@media (min-width: 62rem) {
+  body:is(.hx-pg-about, .hx-pg-landing-research, .hx-pg-listing-academics) .apex-main .pb-pattern--hero-aperture .pb-u-image-full::after {
+    content: none;
+  }
+
+  body:is(.hx-pg-about, .hx-pg-landing-research, .hx-pg-listing-academics) .apex-main .pb-pattern--hero-aperture .pb-content__title {
+    font-size: clamp(2.6rem, 1rem + 2.9vw, 3.7rem);
+  }
+}
+
+body.hx-pg-about .apex-main .pb-pattern--two-columns-pinned-chapter p {
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+  line-height: 1.55;
+}
+
+body.hx-pg-about .apex-main .pb-pattern--two-columns-pinned-chapter h3 {
+  margin-bottom: 0.8rem;
+  font-size: 1.75rem;
+}
+
+body.hx-pg-about .apex-main .pb-pattern--two-columns-pinned-chapter .pb-col-right p {
+  max-width: 46rem;
+}
+
+body.hx-pg-about .apex-main .pb-sl-cards h2.pb-content__title {
+  margin-bottom: 1.5rem;
+  font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-about .apex-main .pb-pattern--two-columns-pinned-chapter .pb-col-right {
+    padding-inline-start: 2rem;
+  }
+}
+
+body.hx-pg-service-center .apex-main .pb-sl-hero--caption p {
+  font-size: 1.25rem;
+}
+
+body:is(.hx-pg-page-date, .hx-pg-service-center) .apex-main .pb-sl-two-col--picture-text table {
+  width: 100%;
+  margin-top: 1.4rem;
+  font-size: 1.125rem;
+}
+
+body.hx-pg-service-center .apex-main .pb-sl-accordion p {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  padding-block: 0.3rem 1rem;
+}
+
+@media (min-width: 700px) {
+  body.hx-pg-service-center .apex-main .pb-sl-links--more .pb-content__full {
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+  }
+}
+
+body.hx-pg-contact .apex-main .pb-sl-two-col:is(.hx-sc-features-two-columns-layout, .hx-sc-features-two-columns-layout *) dl {
+  display: block;
+}
+
+@media (min-width: 40rem) and (max-width: 61.99rem) {
+  body.hx-pg-contact .apex-main .pb-sl-grid--entries .pb-grid__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+body:is(.hx-pg-error-page, .hx-pg-home, .hx-pg-landing-admissions, .hx-pg-landing-alumni, .hx-pg-page-cost-aid, .hx-pg-page-program, .hx-pg-page-sitemap) .apex-main .pb-content__title:is(.hx-sc-band-grid, .hx-sc-band-grid *) {
+  margin: 0 0 0.6rem;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-home, .hx-pg-landing-admissions, .hx-pg-landing-alumni, .hx-pg-page-cost-aid, .hx-pg-page-program, .hx-pg-page-sitemap) .apex-main .pb-3d-flip-box__front:is(.hx-sc-band-grid, .hx-sc-band-grid *) {
+  overflow: hidden;
+  grid-template: 7.5rem minmax(0, 1fr) / minmax(0, 1fr);
+  align-content: stretch;
+  justify-items: stretch;
+  padding: 0;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-home, .hx-pg-landing-admissions, .hx-pg-landing-alumni, .hx-pg-page-cost-aid, .hx-pg-page-program, .hx-pg-page-sitemap) .apex-main .pb-svg:is(.hx-sc-band-grid, .hx-sc-band-grid *),
+body:is(.hx-pg-error-page, .hx-pg-home, .hx-pg-landing-admissions, .hx-pg-landing-alumni, .hx-pg-page-cost-aid, .hx-pg-page-program, .hx-pg-page-sitemap) .apex-main .pb-svg:is(.hx-sc-band-grid, .hx-sc-band-grid *) img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-home, .hx-pg-landing-admissions, .hx-pg-landing-alumni, .hx-pg-page-cost-aid, .hx-pg-page-program, .hx-pg-page-sitemap) .apex-main .pb-3d-flip-box__back:is(.hx-sc-band-grid, .hx-sc-band-grid *) p {
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-landing-admissions, .hx-pg-landing-research, .hx-pg-page-cost-aid, .hx-pg-page-help, .hx-pg-page-sitemap) .apex-main .pb-content__full:is(.hx-sc-band-three-columns, .hx-sc-band-three-columns *) > .pb-content__title,
+body:is(.hx-pg-error-page, .hx-pg-landing-admissions, .hx-pg-landing-research, .hx-pg-page-cost-aid, .hx-pg-page-help, .hx-pg-page-sitemap) .apex-main .pb-pattern--simple-action-band .pb-content__title {
+  letter-spacing: -0.015em;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-landing-admissions, .hx-pg-landing-student-life, .hx-pg-page-cost-aid, .hx-pg-page-help, .hx-pg-page-program, .hx-pg-page-sitemap) .apex-main .pb-pattern--simple-action-band a {
+  border-radius: 0;
+  font-size: 1.125rem;
+}
+
+body:is(.hx-pg-listing-colleges, .hx-pg-page-cost-aid) .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-masthead .pb-hero__text-inner .pb-content__kicker {
+  letter-spacing: 0.06em;
+  font-size: 1rem;
+}
+
+body:is(.hx-pg-listing-colleges, .hx-pg-page-cost-aid) .apex-main .pb-pattern--hero-masthead .pb-hero__text-inner p {
+  font-size: 1.25rem;
+}
+
+body:is(.hx-pg-listing-colleges, .hx-pg-page-cost-aid) .apex-main .paragraphs-bundles.pb-sl-text--table table {
+  font-size: 1.125rem;
+}
+
+body:is(.hx-pg-listing-colleges, .hx-pg-page-cost-aid) .apex-main .paragraphs-bundles.pb-sl-text--table h2.pb-content__title.pb-content__title {
+  font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+}
+
+body:is(.hx-pg-listing-colleges, .hx-pg-page-cost-aid) .apex-main .pb-sl-text--table tfoot :is(th, td) {
+  font-weight: 700;
+}
+
+@media (min-width: 700px) {
+  body:is(.hx-pg-listing-colleges, .hx-pg-page-cost-aid) .apex-main .paragraphs-bundles.pb-sl-text--table table {
+    display: table;
+    width: 100%;
+  }
+}
+
+body.hx-pg-page-cost-aid .apex-main .pb-sl-tabs--text :is(p, li) {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+body.hx-pg-page-cost-aid .apex-main .pb-sl-tabs--text h3.pb-content__title.pb-content__title {
+  font-size: 2rem;
+}
+
+body.hx-pg-page-cost-aid .apex-main .pb-sl-tabs--text .pb-tabs__tab span {
+  font-size: 1.25rem;
+}
+
+body.hx-pg-listing-dates .apex-main .pb-sl-text--inset {
+  margin-block: 2.5rem;
+}
+
+body.hx-pg-listing-dates .apex-main .pb-sl-text--inset p {
+  max-inline-size: none;
+  font-size: 1.25rem;
+}
+
+body.hx-pg-listing-dates .apex-main .pb-sl-listing--changelog .pb-content__full {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+body.hx-pg-listing-dates .apex-main .pb-sl-listing--changelog h2 {
+  position: static;
+  font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+}
+
+body.hx-pg-listing-dates .apex-main .pb-sl-listing--changelog :is(h2, .views-field-apex-published-date, .views-field-apex-announcement-type):is(h2, div)::before,
+body.hx-pg-listing-dates .apex-main .pb-sl-listing--changelog h2::after {
+  content: none;
+}
+
+body.hx-pg-listing-dates .apex-main .pb-sl-listing--changelog .views-field-apex-featured-image img {
+  height: auto;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+body.hx-pg-listing-dates .apex-main .pb-sl-listing--changelog .views-row {
+  row-gap: 0.35rem;
+  align-content: start;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-listing-dates .apex-main .pb-sl-listing--changelog .views-row {
+    grid-template-columns: 11rem minmax(0, 1fr) 11rem;
+  }
+}
+
+body.hx-pg-listing-dates .apex-main .pb-sl-listing--changelog h3 {
+  font-size: 1.5rem;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-home, .hx-pg-landing-admissions, .hx-pg-landing-visit, .hx-pg-page-program, .hx-pg-page-sitemap) .apex-main .pb-pattern--hero-keyline .pb-u-image-full.pb-u-image-full {
+  overflow: visible;
+  padding: 0 26px 34px;
+}
+
+@media (min-width: 62rem) {
+  body:is(.hx-pg-error-page, .hx-pg-home, .hx-pg-landing-admissions, .hx-pg-landing-research, .hx-pg-landing-visit, .hx-pg-listing-news, .hx-pg-page-program, .hx-pg-page-sitemap) .apex-main .pb-sl-tabs--image:is(.hx-sc-tabs-image-side, .hx-sc-tabs-image-side *) .pb-tabs__panel h3.pb-content__title.pb-content__title {
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-text:is(.hx-sc-intro-simple-intro, .hx-sc-intro-simple-intro *)::before {
+  content: none;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-links--quick:is(.hx-sc-links-link-quick-links, .hx-sc-links-link-quick-links *) .pb-link-section {
+  display: flex;
+  flex-direction: column;
+}
+
+body:is(.hx-pg-listing-programs, .hx-pg-page-date) .apex-main .pb-sl-text--lede :is(.pb-ui-inner, .pb-content__full, .field--name-pb-content-body, p) {
+  max-inline-size: none;
+  width: 100%;
+}
+
+body:is(.hx-pg-listing-programs, .hx-pg-page-date) .apex-main .pb-sl-text--lede p {
+  font-size: clamp(1.35rem, 1rem + 1vw, 1.8rem);
+  line-height: 1.4;
+}
+
+body:is(.hx-pg-article-tuition, .hx-pg-page-date) .apex-main .pb-sl-listing--latest .views-row {
+  padding: 0;
+  column-gap: 2rem;
+  border: 0;
+  row-gap: 2rem;
+}
+
+body:is(.hx-pg-article-tuition, .hx-pg-page-date) .apex-main .pb-sl-listing--latest img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+body:is(.hx-pg-article-tuition, .hx-pg-page-date) .apex-main .pb-sl-listing--latest h3 {
+  font-size: 1.5rem;
+}
+
+body.hx-pg-guide-apply .apex-main .pb-sl-two-col--docked .pb-col-left li::before {
+  width: 1.9rem;
+  height: 1.9rem;
+  font-size: 1rem;
+}
+
+body.hx-pg-guide-apply .apex-main .pb-sl-two-col--docked .pb-col-left ol > li:first-child {
+  font-weight: 500;
+}
+
+body.hx-pg-page-help .apex-main .pb-sl-three-col--desk > .pb-ui-inner > .pb-content__full {
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+body.hx-pg-page-help .apex-main .pb-sl-three-col--desk h1 {
+  border-bottom: 5px solid;
+  font-size: clamp(2.3rem, 1.1rem + 3.9vw, 4.4rem);
+  font-weight: 750;
+}
+
+body.hx-pg-page-help .apex-main .pb-sl-three-col--desk :is(.pb-simple__inner, li, .apex-menu__link, .apex-menu__menubar):is(div, li, a, ul) {
+  border-radius: 0;
+}
+
+body.hx-pg-page-help .apex-main .pb-sl-three-col--desk :is(p, li, strong, .apex-menu__link, a) {
+  font-size: 1.125rem;
+}
+
+body.hx-pg-page-help .apex-main .pb-sl-three-col--desk li em {
+  font-size: 1rem;
+}
+
+body.hx-pg-page-help .apex-main .pb-sl-three-col--desk .pb-col-middle li a {
+  margin-top: auto;
+  padding-top: 0.6rem;
+}
+
+body.hx-pg-page-help .apex-main .pb-sl-three-col--desk .field--name-pb-content-link a {
+  border-radius: 0;
+}
+
+body.hx-pg-page-help .apex-main .pb-sl-three-col--desk .field--name-pb-content-link a::before {
+  content: none;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-page-help .apex-main .pb-sl-three-col--desk .pb-three-columns {
+    display: grid;
+    grid-template-columns: 9.5rem minmax(0, 1fr) 18rem;
+  }
+
+  body:is(.hx-pg-home, .hx-pg-landing-research, .hx-pg-landing-student-life, .hx-pg-landing-visit, .hx-pg-listing-news) .apex-main .pb-sl-tabs--image.pb-sl-tabs--vertical.pb-sl .pb-tabs__tab.pb-tabs__tab {
+    flex: 1 1 auto;
+    align-items: center;
+  }
+
+  body:is(.hx-pg-home, .hx-pg-landing-research, .hx-pg-landing-student-life, .hx-pg-landing-visit, .hx-pg-listing-news) .apex-main .pb-sl-tabs--image:is(.hx-sc-tabs-image-side, .hx-sc-tabs-image-side *) .pb-tabs__panel .pb-content__full {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 2rem;
+  }
+}
+
+body:is(.hx-pg-home, .hx-pg-landing-student-life) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio {
+  --pb-pattern-portfolio-words: calc(1rem / var(--pb-pattern-portfolio-scale));
+}
+
+@container pb-pattern-region (min-width: 48rem) {
+  body:is(.hx-pg-home, .hx-pg-landing-student-life) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio > .pb-3d-carousel__inner {
+    block-size: 29rem;
+    overflow: hidden;
+  }
+
+  body:is(.hx-pg-home, .hx-pg-landing-student-life) .apex-main .pb-pattern--3d-carousel-portfolio .pb-3d-carousel__ring {
+    translate: 0 -1rem;
+  }
+}
+
+@container pb-pattern-region (max-width: 47.99rem) {
+  body:is(.hx-pg-home, .hx-pg-landing-student-life) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio .pb-3d-carousel__slide .pb-hero:not(.pb-pattern) .hero-bundle-inner.hero-bundle-inner {
+    grid-template-rows: 32% minmax(0, 1fr);
+  }
+
+  body:is(.hx-pg-home, .hx-pg-landing-student-life) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio > .pb-3d-carousel__inner {
+    block-size: 28.5rem;
+    overflow: hidden;
+  }
+
+  body:is(.hx-pg-home, .hx-pg-landing-student-life) .apex-main .pb-pattern--3d-carousel-portfolio .pb-3d-carousel__ring {
+    translate: 0 -3.4rem;
+  }
+}
+
+body:is(.hx-pg-home, .hx-pg-listing-academics) .apex-main .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger {
+  --vvj-text-12: 1rem;
+  --vvj-text-14: 1rem;
+  --vvj-text-15: 1.0625rem;
+
+  padding: 0;
+}
+
+body:is(.hx-pg-home, .hx-pg-listing-academics) .apex-main .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item .vvj-media {
+  display: grid;
+  place-content: center;
+  text-align: center;
+  border-radius: 0;
+  font-weight: 650;
+  line-height: 1.1;
+}
+
+body:is(.hx-pg-home, .hx-pg-listing-academics) .apex-main .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-carousel-outer.vvjb-carousel-outer {
+  justify-content: stretch;
+  padding: 2rem 0 0;
+}
+
+@container pb-pattern-region (min-width: 36rem) {
+  body:is(.hx-pg-home, .hx-pg-landing-student-life) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio .pb-3d-carousel__slide {
+    --pb-pattern-portfolio-words: calc(1.3rem / var(--pb-pattern-portfolio-scale));
+  }
+}
+
+body:is(.hx-pg-landing-alumni, .hx-pg-landing-student-life) .apex-main .pb-pattern--hero-capsule p {
+  font-size: 1.35rem;
+}
+
+body:is(.hx-pg-landing-alumni, .hx-pg-landing-research, .hx-pg-page-program) .apex-main .pb-sl-grid--stats p {
+  font-size: 1.125rem;
+}
+
+body:is(.hx-pg-landing-alumni, .hx-pg-landing-research, .hx-pg-page-program) .apex-main .pb-sl-tabs--contents :is(p, li) {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+body:is(.hx-pg-landing-alumni, .hx-pg-landing-research, .hx-pg-page-program) .apex-main .pb-sl-tabs--contents:is(.hx-sc-tabs-contents, .hx-sc-tabs-contents *) ul {
+  margin-top: 1rem;
+  padding-inline-start: 1.3rem;
+  list-style: disc;
+}
+
+@media (max-width: 61.99rem) {
+  body:is(.hx-pg-landing-alumni, .hx-pg-landing-research, .hx-pg-page-program) .apex-main .pb-sl-grid--stats .pb-grid__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+body:is(.hx-pg-landing-student-life, .hx-pg-landing-visit, .hx-pg-page-program) .apex-main .pb-pattern--simple-action-band p {
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-landing-student-life .apex-main .pb-sl-carousel--text .pb-carousel__slide {
+    min-width: calc((100% - 48px) / 3);
+    max-width: calc((100% - 48px) / 3);
+  }
+}
+
+body.hx-pg-landing-student-life .apex-main .pb-sl-carousel--text p {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+body.hx-pg-landing-student-life .apex-main .pb-sl-carousel--text h3 {
+  font-size: 1.6rem;
+}
+
+body.hx-pg-landing-visit .apex-main .pb-pattern--simple-action-band .field--name-pb-content-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+body.hx-pg-listing-academics .apex-main .pb-sl-tabs--index :is(.pb-simple__inner p, li, .pb-tabs__tab) {
+  font-size: 1.25rem;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-listing-academics .apex-main .pb-sl-tabs--index .pb-tabs__tab.pb-tabs__tab {
+    flex: 1 1 0;
+  }
+
+  body.hx-pg-listing-academics .apex-main .pb-sl-tabs--index .pb-simple__inner .field--name-pb-content-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 5vw, 5rem);
+  }
+}
+
+body.hx-pg-listing-academics .apex-main .pb-content__title:is(.hx-sc-band-grid, .hx-sc-band-grid *) {
+  margin: 0 0 0.6rem;
+  font-size: 1.35rem;
+}
+
+body.hx-pg-listing-academics .apex-main .pb-svg:is(.hx-sc-band-grid, .hx-sc-band-grid *) {
+  display: block;
+}
+
+body.hx-pg-listing-academics .apex-main .pb-3d-flip-box__front:is(.hx-sc-band-grid, .hx-sc-band-grid *) {
+  grid-template-rows: 100%;
+  align-content: stretch;
+}
+
+body.hx-pg-listing-academics .apex-main .pb-svg:is(.hx-sc-band-grid, .hx-sc-band-grid *),
+body.hx-pg-listing-academics .apex-main .pb-svg:is(.hx-sc-band-grid, .hx-sc-band-grid *) img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+body.hx-pg-listing-academics .apex-main .pb-3d-flip-box__back:is(.hx-sc-band-grid, .hx-sc-band-grid *) p {
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-listing-academics .apex-main .pb-sl-tabs--index .pb-simple__inner p {
+    font-size: 1.5rem;
+  }
+}
+
+body.hx-pg-listing-academics .apex-main .pb-sl-grid--index > .pb-ui-inner > .pb-content__full > .pb-content__title,
+body.hx-pg-listing-academics .apex-main .pb-sl-tabs--index .pb-tabs__inner > .pb-content__full > .pb-content__title {
+  letter-spacing: -0.015em;
+  font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+  font-weight: 700;
+}
+
+body.hx-pg-listing-academics .apex-main .pb-sl-grid--index .pb-grid__wrapper .pb-content__title::after {
+  content: none;
+}
+
+body.hx-pg-listing-academics .apex-main .pb-sl-grid--index .pb-icon {
+  position: relative;
+}
+
+body.hx-pg-listing-academics .apex-main .pb-sl-grid--index .pb-icon__inner > .pb-content__full {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  align-content: center;
+  column-gap: 1.1rem;
+  text-align: start;
+}
+
+body.hx-pg-listing-academics .apex-main .pb-sl-grid--index .pb-icon h3 {
+  display: block;
+  grid-area: 1/2;
+  align-self: end;
+  margin: 0 0 0.25rem;
+  text-align: start;
+  text-decoration: underline;
+  text-wrap: wrap;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+body.hx-pg-listing-academics .apex-main .pb-sl-grid--index .pb-icon h3::before {
+  position: absolute;
+  content: "";
+  inset: 0;
+}
+
+body.hx-pg-listing-colleges .apex-main .pb-sl-carousel-3d--showcase .pb-content__lede p {
+  max-width: none;
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+body.hx-pg-listing-colleges .apex-main .vvj-pattern.vvjt.vvj-pattern--vvjt-contents {
+  --vvj-text-13: 1rem;
+  --vvj-text-15: 1.0625rem;
+
+  padding: 2rem 0 0;
+}
+
+body.hx-pg-listing-colleges .apex-main .vvj-pattern--vvjt-contents .vvj-title {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+body.hx-pg-listing-colleges .apex-main .pb-pattern--slideshow-tide {
+  --pb-pattern-tide-ratio: 16/9;
+}
+
+body.hx-pg-listing-colleges .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-tide .pb-slideshow__slide .pb-image__inner > .pb-content__title {
+  font-size: 1.6rem;
+  font-weight: 650;
+}
+
+body.hx-pg-listing-colleges .apex-main .pb-sl-carousel-3d--showcase .pb-3d-carousel__ring {
+  scale: 1.35;
+}
+
+@media (max-width: 61.99875rem) {
+  body.hx-pg-listing-colleges .apex-main .pb-sl-carousel-3d--showcase :is(.pb-nav__prev, .pb-nav__next) {
+    translate: 0 125px;
+  }
+
+  body.hx-pg-listing-colleges .apex-main .pb-sl-carousel-3d--showcase :is(.pb-nav__pause, .pb-nav__play) {
+    translate: -54px 161px;
+  }
+}
+
+body.hx-pg-listing-colleges .apex-main .pb-sl-carousel-3d--showcase .pb-3d-carousel__slide :is(.pb-hero, .hero-bundle-inner, .pb-svg) {
+  display: block;
+  height: 100%;
+}
+
+@container vvj-region (min-width: 768px) {
+  body.hx-pg-listing-colleges .apex-main .vvj-pattern--vvjt-contents .vvjt-button {
+    padding-block: 0.8rem;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 61.99rem) {
+  body.hx-pg-listing-programs .apex-main .pb-sl-grid--media-cards .pb-grid__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+body.hx-pg-article-tuition .apex-main .pb-sl-two-col--broadsheet dl {
+  display: block;
+  margin: 0;
+  border: 0;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-article-tuition .apex-main .pb-sl-two-col--broadsheet .pb-two-columns {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+  }
+}
+
+body.hx-pg-listing-news .apex-main .pb-sl-listing--gazette h2 {
+  font-size: 1.75rem;
+}
+
+body.hx-pg-listing-news .apex-main .pb-sl-listing--gazette .views-row:first-child h2 {
+  font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+}
+
+body.hx-pg-listing-news .apex-main .pb-sl-listing--gazette .views-row:last-child {
+  border: 0;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-listing-news .apex-main .pb-sl-listing--gazette .view-content:has(> .views-row) {
+    grid-template-rows: repeat(3, auto);
+    grid-template-columns: 3fr 2fr;
+  }
+
+  body.hx-pg-listing-news .apex-main .pb-sl-listing--gazette .views-row:first-child {
+    grid-row: 1 / span 3;
+    grid-column: 1;
+    border: 0;
+    padding-block: 0;
+  }
+
+  body.hx-pg-listing-news .apex-main .pb-sl-listing--gazette .views-row:not(:first-child) {
+    justify-content: center;
+    margin: 0;
+    padding-inline-start: 2rem;
+    border-inline-start: 1px solid;
+    padding-block: 1rem;
+  }
+}
+
+body.hx-pg-page-program .apex-main .pb-sl-tabs--contents {
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+body.hx-pg-page-program .apex-main .pb-sl-tabs--contents .pb-tabs__tabset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-page-program .apex-main .pb-sl-tabs--contents .pb-tabs__panel[aria-hidden="false"] {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 3rem;
+  }
+}
