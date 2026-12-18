@@ -662,3 +662,50 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles th {
   color: var(--r-heading);
 }
+
+/* Round 38, pages by their mockups */
+body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.hx-it-content-home-rows-news-2-i1) :is(.pb-col-left, .pb-col-right) .field--name-pb-content-body > p:has(+ h3) {
+  color: var(--r-link);
+}
+
+body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.hx-it-content-home-rows-news-2-i1) .pb-col-right .field--name-pb-content-body > p:has(+ h3):not(:first-child) {
+  border-block-start-color: color-mix(in sRGB, var(--r-text) 35%, transparent);
+}
+
+/* Round 38b */
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table {
+  --apex-table-bg-even: transparent;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table :is(tr, th, td) {
+  background: none;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table th {
+  color: var(--r-text);
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table thead th {
+  border-block-end-color: var(--r-heading);
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table tbody tr:nth-child(2n) > :is(th, td) {
+  background: none;
+}
+
+/* Round 38c */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns > *::after {
+    background-color: var(--r-heading);
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol > li {
+    border-inline-start-color: var(--r-link);
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol > li::first-line {
+    color: var(--r-heading);
+  }
+}
