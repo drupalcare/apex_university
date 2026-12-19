@@ -4207,3 +4207,36 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
     block-size: auto;
   }
 }
+
+/* Round 40, pages by their mockups */
+@media (min-width: 62rem) {
+  /* Programs cards: the picture link keeps the height of its picture, so titles sit level. */
+  body .apex-page .apex-main .hx-pg-listing-programs .paragraphs-bundles.pb-sl-grid.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__inner > .pb-ui-link {
+    flex: 0 0 auto;
+    block-size: fit-content;
+  }
+}
+
+/* Round 41, phone */
+@media (max-width: 47.9375rem) {
+  /* Home tabs: heading gap, intro line height, smaller tab labels and panel text as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side) h2 {
+    margin-block-end: 12.8px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side) p {
+    line-height: 1.55;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side) {
+    padding-block-end: 41.6px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tab {
+    font-size: 15px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel :is(p, .pb-content__body) {
+    line-height: 1.55;
+  }
+}
