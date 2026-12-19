@@ -724,3 +724,9 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
     border-color: color-mix(in sRGB, var(--r-border) 30%, transparent);
   }
 }
+
+/* Round 44, pages by their mockups (contact) */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .form-actions input[type="submit"] {
+  color: #fff;
+  background-color: #126a9c;
+}
