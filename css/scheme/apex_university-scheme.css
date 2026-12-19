@@ -709,3 +709,18 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
     color: var(--r-heading);
   }
 }
+
+/* Round 39, pages by their mockups */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-graduate-i1) .hx-it-content-home-quote-graduate-i2 .field--name-pb-content-body > p:first-child {
+    color: var(--r-heading);
+  }
+}
+
+/* Round 39b, pages by their mockups */
+@media (max-width: 47.9375rem) {
+  /* Home tasks: hairline between list rows, as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.pb-sl-grid--tasks.hx-sc-features-grid-tasks.hx-sc-features-grid-tasks .pb-icon__inner {
+    border-color: color-mix(in sRGB, var(--r-border) 30%, transparent);
+  }
+}
