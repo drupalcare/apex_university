@@ -730,3 +730,21 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.h
   color: #fff;
   background-color: #126a9c;
 }
+
+/* Round 68, pages by their mockups */
+@media (max-width: 47.9375rem) {
+  /* Research hero text sits on the maroon ground, white text, as in the mockup. */
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.pb-hero.pb-pattern--hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-wrapper {
+    color: #fff;
+    background: #7f0320;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.pb-hero.pb-pattern--hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-wrapper :is(h1, p, .pb-ui-link) {
+    color: #fff;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.pb-hero.pb-pattern--hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-inner .pb-ui-link::after {
+    color: #7f0320;
+    background: #fff;
+  }
+}
