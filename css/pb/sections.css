@@ -4732,3 +4732,137 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-listing-dates .paragraphs-bun
     line-height: 1.46;
   }
 }
+
+/* Round 47, carousel card picture on a phone (home and student life) */
+@media (max-width: 47.9375rem) {
+  /* The mockup card is 500px tall before scaling, so its picture band is 160px. */
+  body .apex-page .apex-main :is(.hx-pg-home, .hx-pg-landing-student-life) .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__slide {
+    block-size: 500px;
+  }
+
+  /* Show the middle of the drawing, as the mockup's cover crop does. */
+  body .apex-page .apex-main :is(.hx-pg-home, .hx-pg-landing-student-life) .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-u-image-full > .pb-svg {
+    position: relative;
+    overflow: hidden;
+    block-size: 100%;
+  }
+
+  body .apex-page .apex-main :is(.hx-pg-home, .hx-pg-landing-student-life) .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-u-image-full > .pb-svg > svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    inline-size: 100%;
+    block-size: auto;
+    translate: 0 -50%;
+  }
+}
+
+/* Round 48b, pages by their mockups */
+@media (min-width: 62rem) {
+  /* Colleges hero: the text panel keeps the mockup's 48px top and bottom. */
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner {
+    padding-block: 48px;
+  }
+
+  /* Colleges slideshow caption: the one-line description sits as tight as the mockup's. */
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.hx-sc-band-slideshow-tide.hx-sc-band-slideshow-tide.hx-sc-band-slideshow-tide .pb-image__desc p {
+    margin-block: 9px;
+  }
+
+  /* Colleges closing pair: even band, picture in the mockup's 8 to 5 frame. */
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-sl-two-col--media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row {
+    padding-block: 134.4px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-sl-two-col--media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-image__wrapper {
+    aspect-ratio: 8 / 5;
+    block-size: auto;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-sl-two-col--media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-image__wrapper .pb-svg > svg {
+    position: absolute;
+    inset-block-end: 0;
+    inset-inline-start: 0;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  /* Text pair: heading gap, line height and stat rows as in the mockup. */
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-sl-two-col--media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-col-right p {
+    margin-block: 12.8px 0;
+    line-height: 1.5;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-sl-two-col--media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-col-right dl {
+    row-gap: 0;
+  }
+
+  /* Colleges departments: no extra gap above or below the tabs, band closes with the mockup's padding. */
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents {
+    padding-block-end: 86.4px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvj-tabs {
+    margin-block: 0;
+  }
+
+  /* Colleges departments: the letter list starts level with the panel, not 24px down. */
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvj-pattern.vvjt .tab-buttons {
+    inset-block-start: 0;
+  }
+
+  /* Colleges departments: the empty link under the list is a block, so no blank line follows the rows. */
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvj-link:empty {
+    display: block;
+  }
+}
+
+/* Round 49, phone pages by their mockups */
+@media (max-width: 47.9375rem) {
+  /* Colleges hero: the picture is the mockup's 390 by 400 frame. */
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full {
+    aspect-ratio: 15 / 16;
+  }
+
+  /* Colleges departments: no gap above the tabs, empty link is a block. */
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvj-tabs {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents.hx-sc-rows-vvjt-contents .vvj-link:empty {
+    display: block;
+  }
+
+  /* Colleges research band: the slideshow starts as close as the mockup's. */
+  body[class] .apex-page .apex-main .hx-pg-listing-colleges .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-tide) > .pb-ui-inner > .pb-content__full {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-pattern.pb-pattern.pb-pattern:has(.pb-slideshow__wrap-inner) {
+    padding-block-start: 0;
+  }
+
+  /* Colleges closing pair: text, stats and the two buttons laid out as in the mockup. */
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-sl-two-col--media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-col-right p {
+    margin-block: 12.8px 0;
+    line-height: 1.5;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-sl-two-col--media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-col-right dl {
+    row-gap: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-sl-two-col--media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-col-right .pb-content__full {
+    display: flex;
+    flex-flow: row wrap;
+    column-gap: 10px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-sl-two-col--media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-col-right .pb-content__full > :is(.pb-content__title, .field--name-pb-content-body) {
+    flex: 0 0 100%;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-colleges .paragraphs-bundles.pb-sl-two-col--media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-col-right .pb-content__full > :is(.field--name-pb-content-link, .field--name-pb-content-link-secondary) {
+    margin-inline: 0;
+  }
+}
