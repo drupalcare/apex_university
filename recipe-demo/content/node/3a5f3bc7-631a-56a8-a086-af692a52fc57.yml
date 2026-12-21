@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3a5f3bc7-631a-56a8-a086-af692a52fc57
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e5acdeab-01ce-5faf-8304-70035312c87e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nine departments'
+  created:
+    -
+      value: 1795953600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-nine-departments
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: e5acdeab-01ce-5faf-8304-70035312c87e
+  fw_row_tab:
+    -
+      value: 'S to W'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="#college-health">Social Work</a> Health Sciences and Nursing</li><li><a href="#college-health">Sociology</a> Health Sciences and Nursing</li><li><a href="#college-engineering">Software Engineering</a> Engineering and Computing</li><li><a href="#college-education">Special Education</a> Education</li><li><a href="#college-engineering">Statistics</a> Engineering and Computing</li><li><a href="#college-education">Teacher Education</a> Education</li><li><a href="#college-arts-and-sciences">Theater</a> Arts and Sciences</li><li><a href="#college-agriculture">Veterinary Technology</a> Agriculture and Environmental Science</li><li><a href="#college-arts-and-sciences">World Literature</a> Arts and Sciences</li></ul>'
+      format: fw_basic

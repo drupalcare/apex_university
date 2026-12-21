@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a51aaf21-0037-561c-965d-3d7f4eda62be
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    26343f9e-480e-5ab8-8697-fc44328f02a9: file
+    ad555ef9-c1e1-5bd0-b9b4-ab11cddf24e9: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Fall classes begin'
+  created:
+    -
+      value: 1796112000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-fall-classes-begin
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_image:
+    -
+      alt: 'Fall classes begin'
+      title: ''
+      width: 1600
+      height: 1280
+      entity: 26343f9e-480e-5ab8-8697-fc44328f02a9
+  fw_row_kicker:
+    -
+      value: 'Aug 23, 2027'
+  fw_row_label:
+    -
+      value: Classes
+  fw_row_list:
+    -
+      entity: ad555ef9-c1e1-5bd0-b9b4-ab11cddf24e9
+  fw_row_text:
+    -
+      value: '<p>The first day of teaching, and the first day on campus for the next first-year class.</p>'
+      format: fw_basic

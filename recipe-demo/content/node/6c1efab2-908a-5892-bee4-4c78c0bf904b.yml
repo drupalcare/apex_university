@@ -1,0 +1,865 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6c1efab2-908a-5892-bee4-4c78c0bf904b
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    f3782706-04f2-5b9b-899d-bc9ce0c8eeac: node
+    645a0c81-7582-5102-b423-504fe2935dfa: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'About APEX University'
+  created:
+    -
+      value: 1797227499
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about
+  path:
+    -
+      alias: /about
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"About APEX University: a public university in Riverton since 1891, its mission, its history and the numbers behind it."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c69b49f6-e61f-59dd-9bc4-9175d90e5cd1
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>We teach 18,400 students in seven colleges and schools, and much of what we study starts with the towns around us.</p>'
+              format: fw_basic
+          pb_content_image_link:
+            -
+              uri: 'internal:#mission'
+              title: null
+              options: {  }
+          pb_content_image_link_title:
+            -
+              value: 'Read our mission'
+          pb_content_kicker:
+            -
+              value: 'Riverton, since 1891'
+          pb_content_svg_hero:
+            -
+              value: 'apex_university:university-first-hall-d8c854'
+          pb_content_title:
+            -
+              value: 'A public university for the river towns'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-aperture hx-sc-hero-aperture'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f7628cf4-84f1-5b19-bd3b-9e9ff52a1432
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c4c721fe-e634-50d9-948c-4bee13e9eded
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="mission">Mission and history</h2><p>Who we are for, and how we got here.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-prose-mission-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 825d6070-7c0e-5b3b-92f5-39884a478f4b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>APEX University is a public university. We are here for the people of the river towns first: those finishing high school, those who already have a job, and those coming back to study after years away.</p><p>That is why the 169 programs run from a two-term welding certificate to a doctorate. It is why 41 of them can be taken fully online, and why a master’s degree in public administration is built around a working week.</p><p>It is also why our students work where they will be needed. Nurses train at twelve clinical sites. Future teachers spend a full year in a local school. And eleven undergraduates are out on the water, measuring drought risk for 41 towns.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What we are here to do'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-prose-mission-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: eab70db1-df95-5f39-a054-eaa1d15dbac8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The university has been in Riverton since 1891. Today it covers 320 acres, with seven colleges and schools and 41 departments.</p><p>The places people know best are still the everyday ones. There is the basement lab in Kessler Hall, where the lights stay on late. There is Delacroix Learning Commons, where undecided students walk in to talk to an advisor. And there is the Ridgeway Student Union, newly reopened after a $31 million renovation.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Where we come from'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-prose-mission-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--two-columns-pinned-chapter hx-sc-band-two-columns-pinned-chapter'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 15bdfdb2-5f1f-5ddc-b7e3-3e52a0169593
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 502eb259-c3c1-5d61-a508-d5a65a267b82
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>students enrolled</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_university:material/groups-117ba57a'
+                  pb_content_title:
+                    -
+                      value: '18,400'
+                  pb_content_title_tag:
+                    -
+                      value: div
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-university-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e7612346-7afc-5f1f-a593-5cc471de7e60
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>students to faculty</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_university:material/co_present-4e43e2cd'
+                  pb_content_title:
+                    -
+                      value: '14 to 1'
+                  pb_content_title_tag:
+                    -
+                      value: div
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-university-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e8242b52-e5e8-583a-889c-d95b8a19eec6
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>living alumni</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_university:material/diversity_3-78a11e1a'
+                  pb_content_title:
+                    -
+                      value: '94,000'
+                  pb_content_title_tag:
+                    -
+                      value: div
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-university-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9e401c08-2eff-5200-97d8-854d175acf21
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>degree and certificate programs</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_university:material/menu_book-c75166c6'
+                  pb_content_title:
+                    -
+                      value: '169'
+                  pb_content_title_tag:
+                    -
+                      value: div
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-university-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b232e174-d660-5f28-8e49-e31ee85d0c47
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>departments</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_university:material/category-49463425'
+                  pb_content_title:
+                    -
+                      value: '41'
+                  pb_content_title_tag:
+                    -
+                      value: div
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-university-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d9ea731d-6edb-53d4-bbf5-b834c736b73d
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>acres beside the river</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_university:material/location_on-9ab184e4'
+                  pb_content_title:
+                    -
+                      value: '320'
+                  pb_content_title_tag:
+                    -
+                      value: div
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-university-i6
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--figures hx-sc-features-grid-figures'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 45b80bf9-5f53-5074-950e-8b5bbf2b0ad6
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Where we started, where we are, and what comes next.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'From 1891 to next fall'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a9188b21-ee8a-56c4-bbb0-5ce7f635a5bc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>1891<p>The university begins in Riverton.</p></li><li>Fall 2026<p>18,400 students are enrolled in seven colleges and schools.</p></li><li>December 19, 2026<p>Winter commencement. Graduates who finish this term receive their degrees.</p></li><li>Fall 2027<p>The next first-year class begins. <a href="/admissions/how-to-apply">Apply to be in it</a>.</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: beb804ce-0e31-5b05-afa6-e54d62b38d1b
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 36e4c222-37fb-5cd5-bea2-ee7a697d5836
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: f3782706-04f2-5b9b-899d-bc9ce0c8eeac
+                      uri: 'internal:/visit'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_university:university-campus-tour-3ed9c3'
+                  pb_content_title:
+                    -
+                      value: 'Visit the campus'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7fc9f310-d721-59e3-8ff8-5025ef74d0bc
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 645a0c81-7582-5102-b423-504fe2935dfa
+                      uri: 'internal:/academics/colleges'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_university:university-seven-colleges-ba534e'
+                  pb_content_title:
+                    -
+                      value: 'Meet the colleges'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_title:
+            -
+              value: 'Come and look'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

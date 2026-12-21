@@ -1,0 +1,522 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 59b99696-fc2d-5a52-85a0-f22b60d31a37
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'University news'
+  created:
+    -
+      value: 1797227499
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-news
+  path:
+    -
+      alias: /news
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"News from APEX University in Riverton: campus life, health, trustee votes and research, written by the university news office."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e7b18ebc-6335-5137-8a6d-b9f25c7fd6cc
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'University news'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_content_views:
+            -
+              target_id: fw_cards_news
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--gazette hx-sc-rows-views-gazette'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8a5a2e1c-c0c5-55c7-b7cc-b25f1de2d285
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four desks, four kinds of story.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'News by subject'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 10f333e4-56fe-5b16-9849-9b0c77b2ac29
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b2002b5b-08e1-5761-bfac-8d73ebc3221b
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ac8b2657-9889-5f4f-b1b3-258db718d83d
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_university:university-union-night-395d1a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-news-tabs-subjects-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2678c3b9-8d91-5dfb-be86-8dfbfc4fa0c0
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Clubs, dining, the pantry and the long evenings in between. Most of these stories start in the student union. <a href="/student-life">See student life</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'After the last class'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-news-tabs-subjects-2-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Student life'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e9bc8d8b-3dd1-5050-a542-f11c7651429e
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fd38e578-28f0-5c5f-9240-0dd52110ff42
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_university:university-health-sciences-and-nursing-a83387'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-news-tabs-subjects-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bfa7e86e-ae33-52ec-9a22-0aa5a417ba50
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Our nurses in training work where the nearest doctor can be an hour away. <a href="/academics/programs/nursing-bs">Read about the nursing degree</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Clinics and classrooms'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-news-tabs-subjects-2-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: Health
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 35554bfa-cd43-5ea6-ba1c-b530b8cd96a0
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 644b8739-c7b2-5a78-96ce-a34988c4ac1a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_university:university-board-meeting-3fc536'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-news-tabs-subjects-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0f7482f2-0db5-5bf6-a3bb-77de614e0264
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Votes that change a price, a building or a program, in plain words and soon after the meeting. <a href="/news/tuition-2026-27">Read the tuition vote</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What the board decided'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-news-tabs-subjects-2-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Board of Trustees'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 056efa84-e0a0-578d-881d-dcf2df59cdf6
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ec6de149-9e68-5c6a-8a10-01dd37ad8266
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_university:university-center-water-69f0d2'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-news-tabs-subjects-2-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cd4ea626-7b8e-5911-88e0-4aa89a883a4e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Field notes from nine research centers, and from the students who carry the equipment. <a href="/research">See the research</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Out on the river'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-news-tabs-subjects-2-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: Research
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1946e5fe-f735-5901-afd5-f1b6757712eb
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I see the campus on a Saturday?'
+  created:
+    -
+      value: 1796058000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-see-the-campus-on-a-saturday
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. There is a tour at 11 am. Call the front desk to book it, then read <a href="/visit">how to find us</a>.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can I see the campus on a Saturday?'

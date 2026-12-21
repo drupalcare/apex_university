@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f68fa843-4447-5005-b518-1d6325ed525d
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'I use a wheelchair. Is there a route for me?'
+  created:
+    -
+      value: 1795996800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-i-use-a-wheelchair-is-there-a-route-for-me
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Tell us when you call, and your guide will plan the tour around the route that suits you.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'I use a wheelchair. Is there a route for me?'

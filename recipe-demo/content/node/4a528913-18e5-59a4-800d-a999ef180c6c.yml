@@ -1,0 +1,71 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4a528913-18e5-59a4-800d-a999ef180c6c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    dd2447a2-f3e4-5451-b195-0a194788cedc: node
+    29800a65-5949-5210-95fd-792043f84c85: file
+    7cc25051-f544-583b-b7bb-aca11408433b: taxonomy_term
+    b3b131bc-466a-503f-93f6-3c557e8ea319: taxonomy_term
+    4ce4a2b6-4ba6-5bd3-ab60-a5d09ee0df11: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Board approves 2026-27 tuition at a 1.9 percent increase'
+  created:
+    -
+      value: 1795888800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-board-approves-2026-27-tuition-at-a-1-9-percent-increase
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Board approves 2026-27 tuition at a 1.9 percent increase"}'
+  fw_row_address:
+    -
+      title: 'Board approves 2026-27 tuition at a 1.9 percent increase'
+      options: {  }
+      target_uuid: dd2447a2-f3e4-5451-b195-0a194788cedc
+      uri: 'internal:/news/tuition-2026-27'
+  fw_row_image:
+    -
+      alt: 'Drawing of seven trustees at a long table, six with a hand raised, in front of a chart'
+      title: ''
+      width: 1600
+      height: 622
+      entity: 29800a65-5949-5210-95fd-792043f84c85
+  fw_row_kicker:
+    -
+      value: 'June 12, 2026'
+  fw_row_list:
+    -
+      entity: 7cc25051-f544-583b-b7bb-aca11408433b
+    -
+      entity: b3b131bc-466a-503f-93f6-3c557e8ea319
+    -
+      entity: 4ce4a2b6-4ba6-5bd3-ab60-a5d09ee0df11
+  fw_row_text:
+    -
+      value: '<p>The Board of Trustees voted on June 12. In-state and out-of-state prices are published side by side, and every figure carries the year it applies to.</p>'
+      format: fw_basic

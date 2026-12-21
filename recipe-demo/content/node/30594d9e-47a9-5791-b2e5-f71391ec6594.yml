@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 30594d9e-47a9-5791-b2e5-f71391ec6594
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e5acdeab-01ce-5faf-8304-70035312c87e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Six departments'
+  created:
+    -
+      value: 1795968000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-six-departments
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: e5acdeab-01ce-5faf-8304-70035312c87e
+  fw_row_tab:
+    -
+      value: C
+  fw_row_text:
+    -
+      value: '<ul><li><a href="#college-arts-and-sciences">Chemistry</a> Arts and Sciences</li><li><a href="#college-engineering">Civil and Environmental Engineering</a> Engineering and Computing</li><li><a href="#college-education">Communication</a> Education</li><li><a href="#college-engineering">Computer Science</a> Engineering and Computing</li><li><a href="#college-public-affairs">Criminal Justice</a> Public Affairs</li><li><a href="#college-education">Curriculum and Instruction</a> Education</li></ul>'
+      format: fw_basic

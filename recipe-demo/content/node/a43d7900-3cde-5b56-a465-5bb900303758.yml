@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a43d7900-3cde-5b56-a465-5bb900303758
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'I have not picked a program. Is that a problem?'
+  created:
+    -
+      value: 1796068800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-i-have-not-picked-a-program-is-that-a-problem
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>One first-year student in five starts undecided. Exploratory Advising is in Delacroix Learning Commons, room 210, on weekdays from 8:30 am to 5 pm.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'I have not picked a program. Is that a problem?'

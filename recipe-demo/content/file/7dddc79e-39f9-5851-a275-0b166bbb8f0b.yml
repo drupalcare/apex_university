@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7dddc79e-39f9-5851-a275-0b166bbb8f0b
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-apply-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-apply-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 26801
+  status:
+    -
+      value: true

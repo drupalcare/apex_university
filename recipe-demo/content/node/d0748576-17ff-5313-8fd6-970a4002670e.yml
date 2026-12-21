@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d0748576-17ff-5313-8fd6-970a4002670e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e5acdeab-01ce-5faf-8304-70035312c87e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Eight departments'
+  created:
+    -
+      value: 1795964400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-eight-departments
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: e5acdeab-01ce-5faf-8304-70035312c87e
+  fw_row_tab:
+    -
+      value: 'E to H'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="#college-business">Economics</a> Business</li><li><a href="#college-engineering">Electrical and Computer Engineering</a> Engineering and Computing</li><li><a href="#college-arts-and-sciences">English</a> Arts and Sciences</li><li><a href="#college-agriculture">Environmental Science</a> Agriculture and Environmental Science</li><li><a href="#college-business">Finance</a> Business</li><li><a href="#college-agriculture">Geology</a> Agriculture and Environmental Science</li><li><a href="#college-health">Health Sciences</a> Health Sciences and Nursing</li><li><a href="#college-arts-and-sciences">History</a> Arts and Sciences</li></ul>'
+      format: fw_basic

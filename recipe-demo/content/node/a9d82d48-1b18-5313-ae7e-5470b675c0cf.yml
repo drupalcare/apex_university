@@ -1,0 +1,64 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a9d82d48-1b18-5313-ae7e-5470b675c0cf
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    d44e49aa-39c2-5258-9aac-c41a34363860: node
+    e716e340-2a21-5b90-8e23-473e3d133a62: file
+    29418d5d-5e94-54bf-908e-24f5ad5a02e3: taxonomy_term
+    79047416-b34e-5752-a090-4f722f3f907c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Spring classes begin'
+  created:
+    -
+      value: 1795903200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-spring-classes-begin-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Spring classes begin'
+      options: {  }
+      target_uuid: d44e49aa-39c2-5258-9aac-c41a34363860
+      uri: 'internal:/dates/spring-classes-begin'
+  fw_row_image:
+    -
+      alt: 'Drawing of students in front of a campus hall'
+      title: ''
+      width: 1600
+      height: 1600
+      entity: e716e340-2a21-5b90-8e23-473e3d133a62
+  fw_row_kicker:
+    -
+      value: 'January 19, 2027'
+  fw_row_label:
+    -
+      value: 'You have until January 29 to add or drop a class.'
+  fw_row_list:
+    -
+      entity: 29418d5d-5e94-54bf-908e-24f5ad5a02e3
+    -
+      entity: 79047416-b34e-5752-a090-4f722f3f907c

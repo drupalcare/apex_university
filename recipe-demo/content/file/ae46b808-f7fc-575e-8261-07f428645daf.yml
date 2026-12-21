@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ae46b808-f7fc-575e-8261-07f428645daf
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-calendar-page-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-calendar-page-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15805
+  status:
+    -
+      value: true

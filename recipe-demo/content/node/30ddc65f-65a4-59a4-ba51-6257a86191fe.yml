@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 30ddc65f-65a4-59a4-ba51-6257a86191fe
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Will I pay the full published price?'
+  created:
+    -
+      value: 1796108400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-will-i-pay-the-full-published-price
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>The published price is the cost before aid. Send the federal aid form, then ask the aid office what your own price would be.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Will I pay the full published price?'

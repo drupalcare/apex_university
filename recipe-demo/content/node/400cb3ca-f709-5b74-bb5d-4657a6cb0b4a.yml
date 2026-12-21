@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 400cb3ca-f709-5b74-bb5d-4657a6cb0b4a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e5acdeab-01ce-5faf-8304-70035312c87e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Five departments'
+  created:
+    -
+      value: 1795971600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-five-departments
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: e5acdeab-01ce-5faf-8304-70035312c87e
+  fw_row_tab:
+    -
+      value: 'A and B'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="#college-business">Accounting</a> Business</li><li><a href="#college-agriculture">Agricultural Sciences</a> Agriculture and Environmental Science</li><li><a href="#college-arts-and-sciences">Anthropology</a> Arts and Sciences</li><li><a href="#college-arts-and-sciences">Art and Design</a> Arts and Sciences</li><li><a href="#college-arts-and-sciences">Biology</a> Arts and Sciences</li></ul>'
+      format: fw_basic

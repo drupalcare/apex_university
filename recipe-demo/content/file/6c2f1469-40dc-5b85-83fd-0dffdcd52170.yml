@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6c2f1469-40dc-5b85-83fd-0dffdcd52170
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-nursing-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-nursing-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17366
+  status:
+    -
+      value: true

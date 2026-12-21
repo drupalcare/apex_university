@@ -1,0 +1,233 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f0eab607-bb07-56c6-846c-c08abca6adab
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Dates to know'
+  created:
+    -
+      value: 1797227499
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-dates
+  path:
+    -
+      alias: /dates
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"The dates that decide your application, aid and first term at APEX University, from fall final exams to the last day to apply."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 44d8b5c9-4791-5064-a751-38f82134be2f
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The days that decide your application, your aid and your first term.</p>'
+              format: fw_basic
+          pb_content_image_link:
+            -
+              uri: 'internal:#calendar'
+              title: null
+              options: {  }
+          pb_content_image_link_title:
+            -
+              value: 'See the term calendar'
+          pb_content_kicker:
+            -
+              value: 'Fall 2026 to Fall 2027'
+          pb_content_svg_hero:
+            -
+              value: 'apex_university:university-term-seasons-5a1c16'
+          pb_content_title:
+            -
+              value: 'Dates to know'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-mist hx-sc-hero-mist'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b9001dba-a284-5481-a338-60295e1ce8c5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The next three dates on the calendar.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Coming up first'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7ac502e2-f4f2-5c42-946b-8e0cec4f8560
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>December 2026</p><ol><li><strong>7–11</strong> Fall final exams</li><li><strong>19</strong> Winter commencement</li><li><strong>20</strong> Early Action decisions</li></ol><p id="calendar">Three dates before the winter break.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 83a01a82-7d7b-5668-b2ca-ef916e684017
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Term calendar'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_content_views:
+            -
+              target_id: fw_rows_dates
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--changelog hx-sc-rows-views-changelog'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 62f69038-a41b-57e4-a6ae-a7568e8f990f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Not sure which one is yours? <a href="/admissions/how-to-apply">See how to apply</a>.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

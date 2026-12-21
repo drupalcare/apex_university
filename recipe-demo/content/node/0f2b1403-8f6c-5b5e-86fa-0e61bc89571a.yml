@@ -1,0 +1,71 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0f2b1403-8f6c-5b5e-86fa-0e61bc89571a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5b520723-1785-5d8b-ba26-af4175837b04: node
+    f0baf152-7348-589a-b9b8-c8d244266cbd: file
+    3c99a6ba-375f-582a-a902-b00d97075e56: taxonomy_term
+    7cc25051-f544-583b-b7bb-aca11408433b: taxonomy_term
+    4ce4a2b6-4ba6-5bd3-ab60-a5d09ee0df11: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The first day, from the desk that takes the calls'
+  created:
+    -
+      value: 1795928400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-first-day-from-the-desk-that-takes-the-calls
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"The first day, from the desk that takes the calls"}'
+  fw_row_address:
+    -
+      title: 'The first day, from the desk that takes the calls'
+      options: {  }
+      target_uuid: 5b520723-1785-5d8b-ba26-af4175837b04
+      uri: 'internal:/news/first-day-of-spring'
+  fw_row_image:
+    -
+      alt: 'Drawing of the help desk with a student asking a question'
+      title: ''
+      width: 1600
+      height: 1280
+      entity: f0baf152-7348-589a-b9b8-c8d244266cbd
+  fw_row_kicker:
+    -
+      value: 'December 1, 2026'
+  fw_row_list:
+    -
+      entity: 3c99a6ba-375f-582a-a902-b00d97075e56
+    -
+      entity: 7cc25051-f544-583b-b7bb-aca11408433b
+    -
+      entity: 4ce4a2b6-4ba6-5bd3-ab60-a5d09ee0df11
+  fw_row_text:
+    -
+      value: '<p>Spring classes begin on Tuesday, January 19, 2027. Students have until Friday, January 29 to add or drop a class.</p>'
+      format: fw_basic

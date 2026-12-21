@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 44c40c12-7c0c-5cde-8dfe-dc12a8e73316
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-lecture-hall-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-lecture-hall-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 10066
+  status:
+    -
+      value: true

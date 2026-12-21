@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: d55291d9-6d0a-50fe-a713-ae65e99299e1
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-welding-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-welding-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 45174
+  status:
+    -
+      value: true

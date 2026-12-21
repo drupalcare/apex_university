@@ -1,0 +1,69 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_block
+    - system
+  theme:
+    - apex_university
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-page-title
+id: apex_university_page_title
+theme: apex_university
+region: title
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: |-
+      <front>
+      /about
+      /about-this-design
+      /academics
+      /academics/colleges
+      /academics/programs
+      /academics/programs/biology-bs
+      /academics/programs/computer-science-bs
+      /academics/programs/elementary-education-bsed
+      /academics/programs/nursing-bs
+      /academics/programs/public-administration-ma
+      /academics/programs/welding-technology-certificate
+      /admissions
+      /admissions/cost-and-aid
+      /admissions/how-to-apply
+      /alumni
+      /contact
+      /dates
+      /dates/early-action-decisions
+      /dates/fall-classes-begin
+      /dates/fall-final-exams
+      /dates/priority-deadline
+      /dates/regular-decision-deadline
+      /dates/spring-classes-begin
+      /dates/winter-commencement
+      /help
+      /news
+      /news/first-day-of-spring
+      /news/nursing-rural-clinics
+      /news/student-union-reopens
+      /news/tuition-2026-27
+      /not-found
+      /research
+      /research/centers/applied-machine-learning
+      /research/centers/cascade-materials
+      /research/centers/rural-health-policy
+      /research/centers/water-and-climate
+      /search
+      /sitemap
+      /student-life
+      /user/login
+      /visit

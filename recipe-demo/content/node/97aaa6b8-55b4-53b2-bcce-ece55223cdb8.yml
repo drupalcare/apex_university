@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 97aaa6b8-55b4-53b2-bcce-ece55223cdb8
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I see my own department?'
+  created:
+    -
+      value: 1796000400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-see-my-own-department
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Tell us which program you like when you book. We will ask whether someone from that department can meet you.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can I see my own department?'

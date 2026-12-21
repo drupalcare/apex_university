@@ -1,0 +1,1023 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 645a0c81-7582-5102-b423-504fe2935dfa
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Colleges and Departments'
+  created:
+    -
+      value: 1797227499
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-colleges
+  path:
+    -
+      alias: /academics/colleges
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Six colleges, one school and 41 departments at APEX University: the deans, the program counts, the full department list and research centers."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: db038081-b005-5a7c-80d6-55a19c497ecd
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Six colleges and one school hold all 41 departments and 169 programs. If you know your department, find it in the list. If not, start with the halls.</p>'
+              format: fw_basic
+          pb_content_image_link:
+            -
+              uri: 'internal:#departments'
+              title: null
+              options: {  }
+          pb_content_image_link_title:
+            -
+              value: 'See all departments'
+          pb_content_kicker:
+            -
+              value: Academics
+          pb_content_svg_hero:
+            -
+              value: 'apex_university:university-seven-colleges-60ed7a'
+          pb_content_title:
+            -
+              value: 'Seven colleges on one river'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-masthead hx-sc-hero-masthead'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0be7419d-07fa-5e27-b90b-a2343895c992
+          bundle: 3d_carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_3dcar_lheight:
+            -
+              value: '500'
+          pb_content_3dcar_sheight:
+            -
+              value: '400'
+          pb_content_3d_car_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c4aa6755-1b85-59e7-8071-88719b421aa8
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>History, biology, languages, art and music</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_university:university-hall-arts-and-sciences'
+                  pb_content_title:
+                    -
+                      value: 'Arts and Sciences'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-colleges-cards-colleges-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0ea8cfc6-bd58-5036-bc92-132a53412f22
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Civil, electrical, mechanical and software</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_university:university-hall-engineering'
+                  pb_content_title:
+                    -
+                      value: 'Engineering and Computing'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-colleges-cards-colleges-i2
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a91bcedf-2893-54ff-953b-7203a38f6d33
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Accounting, finance, management, marketing</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_university:university-hall-business'
+                  pb_content_title:
+                    -
+                      value: Business
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-colleges-cards-colleges-i3
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bce6fc81-1038-55c1-bd24-d31a653a9198
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Nursing, health sciences and social work</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_university:university-hall-health-sciences'
+                  pb_content_title:
+                    -
+                      value: 'Health and Nursing'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-colleges-cards-colleges-i4
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 356b155b-4489-5362-952f-ac9c3a7d5763
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Teachers, special educators, school leaders</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_university:university-hall-education'
+                  pb_content_title:
+                    -
+                      value: Education
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-colleges-cards-colleges-i5
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 77b58973-edc3-597a-a7a5-229406b46220
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Farming, geology and the environment</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_university:university-hall-agriculture'
+                  pb_content_title:
+                    -
+                      value: Agriculture
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-colleges-cards-colleges-i6
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b6581448-2ebf-5dea-8308-49594d32bd46
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Government, justice and politics</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_university:university-hall-public-affairs'
+                  pb_content_title:
+                    -
+                      value: 'Public Affairs'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-colleges-cards-colleges-i7
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+          pb_content_body:
+            -
+              value: '<p>Seven doors, and what is taught behind each one.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Walk past every hall'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_3d_caro_breakpoints:
+            -
+              value: pb__992
+          pb_display_3d_car_style:
+            -
+              value: coverflow
+          pb_display_3d_play_stop:
+            -
+              value: 6000
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel-3d pb-sl-carousel-3d--showcase hx-sc-gallery-carousel-three-d-showcase'
+          pb_display_width:
+            -
+              value: pb__pmw_100
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f87e9a4c-fa0c-586c-82b2-dbc35f92ca5a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<table><caption>The dean, programs and departments of each one</caption><thead><tr><th scope="col">College or school</th><th scope="col">Dean</th><th scope="col">Programs</th><th scope="col">Departments</th></tr></thead><tbody><tr><th scope="row"><span id="college-arts-and-sciences">College of Arts and Sciences</span></th><td>Dr. Priya Raghunathan</td><td>62</td><td>14</td></tr><tr><th scope="row"><span id="college-engineering">College of Engineering and Computing</span></th><td>Dr. Marcus Feld</td><td>24</td><td>6</td></tr><tr><th scope="row"><span id="college-business">College of Business</span></th><td>Dr. Angela Ruiz-Moreno</td><td>19</td><td>5</td></tr><tr><th scope="row"><span id="college-health">College of Health Sciences and Nursing</span></th><td>Dr. Karen Osei</td><td>21</td><td>5</td></tr><tr><th scope="row"><span id="college-education">College of Education</span></th><td>Dr. Thomas Reilly</td><td>16</td><td>4</td></tr><tr><th scope="row"><span id="college-agriculture">College of Agriculture and Environmental Science</span></th><td>Dr. Lin Zhao</td><td>15</td><td>4</td></tr><tr><th scope="row"><span id="college-public-affairs">School of Public Affairs</span></th><td>Dr. Robert Kessler</td><td>12</td><td>3</td></tr></tbody><tfoot><tr><th scope="row">The whole university</th><td>Seven deans</td><td>169</td><td>41</td></tr></tfoot></table>'
+              format: fw_full
+          pb_content_title:
+            -
+              value: 'Six colleges and one school'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--table hx-sc-intro-simple-table'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5deff686-be29-5d35-b69f-c0eb4573df0f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="departments">All 41 departments</h2><p>Pick a first letter. Each department links to its college and dean.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: de036b74-7b46-599c-a652-61169a9c37e0
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_tabs_departments
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjt-contents
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8391f158-6da4-543e-9783-cae7a5fa2688
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Together the nine held $90.4 million in awards last year.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Four of our nine research centers'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 74d60e49-7e64-5334-a029-fe657e6a7b87
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8b06fb52-5963-5889-a889-1a904f3ccb4b
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fef6583f-4560-597d-b8bd-caec4b53babf
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Mapping drought risk along 900 miles of river, with eleven undergraduates on the team.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_university:university-center-water-5f6345'
+                          pb_content_title:
+                            -
+                              value: 'Center for Water and Climate Resilience'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-colleges-gallery-centers-2-i1-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b0ab5a58-3aac-5768-a261-b17c3fb31992
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e3ba468e-907f-5ef1-a3a6-c2089ab9f076
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Health care in small towns and farm country, studied close to home.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_university:university-center-rural-health-14180e'
+                          pb_content_title:
+                            -
+                              value: 'Institute for Rural Health Policy'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-colleges-gallery-centers-2-i2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9c9350a2-de4a-51f1-878b-94f79492c597
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1cfc7a64-f0bb-5621-90e2-863145bdad8d
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Where engineers and scientists find out what a material can take.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_university:university-center-materials-2a5671'
+                          pb_content_title:
+                            -
+                              value: 'Cascade Materials Laboratory'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-colleges-gallery-centers-2-i3-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f9926285-8ee9-5b33-8285-66781ab1d7e1
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a6a5aae2-0e21-5abe-b916-2c81caef9141
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Computing put to work on other people’s questions.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_university:university-center-machine-learning-229ad6'
+                          pb_content_title:
+                            -
+                              value: 'Center for Applied Machine Learning'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-colleges-gallery-centers-2-i4-i1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: play
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--slideshow-tide hx-sc-band-slideshow-tide'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_opacity
+          pb_display_slide_play_label:
+            -
+              value: true
+          pb_display_slide_play_stop:
+            -
+              value: 9000
+          pb_display_slide_prev_next:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 27b3ad94-7cf0-5998-accf-c20aa8b34b91
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d0962e97-8e58-52de-b5a1-0b5488ec6eed
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-directory-f49ebd'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-colleges-closing-directory-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 11a094a2-4529-5e4b-97bc-5a9cfe0ee91b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Ask the front desk for anyone on the faculty or staff by name, title, department, office or research area. We will point you to the right door.</p><dl><dt>faculty and staff</dt><dd>1,340</dd><dt>departments</dt><dd>41</dd><dt>research centers</dt><dd>9</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      uri: 'tel:+15555550100'
+                      title: 'Call the front desk'
+                      options: {  }
+                  pb_content_link_secondary:
+                    -
+                      uri: 'mailto:info@apex-university.example'
+                      title: 'Write to us'
+                      options: {  }
+                  pb_content_title:
+                    -
+                      value: 'Looking for a person?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-colleges-closing-directory-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

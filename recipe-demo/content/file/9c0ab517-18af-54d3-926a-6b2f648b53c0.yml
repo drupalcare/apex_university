@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 9c0ab517-18af-54d3-926a-6b2f648b53c0
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-center-machine-learning-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-center-machine-learning-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 10958
+  status:
+    -
+      value: true

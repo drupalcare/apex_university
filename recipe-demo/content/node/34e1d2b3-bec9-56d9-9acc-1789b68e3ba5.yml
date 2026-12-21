@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 34e1d2b3-bec9-56d9-9acc-1789b68e3ba5
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do I have to book?'
+  created:
+    -
+      value: 1796011200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-i-have-to-book
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Call first. Booking means a student guide is at the desk when you arrive. Call (555) 555-0100 on a weekday.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Do I have to book?'

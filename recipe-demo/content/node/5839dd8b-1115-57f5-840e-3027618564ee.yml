@@ -1,0 +1,1389 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5839dd8b-1115-57f5-840e-3027618564ee
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    acfa1edf-efbc-50ee-83f3-a0370e2c228f: node
+    645a0c81-7582-5102-b423-504fe2935dfa: node
+    10824972-ed86-5b52-8ca4-2ce7fd01c725: node
+    6a3a6544-57b1-5150-9c95-25b142eb49c3: node
+    3f4f2eec-8b84-5a46-9a0e-1fea8b4fd836: node
+    b56f25c4-1a7e-5fc9-8163-1378ec1e41dc: node
+    a018eaf4-b7ed-5ff8-b96a-0b099b2ba19f: node
+    ded8cc5f-57e8-590f-8bdb-3e0aebd5fcb4: node
+    4563f230-62a6-5f42-8c1b-2417d06b0d65: node
+    211872e0-e177-5684-bcd9-6d66daf7adb3: node
+    eb4568e7-9eb9-5e5e-bb87-113dd4e7a7f2: node
+    9cde5af3-2bcd-524e-b6ba-6ff61c0c8b76: node
+    507cb5f4-6354-58f6-a079-e78fed5d9362: node
+    afc3ac87-daba-599c-a45b-8e805cbee78f: node
+    ee6e40af-0538-5cc5-92a6-c3fb1d63f9f5: node
+    8e22094c-5dc9-5eb1-afc8-6dd405f79edc: node
+    d7d00c13-b43a-50fd-8a65-e81a35bfc422: node
+    f0eab607-bb07-56c6-846c-c08abca6adab: node
+    735d67bd-2cb1-5c79-8d0e-8784f9f28280: node
+    912d67e7-902d-5250-99f9-88d3623f1f48: node
+    0427776d-8522-513d-976c-dbbc07135531: node
+    0fab7299-c712-537c-b86d-560c2f14677e: node
+    d44e49aa-39c2-5258-9aac-c41a34363860: node
+    6b9fbf7a-f226-5929-9420-deda87258251: node
+    59b99696-fc2d-5a52-85a0-f22b60d31a37: node
+    1590f8d7-a111-5711-bd68-a071184235f7: node
+    4ce0e208-6b2d-5eb4-88df-3cd3ba450a00: node
+    dd2447a2-f3e4-5451-b195-0a194788cedc: node
+    5b520723-1785-5d8b-ba26-af4175837b04: node
+    44ee897f-489e-593d-b29b-5f1df37bcdcd: node
+    f3782706-04f2-5b9b-899d-bc9ce0c8eeac: node
+    da39725a-05a4-5a04-8f0b-c89a09c6c415: node
+    6c1efab2-908a-5892-bee4-4c78c0bf904b: node
+    6dd86a32-8754-5dac-b7de-e5e1fed5deaa: node
+    21871249-2e69-5ba1-a61e-96881d731f88: node
+    b2db0340-0130-50c1-af92-c0d33ba9f79b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Site map'
+  created:
+    -
+      value: 1797227499
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sitemap
+  path:
+    -
+      alias: /sitemap
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Every page of APEX University in one list, grouped by section, with a link to each page of the site."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 50336a3a-76de-5967-a649-3fea291652c3
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every page of APEX University, by section.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Site map'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 08b85db9-2e0a-57b6-a533-38322a52f274
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Academics
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f3f5174a-6ca0-5efd-ac5e-a353b2ca498d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Academics
+                      options: {  }
+                      target_uuid: acfa1edf-efbc-50ee-83f3-a0370e2c228f
+                      uri: 'internal:/academics'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-academics-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b08be08f-ee85-597f-851c-8729d8c5ea34
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Colleges and Departments'
+                      options: {  }
+                      target_uuid: 645a0c81-7582-5102-b423-504fe2935dfa
+                      uri: 'internal:/academics/colleges'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-academics-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 563bba5d-0835-51e1-b474-1e47dc824671
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Programs
+                      options: {  }
+                      target_uuid: 10824972-ed86-5b52-8ca4-2ce7fd01c725
+                      uri: 'internal:/academics/programs'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-academics-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1a71868b-9a20-5844-898f-5bed99df5853
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Nursing (B.S.)'
+                      options: {  }
+                      target_uuid: 6a3a6544-57b1-5150-9c95-25b142eb49c3
+                      uri: 'internal:/academics/programs/nursing-bs'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-academics-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 95b635db-3d01-5346-845b-7c7561ff120a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Computer Science (B.S.)'
+                      options: {  }
+                      target_uuid: 3f4f2eec-8b84-5a46-9a0e-1fea8b4fd836
+                      uri: 'internal:/academics/programs/computer-science-bs'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-academics-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 916947b3-8b82-53c5-9db2-2076c8dbfb1f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Biology (B.S.)'
+                      options: {  }
+                      target_uuid: b56f25c4-1a7e-5fc9-8163-1378ec1e41dc
+                      uri: 'internal:/academics/programs/biology-bs'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-academics-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8464e5c1-6556-5c48-933f-fb8ea68008ae
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Elementary Education (B.S.Ed.)'
+                      options: {  }
+                      target_uuid: a018eaf4-b7ed-5ff8-b96a-0b099b2ba19f
+                      uri: 'internal:/academics/programs/elementary-education-bsed'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-academics-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8446c934-49fd-5566-9a6e-40cf59f9f03f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: "Public Administration (master's)"
+                      options: {  }
+                      target_uuid: ded8cc5f-57e8-590f-8bdb-3e0aebd5fcb4
+                      uri: 'internal:/academics/programs/public-administration-ma'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-academics-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 800974e3-2573-54f0-a74d-aadc67d9ca75
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Welding Technology (certificate)'
+                      options: {  }
+                      target_uuid: 4563f230-62a6-5f42-8c1b-2417d06b0d65
+                      uri: 'internal:/academics/programs/welding-technology-certificate'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-academics-i9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9dba9628-2a18-5e4c-aeb5-f86434616a93
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Admissions
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2bc6c9db-22bb-5cbb-ba39-1aebb3ea1151
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Admissions and Aid'
+                      options: {  }
+                      target_uuid: 211872e0-e177-5684-bcd9-6d66daf7adb3
+                      uri: 'internal:/admissions'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-admissions-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5f6cdf8a-acc0-5287-b1ae-75d98cf73464
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How to apply'
+                      options: {  }
+                      target_uuid: eb4568e7-9eb9-5e5e-bb87-113dd4e7a7f2
+                      uri: 'internal:/admissions/how-to-apply'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-admissions-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 113184a4-4c9b-5e7d-af6b-9fb898eed4f5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Tuition, cost and financial aid'
+                      options: {  }
+                      target_uuid: 9cde5af3-2bcd-524e-b6ba-6ff61c0c8b76
+                      uri: 'internal:/admissions/cost-and-aid'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-admissions-i3
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: df64eb81-cfcd-55ee-b4cb-951b115a461d
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Research
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4bbe8167-d218-5d3b-840d-f5e8afd61b6e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Research
+                      options: {  }
+                      target_uuid: 507cb5f4-6354-58f6-a079-e78fed5d9362
+                      uri: 'internal:/research'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-research-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fc04dc4a-c1c0-550e-b3ad-d78955296ca2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Center for Water and Climate Resilience'
+                      options: {  }
+                      target_uuid: afc3ac87-daba-599c-a45b-8e805cbee78f
+                      uri: 'internal:/research/centers/water-and-climate'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-research-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2be03f33-5973-5e8a-87fa-5703b9e88671
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Institute for Rural Health Policy'
+                      options: {  }
+                      target_uuid: ee6e40af-0538-5cc5-92a6-c3fb1d63f9f5
+                      uri: 'internal:/research/centers/rural-health-policy'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-research-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9a79bfa9-ed62-59a9-868d-3386acab3197
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Cascade Materials Laboratory'
+                      options: {  }
+                      target_uuid: 8e22094c-5dc9-5eb1-afc8-6dd405f79edc
+                      uri: 'internal:/research/centers/cascade-materials'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-research-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7c6a77c3-b468-5872-899d-b4d30945dbe2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Center for Applied Machine Learning'
+                      options: {  }
+                      target_uuid: d7d00c13-b43a-50fd-8a65-e81a35bfc422
+                      uri: 'internal:/research/centers/applied-machine-learning'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-research-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2b302021-e360-5711-9191-0500a2dd220f
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Dates
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 56ad97b4-addd-5301-8b8b-262df40ebc4d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Dates to know'
+                      options: {  }
+                      target_uuid: f0eab607-bb07-56c6-846c-c08abca6adab
+                      uri: 'internal:/dates'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-dates-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f29e00be-ea3c-5edb-a1ed-fdfb54faba92
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Fall final exams'
+                      options: {  }
+                      target_uuid: 735d67bd-2cb1-5c79-8d0e-8784f9f28280
+                      uri: 'internal:/dates/fall-final-exams'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-dates-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a8ab8b3b-6dc6-5602-9fc6-65116cda207c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Winter commencement'
+                      options: {  }
+                      target_uuid: 912d67e7-902d-5250-99f9-88d3623f1f48
+                      uri: 'internal:/dates/winter-commencement'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-dates-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9e2a3a64-1142-590d-a1f3-fc9be684f427
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Early Action decisions are released'
+                      options: {  }
+                      target_uuid: 0427776d-8522-513d-976c-dbbc07135531
+                      uri: 'internal:/dates/early-action-decisions'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-dates-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fa824190-b0ef-5c9e-831f-555f289c76fe
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Priority deadline for Fall 2027'
+                      options: {  }
+                      target_uuid: 0fab7299-c712-537c-b86d-560c2f14677e
+                      uri: 'internal:/dates/priority-deadline'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-dates-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bd77da03-be36-5985-a2b3-651b6524ee9a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Spring classes begin'
+                      options: {  }
+                      target_uuid: d44e49aa-39c2-5258-9aac-c41a34363860
+                      uri: 'internal:/dates/spring-classes-begin'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-dates-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0a665b3b-b58c-5b96-be90-c475a0f44a9b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Regular decision deadline'
+                      options: {  }
+                      target_uuid: 6b9fbf7a-f226-5929-9420-deda87258251
+                      uri: 'internal:/dates/regular-decision-deadline'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-dates-i7
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 79a5aa9e-9292-53d1-bd26-b06a26fd0a61
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: News
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ad28bc00-f06c-565f-93ff-d7d886ae4af5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'University news'
+                      options: {  }
+                      target_uuid: 59b99696-fc2d-5a52-85a0-f22b60d31a37
+                      uri: 'internal:/news'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 124ca475-2dbb-5c21-8451-a6d67cc7e7f5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ridgeway Student Union reopens after a $31 million renovation'
+                      options: {  }
+                      target_uuid: 1590f8d7-a111-5711-bd68-a071184235f7
+                      uri: 'internal:/news/student-union-reopens'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 24c639c8-be55-5d63-87cf-78cef7eec1e1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Nursing students staff four rural health screening clinics'
+                      options: {  }
+                      target_uuid: 4ce0e208-6b2d-5eb4-88df-3cd3ba450a00
+                      uri: 'internal:/news/nursing-rural-clinics'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: eb1933fe-f903-54cc-b64f-d81244ca92a2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Board approves 2026-27 tuition at a 1.9 percent increase'
+                      options: {  }
+                      target_uuid: dd2447a2-f3e4-5451-b195-0a194788cedc
+                      uri: 'internal:/news/tuition-2026-27'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6517033d-11d1-5cc3-a1fc-67df30248f71
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The first day, from the desk that takes the calls'
+                      options: {  }
+                      target_uuid: 5b520723-1785-5d8b-ba26-af4175837b04
+                      uri: 'internal:/news/first-day-of-spring'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8f482323-d5d7-5a24-aa5e-355d403c033c
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Campus life'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2d4e30e2-3c4b-5666-b32a-87093a113e28
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Student life'
+                      options: {  }
+                      target_uuid: 44ee897f-489e-593d-b29b-5f1df37bcdcd
+                      uri: 'internal:/student-life'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-campus-life-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 808dd23d-0dbe-5297-9d11-01eb266bafd3
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Visit the campus'
+                      options: {  }
+                      target_uuid: f3782706-04f2-5b9b-899d-bc9ce0c8eeac
+                      uri: 'internal:/visit'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-campus-life-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c19f435e-f412-55af-a526-77febcf0f0a0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Alumni
+                      options: {  }
+                      target_uuid: da39725a-05a4-5a04-8f0b-c89a09c6c415
+                      uri: 'internal:/alumni'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-campus-life-i3
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 428b9ffe-d864-5cda-8f15-2e8723b2e62d
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'About and help'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b94d22cd-8b57-5db4-91a5-2e4144c74707
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About APEX University'
+                      options: {  }
+                      target_uuid: 6c1efab2-908a-5892-bee4-4c78c0bf904b
+                      uri: 'internal:/about'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-and-help-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 24c11be6-83c7-56ff-89ea-da69dccfecb2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Contact and directory'
+                      options: {  }
+                      target_uuid: 6dd86a32-8754-5dac-b7de-e5e1fed5deaa
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-and-help-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 28437bd1-8eb9-5700-8aa7-e8b1e7209c6d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Help center'
+                      options: {  }
+                      target_uuid: 21871249-2e69-5ba1-a61e-96881d731f88
+                      uri: 'internal:/help'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-and-help-i3
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 447ca7a4-18bb-571b-b7c9-a99f284a183a
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'This site'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 816d91f6-cb9e-58cc-9426-c5afad842592
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 77775527-8782-5dd8-b4cd-3e06939a9683
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About this design'
+                      options: {  }
+                      target_uuid: b2db0340-0130-50c1-af92-c0d33ba9f79b
+                      uri: 'internal:/about-this-design'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i2
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0174d2ae-b4df-5a01-a17d-d4c41f17ac46
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    927ad75a-bc3f-5152-89f8-acc11828487c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Delacroix Lecture in Science and Society'
+  created:
+    -
+      value: 1795978800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-delacroix-lecture-in-science-and-society
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '11 Feb 2027, Campus'
+  fw_row_list:
+    -
+      entity: 927ad75a-bc3f-5152-89f8-acc11828487c
+  fw_row_text:
+    -
+      value: '<p>The 2027 lecture, on a Thursday early in the spring term.</p>'
+      format: fw_basic

@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d0cf67e2-f5b5-5ccb-bc9f-801fc78d0f77
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    d44e49aa-39c2-5258-9aac-c41a34363860: node
+    e716e340-2a21-5b90-8e23-473e3d133a62: file
+    ad555ef9-c1e1-5bd0-b9b4-ab11cddf24e9: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Spring classes begin'
+  created:
+    -
+      value: 1796119200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-spring-classes-begin
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Spring classes begin'
+      options: {  }
+      target_uuid: d44e49aa-39c2-5258-9aac-c41a34363860
+      uri: 'internal:/dates/spring-classes-begin'
+  fw_row_image:
+    -
+      alt: 'Spring classes begin'
+      title: ''
+      width: 1600
+      height: 1600
+      entity: e716e340-2a21-5b90-8e23-473e3d133a62
+  fw_row_kicker:
+    -
+      value: 'Jan 19, 2027'
+  fw_row_label:
+    -
+      value: Classes
+  fw_row_list:
+    -
+      entity: ad555ef9-c1e1-5bd0-b9b4-ab11cddf24e9
+  fw_row_text:
+    -
+      value: '<p>The first day of teaching. You have until January 29 to add or drop a class.</p>'
+      format: fw_basic

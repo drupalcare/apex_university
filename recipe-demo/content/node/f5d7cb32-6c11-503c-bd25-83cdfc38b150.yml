@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f5d7cb32-6c11-503c-bd25-83cdfc38b150
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0427776d-8522-513d-976c-dbbc07135531: node
+    7dddc79e-39f9-5851-a275-0b166bbb8f0b: file
+    29418d5d-5e94-54bf-908e-24f5ad5a02e3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Early Action decisions are released'
+  created:
+    -
+      value: 1795892400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-early-action-decisions-are-released-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Early Action decisions are released'
+      options: {  }
+      target_uuid: 0427776d-8522-513d-976c-dbbc07135531
+      uri: 'internal:/dates/early-action-decisions'
+  fw_row_image:
+    -
+      alt: 'Drawing of an application form'
+      title: ''
+      width: 1600
+      height: 1600
+      entity: 7dddc79e-39f9-5851-a275-0b166bbb8f0b
+  fw_row_kicker:
+    -
+      value: 'December 20, 2026'
+  fw_row_label:
+    -
+      value: 'Everyone who applied by November 1 learns the result.'
+  fw_row_list:
+    -
+      entity: 29418d5d-5e94-54bf-908e-24f5ad5a02e3

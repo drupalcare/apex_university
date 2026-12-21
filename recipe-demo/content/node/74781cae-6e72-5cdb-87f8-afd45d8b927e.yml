@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 74781cae-6e72-5cdb-87f8-afd45d8b927e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    f88e78ee-6d60-5843-b0a9-f65411f3e33f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Fall final exams'
+  created:
+    -
+      value: 1796054400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-fall-final-exams-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '7–11 Dec 2026, Classes'
+  fw_row_list:
+    -
+      entity: f88e78ee-6d60-5843-b0a9-f65411f3e33f
+  fw_row_text:
+    -
+      value: '<p>The last week of the Fall 2026 term, Monday to Friday.</p>'
+      format: fw_basic

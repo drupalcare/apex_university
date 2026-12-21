@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0d27e9e9-6b1e-59fb-904c-12ae3bc69f27
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    927ad75a-bc3f-5152-89f8-acc11828487c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Winter commencement'
+  created:
+    -
+      value: 1795989600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-winter-commencement-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '19 Dec 2026, Campus'
+  fw_row_list:
+    -
+      entity: 927ad75a-bc3f-5152-89f8-acc11828487c
+  fw_row_text:
+    -
+      value: '<p>Students who finish this term receive their degrees.</p>'
+      format: fw_basic

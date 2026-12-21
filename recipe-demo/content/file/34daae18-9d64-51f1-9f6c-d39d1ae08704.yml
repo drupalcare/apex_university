@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 34daae18-9d64-51f1-9f6c-d39d1ae08704
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-elementary-education-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-elementary-education-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 34972
+  status:
+    -
+      value: true

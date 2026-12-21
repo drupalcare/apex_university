@@ -1,0 +1,228 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d7075bfd-bb90-59ec-a6fb-4aaad43c4b19
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    acfa1edf-efbc-50ee-83f3-a0370e2c228f: node
+    211872e0-e177-5684-bcd9-6d66daf7adb3: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Page not found'
+  created:
+    -
+      value: 1797227499
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-error-page
+  path:
+    -
+      alias: /not-found
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"This page of APEX University cannot be found. Go on to one of the main pages, or use the search to find what you came for."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1275debb-e64a-5f2a-b564-809a905dcdec
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The address may have changed, or the page may have moved. Check the spelling in the address bar, or go on from one of these pages.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Page not found'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f378d1b7-6b6f-5099-b445-e48cb09e943a
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 207ed21e-123f-5d13-a769-5f2d8af5a961
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'APEX University is a public university in Riverton with 169 degree and certificate programs, seven colleges and 18,400 students.'
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c956c33d-c324-524f-80c9-273c5c5b8a70
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Study at APEX University: 12 areas, five levels from microcredential to doctorate, and classes on campus, online, evenings and weekends.'
+                  pb_content_link_section_url:
+                    -
+                      title: Academics
+                      options: {  }
+                      target_uuid: acfa1edf-efbc-50ee-83f3-a0370e2c228f
+                      uri: 'internal:/academics'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 32fab314-1ce2-5a7b-a58a-f939c24c154c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'How to apply to APEX University for Fall 2027: four routes, three steps, the deadlines and answers to the questions applicants ask.'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Admissions and Aid'
+                      options: {  }
+                      target_uuid: 211872e0-e177-5684-bcd9-6d66daf7adb3
+                      uri: 'internal:/admissions'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 34811114-571c-5c09-8c73-54813e077a1c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Type a word or two and see every page of the site that matches.'
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/search'
+                      title: Search
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

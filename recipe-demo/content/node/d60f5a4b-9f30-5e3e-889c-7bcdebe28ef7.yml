@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d60f5a4b-9f30-5e3e-889c-7bcdebe28ef7
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0427776d-8522-513d-976c-dbbc07135531: node
+    7dddc79e-39f9-5851-a275-0b166bbb8f0b: file
+    ad555ef9-c1e1-5bd0-b9b4-ab11cddf24e9: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Early Action decisions are released'
+  created:
+    -
+      value: 1796126400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-early-action-decisions-are-released
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Early Action decisions are released'
+      options: {  }
+      target_uuid: 0427776d-8522-513d-976c-dbbc07135531
+      uri: 'internal:/dates/early-action-decisions'
+  fw_row_image:
+    -
+      alt: 'Early Action decisions are released'
+      title: ''
+      width: 1600
+      height: 1600
+      entity: 7dddc79e-39f9-5851-a275-0b166bbb8f0b
+  fw_row_kicker:
+    -
+      value: 'Dec 20, 2026'
+  fw_row_label:
+    -
+      value: Admissions
+  fw_row_list:
+    -
+      entity: ad555ef9-c1e1-5bd0-b9b4-ab11cddf24e9
+  fw_row_text:
+    -
+      value: '<p>Everyone who applied by November 1 learns the result.</p>'
+      format: fw_basic

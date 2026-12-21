@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ebf2097e-caf9-5b76-9c6d-bcc0de59d7e6
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e5acdeab-01ce-5faf-8304-70035312c87e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Seven departments'
+  created:
+    -
+      value: 1795960800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-seven-departments
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: e5acdeab-01ce-5faf-8304-70035312c87e
+  fw_row_tab:
+    -
+      value: 'K to M'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="#college-health">Kinesiology</a> Health Sciences and Nursing</li><li><a href="#college-business">Management</a> Business</li><li><a href="#college-business">Marketing</a> Business</li><li><a href="#college-arts-and-sciences">Mathematics</a> Arts and Sciences</li><li><a href="#college-engineering">Mechanical Engineering</a> Engineering and Computing</li><li><a href="#college-arts-and-sciences">Modern Languages</a> Arts and Sciences</li><li><a href="#college-arts-and-sciences">Music</a> Arts and Sciences</li></ul>'
+      format: fw_basic

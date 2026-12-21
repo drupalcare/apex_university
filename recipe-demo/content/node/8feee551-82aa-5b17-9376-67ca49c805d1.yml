@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8feee551-82aa-5b17-9376-67ca49c805d1
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I change my program later?'
+  created:
+    -
+      value: 1795946400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-change-my-program-later
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. Talk to your advisor first, so the credits you have earned count for as much as they can.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can I change my program later?'

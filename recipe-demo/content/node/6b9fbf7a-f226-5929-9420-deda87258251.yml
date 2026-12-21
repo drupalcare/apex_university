@@ -1,0 +1,318 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6b9fbf7a-f226-5929-9420-deda87258251
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    fa3d2c5a-5472-5615-8720-4e831f9d2a60: file
+    f0eab607-bb07-56c6-846c-c08abca6adab: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Regular decision deadline'
+  created:
+    -
+      value: 1795914000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-regular-deadline
+  path:
+    -
+      alias: /dates/regular-decision-deadline
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: online
+  apex_event_start:
+    -
+      value: '2027-03-02T05:59:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: course
+  apex_featured_image:
+    -
+      alt: 'Drawing of a form for aid'
+      title: ''
+      width: 1600
+      height: 907
+      entity: fa3d2c5a-5472-5615-8720-4e831f9d2a60
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 40ae3bc7-80d8-5462-a123-527ffb196b00
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Monday, March 1, 2027</p><h1>Regular decision deadline</h1><p>The last day to apply for Fall 2027, and the deadline for the federal aid form.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3abef93f-add5-5545-a97d-1a21576e8966
+          bundle: wg_dates_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--dates hx-sc-facts-widget-dates'
+          wg_content_dates_place:
+            -
+              value: 'Online, until 11:59 pm'
+          wg_content_dates_range:
+            -
+              value: '2027-03-01'
+              end_value: '2027-03-01'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f05ee8a9-60be-5990-829e-f9a0a0fb7f4a
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 900c503f-c2b4-544e-9155-dc1e1e3a2144
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-calendar-page-ed3d4a'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-regular-deadline-details-and-what-to-do-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1690c7c7-d97c-5889-bad9-5e4b5e5350d8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>This is the last day to apply for Fall 2027, and the deadline for the federal aid form. The application takes about 40 minutes and needs no test score. If you plan to ask for aid, send the aid form by the same day.</p><table><tbody><tr><th scope="row">Date</th><td>Monday, March 1, 2027</td></tr><tr><th scope="row">Time</th><td>Until 11:59 pm, Riverton time</td></tr><tr><th scope="row">Place</th><td>Online: how to apply</td></tr><tr><th scope="row">Office</th><td>Admissions, (555) 555-0100</td></tr></tbody></table><p><a href="/dates/priority-deadline">Applying for scholarships too? The priority deadline is January 15, 2027.</a></p>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: 'The last day to apply'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-regular-deadline-details-and-what-to-do-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b1ec574f-8cec-5af9-8b07-2c27b076a0b0
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Also coming up</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All dates to know'
+              options: {  }
+              target_uuid: f0eab607-bb07-56c6-846c-c08abca6adab
+              uri: 'internal:/dates'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ecc259e2-096e-56f2-8531-9e52f7c1b5fd
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_next_dates_5
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  apex_summary:
+    -
+      value: 'The last day to apply for Fall 2027, and the deadline for the federal aid form.'
+  field_meta_tags:
+    -
+      value: '{"description":"The regular decision deadline for Fall 2027 is Monday, March 1, 2027. The last day to apply, and the deadline for the federal aid form."}'

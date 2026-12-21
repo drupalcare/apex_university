@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a99d1027-a980-5bf2-bd7c-bee7b055b7c4
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-student-union-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-student-union-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 11887
+  status:
+    -
+      value: true

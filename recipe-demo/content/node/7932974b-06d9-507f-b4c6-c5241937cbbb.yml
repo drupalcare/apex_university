@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7932974b-06d9-507f-b4c6-c5241937cbbb
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    927ad75a-bc3f-5152-89f8-acc11828487c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Spring classes begin'
+  created:
+    -
+      value: 1795986000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-spring-classes-begin-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '19 Jan 2027, Spring term'
+  fw_row_list:
+    -
+      entity: 927ad75a-bc3f-5152-89f8-acc11828487c
+  fw_row_text:
+    -
+      value: '<p>The first day of teaching for the Spring 2027 term.</p>'
+      format: fw_basic

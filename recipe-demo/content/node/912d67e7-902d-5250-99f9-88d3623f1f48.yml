@@ -1,0 +1,318 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 912d67e7-902d-5250-99f9-88d3623f1f48
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    73d0c678-439f-5a71-ba6e-9c211b279719: file
+    f0eab607-bb07-56c6-846c-c08abca6adab: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Winter commencement'
+  created:
+    -
+      value: 1796090400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-winter-commencement
+  path:
+    -
+      alias: /dates/winter-commencement
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_start:
+    -
+      value: '2026-12-19T15:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: performance
+  apex_featured_image:
+    -
+      alt: 'Drawing of graduates in gowns throwing their caps on the lawn'
+      title: ''
+      width: 1600
+      height: 1600
+      entity: 73d0c678-439f-5a71-ba6e-9c211b279719
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 163ca3bf-de94-576d-b497-7f66e76c75de
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Saturday, December 19, 2026</p><h1>Winter commencement</h1><p>Graduates who finish this term receive their degrees.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2360d5b3-5a55-52aa-85f4-e0177cf9653f
+          bundle: wg_dates_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--dates hx-sc-facts-widget-dates'
+          wg_content_dates_place:
+            -
+              value: 'The commencement lawn'
+          wg_content_dates_range:
+            -
+              value: '2026-12-19'
+              end_value: '2026-12-19'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b0f2879b-44d9-5fbd-93d0-d766a5a95d28
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fa88edeb-d8d3-5bdb-be56-456084690d92
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-calendar-page-ed3d4a'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-winter-commencement-details-and-what-to-do-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d2ee1489-b7c6-5c90-9cdb-d331d7e16517
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>If you expect to finish this term, check your degree with your advisor, then with the Office of the Registrar. The Registrar''s office has the details for graduates and for the guests who come with them.</p><table><tbody><tr><th scope="row">Date</th><td>Saturday, December 19, 2026</td></tr><tr><th scope="row">Time</th><td>Starts at 9:00 am. The Registrar sends each graduate the full schedule.</td></tr><tr><th scope="row">Place</th><td>The commencement lawn, on the Riverton campus</td></tr><tr><th scope="row">Office</th><td>Office of the Registrar, (555) 555-0140</td></tr></tbody></table><p><a href="/dates/early-action-decisions">The next day, Early Action decisions are released: December 20, 2026.</a></p>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: 'Before the day'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-winter-commencement-details-and-what-to-do-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 97df43c7-d19b-5df9-9ce7-eb400acbbd50
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Also coming up</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All dates to know'
+              options: {  }
+              target_uuid: f0eab607-bb07-56c6-846c-c08abca6adab
+              uri: 'internal:/dates'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8bd4428f-dbfc-58a4-8f11-5827755a9476
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_next_dates_2
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  apex_summary:
+    -
+      value: 'Graduates who finish this term receive their degrees.'
+  field_meta_tags:
+    -
+      value: '{"description":"Winter commencement is on Saturday, December 19, 2026. Graduates who finish this term receive their degrees. Where to ask for details."}'

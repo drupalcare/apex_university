@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 3cc5e9ab-70a4-5424-90a1-35f589f031d1
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-computer-science-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-computer-science-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 30249
+  status:
+    -
+      value: true

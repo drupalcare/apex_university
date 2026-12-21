@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:e56e8570-1b07-595b-a31f-959830e47d2b'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_university
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-footer-block-block-footer-first-one
+id: apex_university_footer_first_1
+theme: apex_university
+region: footer_first
+weight: 0
+provider: null
+plugin: 'block_content:e56e8570-1b07-595b-a31f-959830e47d2b'
+settings:
+  id: 'block_content:e56e8570-1b07-595b-a31f-959830e47d2b'
+  label: 'Find us'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

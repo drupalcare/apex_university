@@ -1,0 +1,71 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fe2c0b30-20c3-5e87-a5d8-7e8a2421065b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1590f8d7-a111-5711-bd68-a071184235f7: node
+    a99d1027-a980-5bf2-bd7c-bee7b055b7c4: file
+    3c99a6ba-375f-582a-a902-b00d97075e56: taxonomy_term
+    b3b131bc-466a-503f-93f6-3c557e8ea319: taxonomy_term
+    4ce4a2b6-4ba6-5bd3-ab60-a5d09ee0df11: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Ridgeway Student Union reopens after a $31 million renovation'
+  created:
+    -
+      value: 1795932000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-ridgeway-student-union-reopens-after-a-31-million-renovation
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Ridgeway Student Union reopens after a $31 million renovation"}'
+  fw_row_address:
+    -
+      title: 'Ridgeway Student Union reopens after a $31 million renovation'
+      options: {  }
+      target_uuid: 1590f8d7-a111-5711-bd68-a071184235f7
+      uri: 'internal:/news/student-union-reopens'
+  fw_row_image:
+    -
+      alt: 'Drawing of students outside the reopened student union'
+      title: ''
+      width: 1600
+      height: 933
+      entity: a99d1027-a980-5bf2-bd7c-bee7b055b7c4
+  fw_row_kicker:
+    -
+      value: 'December 3, 2026'
+  fw_row_list:
+    -
+      entity: 3c99a6ba-375f-582a-a902-b00d97075e56
+    -
+      entity: b3b131bc-466a-503f-93f6-3c557e8ea319
+    -
+      entity: 4ce4a2b6-4ba6-5bd3-ab60-a5d09ee0df11
+  fw_row_text:
+    -
+      value: '<p>Two dining venues, a 24-hour study floor, and an elevator that now reaches the food pantry in the basement.</p>'
+      format: fw_basic

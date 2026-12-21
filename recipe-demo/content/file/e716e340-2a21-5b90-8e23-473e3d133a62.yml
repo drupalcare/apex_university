@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: e716e340-2a21-5b90-8e23-473e3d133a62
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-on-campus-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-on-campus-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17237
+  status:
+    -
+      value: true

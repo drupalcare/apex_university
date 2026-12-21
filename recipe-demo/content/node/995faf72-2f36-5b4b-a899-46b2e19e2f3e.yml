@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 995faf72-2f36-5b4b-a899-46b2e19e2f3e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    927ad75a-bc3f-5152-89f8-acc11828487c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Fall classes begin'
+  created:
+    -
+      value: 1795975200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-fall-classes-begin-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '23 Aug 2027, Fall term'
+  fw_row_list:
+    -
+      entity: 927ad75a-bc3f-5152-89f8-acc11828487c
+  fw_row_text:
+    -
+      value: '<p>The first day of teaching for the Fall 2027 term.</p>'
+      format: fw_basic

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8f6c57ce-b370-58a1-8186-edfd03edcf4b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    927ad75a-bc3f-5152-89f8-acc11828487c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Last day to add or drop'
+  created:
+    -
+      value: 1795982400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-last-day-to-add-or-drop
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '29 Jan 2027, Spring term'
+  fw_row_list:
+    -
+      entity: 927ad75a-bc3f-5152-89f8-acc11828487c
+  fw_row_text:
+    -
+      value: '<p>After this day your spring classes are set.</p>'
+      format: fw_basic

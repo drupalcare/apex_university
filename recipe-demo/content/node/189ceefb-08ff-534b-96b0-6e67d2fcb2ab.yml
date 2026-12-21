@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 189ceefb-08ff-534b-96b0-6e67d2fcb2ab
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e5acdeab-01ce-5faf-8304-70035312c87e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Six departments'
+  created:
+    -
+      value: 1795957200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-six-departments-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: e5acdeab-01ce-5faf-8304-70035312c87e
+  fw_row_tab:
+    -
+      value: 'N to P'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="#college-health">Nursing</a> Health Sciences and Nursing</li><li><a href="#college-arts-and-sciences">Philosophy</a> Arts and Sciences</li><li><a href="#college-arts-and-sciences">Physics</a> Arts and Sciences</li><li><a href="#college-public-affairs">Political Science</a> Public Affairs</li><li><a href="#college-arts-and-sciences">Psychology</a> Arts and Sciences</li><li><a href="#college-public-affairs">Public Administration</a> Public Affairs</li></ul>'
+      format: fw_basic

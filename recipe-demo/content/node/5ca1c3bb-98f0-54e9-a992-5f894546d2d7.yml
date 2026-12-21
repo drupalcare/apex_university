@@ -1,0 +1,318 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5ca1c3bb-98f0-54e9-a992-5f894546d2d7
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    ae46b808-f7fc-575e-8261-07f428645daf: file
+    f0eab607-bb07-56c6-846c-c08abca6adab: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Fall classes begin'
+  created:
+    -
+      value: 1797227499
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-fall-classes-begin
+  path:
+    -
+      alias: /dates/fall-classes-begin
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_start:
+    -
+      value: '2027-08-23T14:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: course
+  apex_featured_image:
+    -
+      alt: 'Drawing of a wall calendar with one Friday circled and ticked'
+      title: ''
+      width: 1600
+      height: 1280
+      entity: ae46b808-f7fc-575e-8261-07f428645daf
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7ba3e6d8-0e71-575d-bb51-cea91af11cc8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Monday, August 23, 2027</p><h1>Fall classes begin</h1><p>The first day of teaching, and the first day on campus for the next first-year class.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 62f84935-9dcd-5504-aea5-7ab69b4a6ef9
+          bundle: wg_dates_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--dates hx-sc-facts-widget-dates'
+          wg_content_dates_place:
+            -
+              value: 'On campus'
+          wg_content_dates_range:
+            -
+              value: '2027-08-23'
+              end_value: '2027-08-23'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5042dfa6-9ef2-5b73-8b68-b9cdcb0561f0
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d8af29b5-6e2c-5ce3-895f-b39cb8bd7c6f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-calendar-page-ed3d4a'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-fall-classes-begin-details-and-what-to-do-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c6215fdd-277e-5311-81d4-e9404a28e119
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The first day of teaching for the Fall 2027 term. Look up your classes before the day, and check the room. If a class looks wrong on your schedule, speak to your advisor first. New students can ask the front desk where to go.</p><table><tbody><tr><th scope="row">Date</th><td>Monday, August 23, 2027</td></tr><tr><th scope="row">Time</th><td>The first class period starts at 9:00 am. Your own schedule may differ.</td></tr><tr><th scope="row">Place</th><td>On campus, in Riverton</td></tr><tr><th scope="row">Office</th><td>Office of the Registrar, (555) 555-0140</td></tr></tbody></table><p><a href="/admissions/how-to-apply">Not a student yet? Read how to apply.</a></p>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: 'Your first day'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-fall-classes-begin-details-and-what-to-do-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fbc9cff6-e6a8-5c0f-b7ab-250444226301
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Also coming up</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All dates to know'
+              options: {  }
+              target_uuid: f0eab607-bb07-56c6-846c-c08abca6adab
+              uri: 'internal:/dates'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 67f3eed7-1c4a-5f92-b2a0-a51ddafb567e
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_next_dates_6
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  apex_summary:
+    -
+      value: 'The first day of teaching, and the first day on campus for the next first-year class.'
+  field_meta_tags:
+    -
+      value: '{"description":"Fall classes begin on Monday, August 23, 2027. The first day of teaching, and the first day on campus for the next first-year class. What to do first."}'

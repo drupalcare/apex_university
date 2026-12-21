@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7e20b628-350a-5d20-ac3d-cfb95b3b3ec2
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-step-apply-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-step-apply-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 12070
+  status:
+    -
+      value: true

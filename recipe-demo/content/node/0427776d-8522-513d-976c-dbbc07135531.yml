@@ -1,0 +1,318 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0427776d-8522-513d-976c-dbbc07135531
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    7dddc79e-39f9-5851-a275-0b166bbb8f0b: file
+    f0eab607-bb07-56c6-846c-c08abca6adab: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Early Action decisions are released'
+  created:
+    -
+      value: 1796086800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-early-decisions
+  path:
+    -
+      alias: /dates/early-action-decisions
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: online
+  apex_event_start:
+    -
+      value: '2026-12-20T15:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: course
+  apex_featured_image:
+    -
+      alt: 'Drawing of an application form'
+      title: ''
+      width: 1600
+      height: 1600
+      entity: 7dddc79e-39f9-5851-a275-0b166bbb8f0b
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0ee2e7f3-c7b6-5e11-bf66-e990cb0fb383
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Sunday, December 20, 2026</p><h1>Early Action decisions are released</h1><p>Everyone who applied by November 1 learns the result.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a7af4e22-7b56-53dd-b053-3f477598cb3f
+          bundle: wg_dates_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--dates hx-sc-facts-widget-dates'
+          wg_content_dates_place:
+            -
+              value: 'Online, in your account'
+          wg_content_dates_range:
+            -
+              value: '2026-12-20'
+              end_value: '2026-12-20'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5fc04a46-c74c-5045-9c0d-b925c3fa6238
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ef9d32c1-8caf-5235-a340-4a7a5703e2f1
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-calendar-page-ed3d4a'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-early-decisions-details-and-what-to-do-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 89167123-cdf8-56d9-a6c6-0ce8642e6ac8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>If you applied by November 1, log in to your application account to see the result. If you have not applied yet, you still can. The priority deadline for Fall 2027 is January 15, 2027, and no test score is needed.</p><table><tbody><tr><th scope="row">Date</th><td>Sunday, December 20, 2026</td></tr><tr><th scope="row">Time</th><td>Posted to your account from 9:00 am that day</td></tr><tr><th scope="row">Place</th><td>Online: how to apply</td></tr><tr><th scope="row">Office</th><td>Admissions, (555) 555-0100</td></tr></tbody></table><p><a href="/dates/priority-deadline">Did not apply by November 1? The priority deadline is January 15, 2027.</a></p>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: 'What happens that day'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-early-decisions-details-and-what-to-do-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cbaa479d-e875-5786-ac3a-8be29d416ed5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Also coming up</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All dates to know'
+              options: {  }
+              target_uuid: f0eab607-bb07-56c6-846c-c08abca6adab
+              uri: 'internal:/dates'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1e75d313-7a5e-545d-817c-c346c865ad48
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_next_dates_3
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  apex_summary:
+    -
+      value: 'Everyone who applied by November 1 learns the result.'
+  field_meta_tags:
+    -
+      value: '{"description":"Early Action decisions are released on Sunday, December 20, 2026. Everyone who applied by November 1 learns the result. What to do that day."}'

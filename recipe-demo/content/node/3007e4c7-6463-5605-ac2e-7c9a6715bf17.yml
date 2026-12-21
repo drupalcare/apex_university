@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3007e4c7-6463-5605-ac2e-7c9a6715bf17
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who can explain my aid offer?'
+  created:
+    -
+      value: 1796072400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-who-can-explain-my-aid-offer
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>The aid office. Have the offer in front of you, then call (555) 555-0100 and ask to be put through.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Who can explain my aid offer?'

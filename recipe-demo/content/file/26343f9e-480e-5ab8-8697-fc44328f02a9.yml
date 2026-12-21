@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 26343f9e-480e-5ab8-8697-fc44328f02a9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-campus-tour-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-campus-tour-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15552
+  status:
+    -
+      value: true

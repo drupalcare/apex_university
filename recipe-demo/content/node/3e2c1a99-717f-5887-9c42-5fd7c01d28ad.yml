@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3e2c1a99-717f-5887-9c42-5fd7c01d28ad
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do I have to choose a program now?'
+  created:
+    -
+      value: 1795950000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-i-have-to-choose-a-program-now
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>No. One in five first-year students starts undecided. You can apply first and choose later, with help from an advisor.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Do I have to choose a program now?'

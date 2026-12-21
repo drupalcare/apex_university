@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: adae4ef6-e7d2-582c-bf7d-f2dbdfa79adf
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    f88e78ee-6d60-5843-b0a9-f65411f3e33f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Regular decision deadline'
+  created:
+    -
+      value: 1796036400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-regular-decision-deadline-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '1 Mar 2027, Admissions and aid'
+  fw_row_list:
+    -
+      entity: f88e78ee-6d60-5843-b0a9-f65411f3e33f
+  fw_row_text:
+    -
+      value: '<p>The last day to apply for Fall 2027, and the deadline for the federal aid form.</p>'
+      format: fw_basic

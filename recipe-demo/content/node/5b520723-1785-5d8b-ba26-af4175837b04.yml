@@ -1,0 +1,340 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5b520723-1785-5d8b-ba26-af4175837b04
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    5fa6516a-a6b9-596e-920c-4c1e9f105de6: taxonomy_term
+    f0baf152-7348-589a-b9b8-c8d244266cbd: file
+    f0eab607-bb07-56c6-846c-c08abca6adab: node
+    59b99696-fc2d-5a52-85a0-f22b60d31a37: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The first day, from the desk that takes the calls'
+  created:
+    -
+      value: 1796144400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-first-day-spring
+  path:
+    -
+      alias: /news/first-day-of-spring
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 1
+  apex_body:
+    -
+      value: '<p>Spring classes begin on Tuesday, January 19, 2027. Students have until Friday, January 29 to add or drop a class. The people who answer the phones tell you what to ask first.</p><h2>What the desk hears</h2><p>The front desk at (555) 555-0100 answers the telephone on weekdays all through the first week. Callers tend to ask one of three things: where a class meets, when a bill is due, and whether it is too late to change a class.</p><p>First, find your class on your schedule and check the room. Second, if a class is wrong, add or drop it before January 29. Third, if a bill or an aid offer looks wrong, ask to be put through to the aid office before the due date.</p><p>After January 29, speak to your advisor first. Exploratory Advising is in Delacroix Learning Commons, room 210, on any weekday from 8:30 am to 5 pm.</p><p>Look up your classes now, and write down the building and the room. The dates to know page lists every deadline for the term in one place.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 5fa6516a-a6b9-596e-920c-4c1e9f105de6
+  apex_featured_image:
+    -
+      alt: 'Drawing of the help desk with a student asking a question'
+      title: ''
+      width: 1600
+      height: 1280
+      entity: f0baf152-7348-589a-b9b8-c8d244266cbd
+  apex_published_date:
+    -
+      value: '2026-12-01T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 084a1f36-2cbf-5ff1-b5c5-fa81c443eec2
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><strong>Student life</strong></p><p>December 1, 2026</p><p>University news office</p><p>Spring classes begin on Tuesday, January 19, 2027. Students have until Friday, January 29 to add or drop a class. The people who answer the phones tell you what to ask first.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The first day, from the desk that takes the calls'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7c5e55c0-903a-5681-962f-04335c268bf1
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The help desk on the first morning. The drawing is an illustration.</p>'
+              format: fw_basic
+          pb_content_svg_image:
+            -
+              value: 'apex_university:university-help-desk-765775'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--plate hx-sc-gallery-image-plate'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d753502f-0661-596c-acf0-67d9aa522339
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 651fdf5f-ee32-5c32-b440-6ce5419fca6f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3>At a glance</h3><h3>The first week, in four lines</h3><p>What to remember about Spring 2027.</p><dl><dt>Classes begin</dt><dd>Tuesday, January 19, 2027</dd><dt>Add or drop until</dt><dd>Friday, January 29, 2027</dd><dt>Who to call</dt><dd>The front desk, (555) 555-0100</dd><dt>Advising</dt><dd>Delacroix Learning Commons, room 210</dd></dl>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-first-day-spring-body-beside-a-facts-column-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5cb55801-705f-5fe7-b53b-485dcd1d141a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The front desk at (555) 555-0100 answers the telephone on weekdays all through the first week. Callers tend to ask one of three things: where a class meets, when a bill is due, and whether it is too late to change a class.</p><h3>Ask in this order</h3><p>First, find your class on your schedule and check the room. Second, if a class is wrong, add or drop it before January 29. Third, if a bill or an aid offer looks wrong, ask to be put through to the aid office before the due date.</p><h3>After the 29th</h3><p>After January 29, speak to your advisor first. Exploratory Advising is in Delacroix Learning Commons, room 210, on any weekday from 8:30 am to 5 pm.</p><h3>What to do next</h3><p>Look up your classes now, and write down the building and the room. The dates to know page lists every deadline for the term in one place.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the dates to know'
+                      options: {  }
+                      target_uuid: f0eab607-bb07-56c6-846c-c08abca6adab
+                      uri: 'internal:/dates'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-first-day-spring-body-beside-a-facts-column-i2
+          pb_content_title:
+            -
+              value: 'What the desk hears'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 96
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--broadsheet hx-sc-features-two-columns-broadsheet'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7629e89b-e392-5088-8bcf-a9e4f224ee8a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More news</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All university news'
+              options: {  }
+              target_uuid: 59b99696-fc2d-5a52-85a0-f22b60d31a37
+              uri: 'internal:/news'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 48b71944-d61c-5e86-849e-9530abb7dac9
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_more_news_2
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  apex_summary:
+    -
+      value: 'Spring classes begin on Tuesday, January 19, 2027. Students have until Friday, January 29 to add or drop a class. The people who answer the phones tell you what to ask first.'
+  field_meta_tags:
+    -
+      value: '{"description":"Spring classes begin on January 19, 2027, and students have until January 29 to add or drop a class. What the front desk hears, and what to ask first.","title":"The first day, from the desk that takes the calls"}'

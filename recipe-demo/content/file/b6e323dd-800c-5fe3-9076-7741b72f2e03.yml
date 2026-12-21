@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b6e323dd-800c-5fe3-9076-7741b72f2e03
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-biology-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-biology-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 36949
+  status:
+    -
+      value: true

@@ -1,0 +1,318 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 735d67bd-2cb1-5c79-8d0e-8784f9f28280
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    ae46b808-f7fc-575e-8261-07f428645daf: file
+    f0eab607-bb07-56c6-846c-c08abca6adab: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Fall final exams'
+  created:
+    -
+      value: 1797227499
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-fall-final-exams
+  path:
+    -
+      alias: /dates/fall-final-exams
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_start:
+    -
+      value: '2026-12-07T15:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: course
+  apex_featured_image:
+    -
+      alt: 'Drawing of a wall calendar with one Friday circled and ticked'
+      title: ''
+      width: 1600
+      height: 1280
+      entity: ae46b808-f7fc-575e-8261-07f428645daf
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fa898e90-8b20-5fbd-9802-d31c2afe6f0e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Monday, December 7 to Friday, December 11, 2026</p><h1>Fall final exams</h1><p>The last week of the Fall 2026 term, Monday to Friday.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 10f5f81e-5073-5234-bc51-70ebac6026da
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>December 2026</p><p>7–11</p><p>Monday to Friday</p><p>On campus</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bcac6ff7-3732-5873-bd98-d56e8c4568c5
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7bc09214-0320-59b0-a263-688b50dcab56
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-calendar-page-ed3d4a'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-fall-final-exams-details-and-what-to-do-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 75f748e8-a492-5237-aa7a-da5e83111e30
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Each course sets its own exam time, and your instructor posts it. If two exams meet at once, or you cannot sit one, tell your instructor before the week begins. Your advisor can help if you are not sure what to do.</p><table><tbody><tr><th scope="row">Date</th><td>Starts Monday, December 7, 2026. The week ends on Friday.</td></tr><tr><th scope="row">Time</th><td>The first exams start at 9:00 am on Monday. Each course sets its own exam time.</td></tr><tr><th scope="row">Place</th><td>Your usual classroom, unless your instructor says otherwise</td></tr><tr><th scope="row">Office</th><td>Office of the Registrar, (555) 555-0140</td></tr></tbody></table><p><a href="/dates/winter-commencement">After the exams: winter commencement is on December 19, 2026.</a></p>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: 'Before the exam week'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-fall-final-exams-details-and-what-to-do-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7e552695-a355-5dd8-a36f-3085dbb4789a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Also coming up</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All dates to know'
+              options: {  }
+              target_uuid: f0eab607-bb07-56c6-846c-c08abca6adab
+              uri: 'internal:/dates'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0bcdc689-1bab-5092-bc59-847b0b58cd1a
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_next_dates
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  apex_summary:
+    -
+      value: 'The last week of the Fall 2026 term, Monday to Friday.'
+  field_meta_tags:
+    -
+      value: '{"description":"The last week of the Fall 2026 term runs Monday to Friday, December 7 to 11, 2026. What to check before it starts, and who to ask."}'

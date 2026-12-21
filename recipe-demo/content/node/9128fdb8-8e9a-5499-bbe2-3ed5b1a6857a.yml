@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9128fdb8-8e9a-5499-bbe2-3ed5b1a6857a
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'When do I send the federal aid form?'
+  created:
+    -
+      value: 1796104800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-when-do-i-send-the-federal-aid-form
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Send it by March 1, 2027 for classes that begin in Fall 2027. That is also the last day to apply.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'When do I send the federal aid form?'

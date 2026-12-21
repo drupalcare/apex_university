@@ -1,0 +1,71 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 39e7707f-8c58-5955-b47b-9f5483a35b97
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4ce0e208-6b2d-5eb4-88df-3cd3ba450a00: node
+    144800a9-35e8-52a6-9c9d-5fb3073f25d2: file
+    3c99a6ba-375f-582a-a902-b00d97075e56: taxonomy_term
+    7cc25051-f544-583b-b7bb-aca11408433b: taxonomy_term
+    b3b131bc-466a-503f-93f6-3c557e8ea319: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nursing students staff four rural health screening clinics'
+  created:
+    -
+      value: 1795924800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-nursing-students-staff-four-rural-health-screening-clinics
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Nursing students staff four rural health screening clinics"}'
+  fw_row_address:
+    -
+      title: 'Nursing students staff four rural health screening clinics'
+      options: {  }
+      target_uuid: 4ce0e208-6b2d-5eb4-88df-3cd3ba450a00
+      uri: 'internal:/news/nursing-rural-clinics'
+  fw_row_image:
+    -
+      alt: 'Drawing of a rural health clinic'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 144800a9-35e8-52a6-9c9d-5fb3073f25d2
+  fw_row_kicker:
+    -
+      value: 'November 19, 2026'
+  fw_row_list:
+    -
+      entity: 3c99a6ba-375f-582a-a902-b00d97075e56
+    -
+      entity: 7cc25051-f544-583b-b7bb-aca11408433b
+    -
+      entity: b3b131bc-466a-503f-93f6-3c557e8ea319
+  fw_row_text:
+    -
+      value: '<p>Nursing students complete 800 supervised clinical hours in a class of 96. Last year 94 percent passed the license exam on the first try.</p>'
+      format: fw_basic

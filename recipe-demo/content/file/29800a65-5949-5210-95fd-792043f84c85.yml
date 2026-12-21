@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 29800a65-5949-5210-95fd-792043f84c85
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-board-meeting-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-board-meeting-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17544
+  status:
+    -
+      value: true

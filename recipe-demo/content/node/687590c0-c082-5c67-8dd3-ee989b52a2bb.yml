@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 687590c0-c082-5c67-8dd3-ee989b52a2bb
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Which deadline is mine?'
+  created:
+    -
+      value: 1796083200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-which-deadline-is-mine
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Apply by January 15, 2027 to be considered for scholarships too. The last day to apply for Fall 2027 is March 1, 2027.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Which deadline is mine?'

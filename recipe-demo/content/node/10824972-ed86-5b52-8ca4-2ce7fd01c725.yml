@@ -1,0 +1,576 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 10824972-ed86-5b52-8ca4-2ce7fd01c725
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    645a0c81-7582-5102-b423-504fe2935dfa: node
+    b56f25c4-1a7e-5fc9-8163-1378ec1e41dc: node
+    3f4f2eec-8b84-5a46-9a0e-1fea8b4fd836: node
+    a018eaf4-b7ed-5ff8-b96a-0b099b2ba19f: node
+    6a3a6544-57b1-5150-9c95-25b142eb49c3: node
+    ded8cc5f-57e8-590f-8bdb-3e0aebd5fcb4: node
+    4563f230-62a6-5f42-8c1b-2417d06b0d65: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Programs
+  created:
+    -
+      value: 1797227499
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-programs
+  path:
+    -
+      alias: /academics/programs
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Programs at APEX University, from certificate to doctorate: six to start with, and answers about choosing, changing and studying online."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b8d8847c-5745-565b-878c-f6d189dfbee3
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Seven colleges and schools teach them, on campus, online and in the evening. Start with one of these six, or see which college teaches what.</p>'
+              format: fw_basic
+          pb_content_image_link:
+            -
+              title: null
+              options: {  }
+              target_uuid: 645a0c81-7582-5102-b423-504fe2935dfa
+              uri: 'internal:/academics/colleges'
+          pb_content_image_link_title:
+            -
+              value: 'Compare the colleges'
+          pb_content_kicker:
+            -
+              value: Academics
+          pb_content_svg_hero:
+            -
+              value: 'apex_university:university-program-folders-a532c7'
+          pb_content_title:
+            -
+              value: '169 programs, from certificate to doctorate'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-mist hx-sc-hero-mist'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6bc23ef2-1733-541a-8a02-fb96a170ab5b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Six of the 169, from a two-term certificate to a master’s degree.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Programs to start with'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3a4421f3-86ea-5920-84f0-5ad1148950c3
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 34060e58-e117-587e-9b93-36a8f4306888
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Bachelor’s degree</strong></p><p>Half of each class hopes for medical school. We publish how many apply and how many get in.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: b56f25c4-1a7e-5fc9-8163-1378ec1e41dc
+                      uri: 'internal:/academics/programs/biology-bs'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-biology-1358da'
+                  pb_content_title:
+                    -
+                      value: Biology
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-programs-cards-programs-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c2477e69-9eb8-5b51-b2fc-eadae7d636c8
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Bachelor’s degree</strong></p><p>A mathematics degree that produces programmers. Data Structures shows you whether it suits you.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 3f4f2eec-8b84-5a46-9a0e-1fea8b4fd836
+                      uri: 'internal:/academics/programs/computer-science-bs'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-computer-science-0ef8c2'
+                  pb_content_title:
+                    -
+                      value: 'Computer Science'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-programs-cards-programs-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a55be154-8f59-5b9a-95e3-4d3720a0d484
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Bachelor’s degree</strong></p><p>A full year of student teaching. It leaves little time for a job, so plan ahead.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: a018eaf4-b7ed-5ff8-b96a-0b099b2ba19f
+                      uri: 'internal:/academics/programs/elementary-education-bsed'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-elementary-education-395ff9'
+                  pb_content_title:
+                    -
+                      value: 'Elementary Education'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-programs-cards-programs-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ef344692-60d3-5a37-89ef-d506673827d8
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Bachelor’s degree</strong></p><p>800 supervised clinical hours at twelve sites, in a class of 96 students.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 6a3a6544-57b1-5150-9c95-25b142eb49c3
+                      uri: 'internal:/academics/programs/nursing-bs'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-nursing-9c7149'
+                  pb_content_title:
+                    -
+                      value: Nursing
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-programs-cards-programs-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f054adc1-e3b0-547e-a11c-e740a160ebe3
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Master’s degree</strong></p><p>39 credits, part time over three years, written for people who already work in government.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: ded8cc5f-57e8-590f-8bdb-3e0aebd5fcb4
+                      uri: 'internal:/academics/programs/public-administration-ma'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-public-administration-1866ae'
+                  pb_content_title:
+                    -
+                      value: 'Public Administration'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-programs-cards-programs-2-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 08bf9cc6-ba7c-5be9-9ac3-9349ff7bc558
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Certificate</strong></p><p>Two terms and 32 credits, for the trade itself. The credits do not count toward a degree here.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 4563f230-62a6-5f42-8c1b-2417d06b0d65
+                      uri: 'internal:/academics/programs/welding-technology-certificate'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_university:university-welding-8e3c2b'
+                  pb_content_title:
+                    -
+                      value: 'Welding Technology'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-programs-cards-programs-2-i6
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 12582859-e663-5e14-8cb5-fba382070dd4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Yours is not here? <a href="/help">Look in the help center</a>.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Questions about programs'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 253ccff6-8bc0-5a57-aa33-e13e7a042b3c
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_faq_programs
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-faq
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ef76a74a-d298-54c5-a1e5-ab13316c341c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Walk in to <strong>Exploratory Advising</strong> in Delacroix Learning Commons, room 210, on any weekday from 8:30 am to 5 pm. You can also <a href="/contact">write to an advisor</a>.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Still deciding?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

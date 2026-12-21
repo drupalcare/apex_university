@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1c69e483-d25e-58bf-8719-4a6122336b01
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    735d67bd-2cb1-5c79-8d0e-8784f9f28280: node
+    ae46b808-f7fc-575e-8261-07f428645daf: file
+    79047416-b34e-5752-a090-4f722f3f907c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Fall final exams'
+  created:
+    -
+      value: 1795906800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-fall-final-exams-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Fall final exams'
+      options: {  }
+      target_uuid: 735d67bd-2cb1-5c79-8d0e-8784f9f28280
+      uri: 'internal:/dates/fall-final-exams'
+  fw_row_image:
+    -
+      alt: 'Drawing of a wall calendar with one Friday circled and ticked'
+      title: ''
+      width: 1600
+      height: 1280
+      entity: ae46b808-f7fc-575e-8261-07f428645daf
+  fw_row_kicker:
+    -
+      value: 'December 7 to 11, 2026'
+  fw_row_label:
+    -
+      value: 'The last week of the Fall 2026 term, Monday to Friday.'
+  fw_row_list:
+    -
+      entity: 79047416-b34e-5752-a090-4f722f3f907c

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b2f540c8-088d-51db-85da-28300ca520c3
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-public-administration-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-public-administration-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20815
+  status:
+    -
+      value: true

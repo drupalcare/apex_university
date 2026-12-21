@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 87fcb092-f85a-5679-958f-d76af67df286
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0fab7299-c712-537c-b86d-560c2f14677e: node
+    7e20b628-350a-5d20-ac3d-cfb95b3b3ec2: file
+    ad555ef9-c1e1-5bd0-b9b4-ab11cddf24e9: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Priority deadline for Fall 2027'
+  created:
+    -
+      value: 1796122800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-priority-deadline-for-fall-2027
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Priority deadline for Fall 2027'
+      options: {  }
+      target_uuid: 0fab7299-c712-537c-b86d-560c2f14677e
+      uri: 'internal:/dates/priority-deadline'
+  fw_row_image:
+    -
+      alt: 'Priority deadline for Fall 2027'
+      title: ''
+      width: 1600
+      height: 907
+      entity: 7e20b628-350a-5d20-ac3d-cfb95b3b3ec2
+  fw_row_kicker:
+    -
+      value: 'Jan 15, 2027'
+  fw_row_label:
+    -
+      value: 'Admissions and aid'
+  fw_row_list:
+    -
+      entity: ad555ef9-c1e1-5bd0-b9b4-ab11cddf24e9
+  fw_row_text:
+    -
+      value: '<p>Apply by this day to be considered for scholarships too.</p>'
+      format: fw_basic

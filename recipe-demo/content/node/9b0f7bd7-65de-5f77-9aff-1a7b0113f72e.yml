@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9b0f7bd7-65de-5f77-9aff-1a7b0113f72e
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I do the whole degree online?'
+  created:
+    -
+      value: 1796018400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-do-the-whole-degree-online
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes, in 41 programs. You learn from the same faculty and earn the same transcript as students on campus.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can I do the whole degree online?'

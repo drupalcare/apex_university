@@ -1,0 +1,442 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b2db0340-0130-50c1-af92-c0d33ba9f79b
+  bundle: apex_landing_page
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'About this design'
+  created:
+    -
+      value: 1797227499
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about-design
+  path:
+    -
+      alias: /about-this-design
+      langcode: en
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 99c1251e-ae05-521c-8112-89ec802b5472
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<p>APEX University is a demo of a Drupal theme. The university, its people and its numbers are invented.</p>'
+              format: fw_basic
+          pb_content_image_link:
+            -
+              uri: 'internal:#parts'
+              title: null
+              options: {  }
+          pb_content_image_link_title:
+            -
+              value: 'See the parts'
+          pb_content_kicker:
+            -
+              value: 'A theme demo'
+          pb_content_svg_hero:
+            -
+              value: 'apex_university:university-first-hall-37d9c1'
+          pb_content_title:
+            -
+              value: 'About this design'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-mist hx-sc-hero-mist'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0b3354ae-a2dd-5828-a500-8a5bcfe1d18f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0bac2b7f-fb11-500f-a7e9-77e293c3af1b
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_title:
+                    -
+                      value: Links
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-prose-design-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8fd94e08-b265-59c8-bada-9103d9f6af49
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_link_section_title:
+                            -
+                              value: 'The theme'
+                          pb_content_link_section_url:
+                            -
+                              uri: 'https://www.drupal.org/project/apex_university'
+                              title: 'APEX University on Drupal.org'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-design-prose-design-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7fc36a51-15b2-57fc-9281-b0e8f940c47f
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_link_section_title:
+                            -
+                              value: 'The maker'
+                          pb_content_link_section_url:
+                            -
+                              uri: 'https://flashwebcenter.com/'
+                              title: 'Flash Web Center'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-design-prose-design-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1a05f199-38ae-5d23-a752-8cd48d3cb44c
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_link_section_title:
+                            -
+                              value: 'On this page'
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#demo'
+                              title: 'What is invented'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-design-prose-design-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d0055d96-a284-55db-8c32-fdeb7d82e7ba
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#parts'
+                              title: 'The parts we used'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-design-prose-design-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3c0207ee-4b20-5bf4-b54c-52e80d8d7744
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#look'
+                              title: 'Color, type and pictures'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-design-prose-design-i1-i5
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 27ee7957-b69c-53bc-92d5-162d20210258
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#yours'
+                              title: 'Make it yours'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-design-prose-design-i1-i6
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 346f5613-9d38-5ae2-ae00-604561cedcfd
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h2 id="demo">What is invented</h2><p>Everything about the university. There is no Riverton in Cascadia, no Ridgeway Student Union and no survey of the river. Names, prices, dates and results were written to show what a university site needs to hold. The phone numbers and email addresses do not work, and the forms send nothing.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-prose-design-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7b04e04-c6be-5d9c-96e2-6f328c797dcb
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h2 id="parts">The parts we used</h2><p>Each section is a ready-made pattern. An editor picks one, fills in the words and adds a drawing. No code is needed. Here are six to look at.</p><table><thead><tr><th scope="col">Pattern</th><th scope="col">What it does here</th><th scope="col">See it on</th></tr></thead><tbody><tr><th scope="row">Keyline hero</th><td>Puts the river valley in a U-shaped window</td><td><a href="/">Home</a></td></tr><tr><th scope="row">3D carousel</th><td>Fans out six programs</td><td><a href="/">Home</a></td></tr><tr><th scope="row">Index tabs</th><td>Sorts 169 programs by level</td><td><a href="/academics">Academics</a></td></tr><tr><th scope="row">Slideshow</th><td>Shows four research centers in turn</td><td><a href="/academics/colleges">Colleges</a></td></tr><tr><th scope="row">Flip cards</th><td>Turn over to show four routes in</td><td><a href="/admissions">Admissions</a></td></tr><tr><th scope="row">Accordion list</th><td>Opens a question to show its answer</td><td><a href="/help">Help center</a></td></tr></tbody></table>'
+                      format: fw_full
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-prose-design-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2457c2f1-bb7f-5d04-8c99-e999128bce95
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h2 id="look">Color, type and pictures</h2><p>Burgundy, old gold and river blue come from the logo. Headings are set in Bitter, a sturdy typeface with slab serifs. Text is set in Source Sans 3, which stays clear at small sizes.</p><p>Every picture is a drawing made for this site. The files are small, so pages load quickly, and they stay sharp on any screen. One river runs through most of them.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-prose-design-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2f823655-dbf7-5654-8940-f796b0f9101a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h2 id="yours">Make it yours</h2><p>The theme is free on <a href="https://www.drupal.org/project/apex_university">Drupal.org</a>. Change the colors, swap the logo, keep the patterns you like and leave the rest. If you would rather have someone build it with you, <a href="https://flashwebcenter.com/">Flash Web Center</a> makes Drupal sites like this one.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-prose-design-i5
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  apex_summary:
+    -
+      value: 'How the APEX University demo was made: what is invented, which Drupal patterns build the pages, and where to get the free theme.'
+  field_meta_tags:
+    -
+      value: '{"description":"How the APEX University demo was made: what is invented, which Drupal patterns build the pages, and where to get the free theme."}'

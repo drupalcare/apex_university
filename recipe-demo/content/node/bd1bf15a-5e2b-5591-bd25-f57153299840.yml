@@ -1,0 +1,64 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bd1bf15a-5e2b-5591-bd25-f57153299840
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    6b9fbf7a-f226-5929-9420-deda87258251: node
+    fa3d2c5a-5472-5615-8720-4e831f9d2a60: file
+    fe7a8806-2730-5e65-b78e-6a6b464acd2f: taxonomy_term
+    79047416-b34e-5752-a090-4f722f3f907c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Regular decision deadline'
+  created:
+    -
+      value: 1795899600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-regular-decision-deadline-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Regular decision deadline'
+      options: {  }
+      target_uuid: 6b9fbf7a-f226-5929-9420-deda87258251
+      uri: 'internal:/dates/regular-decision-deadline'
+  fw_row_image:
+    -
+      alt: 'Drawing of a form for aid'
+      title: ''
+      width: 1600
+      height: 907
+      entity: fa3d2c5a-5472-5615-8720-4e831f9d2a60
+  fw_row_kicker:
+    -
+      value: 'March 1, 2027'
+  fw_row_label:
+    -
+      value: 'The last day to apply for Fall 2027, and the deadline for the federal aid form.'
+  fw_row_list:
+    -
+      entity: fe7a8806-2730-5e65-b78e-6a6b464acd2f
+    -
+      entity: 79047416-b34e-5752-a090-4f722f3f907c

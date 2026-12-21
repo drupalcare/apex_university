@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 144800a9-35e8-52a6-9c9d-5fb3073f25d2
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: university-center-rural-health-art.png
+  uri:
+    -
+      value: 'public://hatchout/university-center-rural-health-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 28002
+  status:
+    -
+      value: true

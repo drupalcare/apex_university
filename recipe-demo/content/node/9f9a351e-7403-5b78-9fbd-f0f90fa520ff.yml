@@ -1,0 +1,64 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9f9a351e-7403-5b78-9fbd-f0f90fa520ff
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0fab7299-c712-537c-b86d-560c2f14677e: node
+    7e20b628-350a-5d20-ac3d-cfb95b3b3ec2: file
+    fe7a8806-2730-5e65-b78e-6a6b464acd2f: taxonomy_term
+    29418d5d-5e94-54bf-908e-24f5ad5a02e3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Priority deadline for Fall 2027'
+  created:
+    -
+      value: 1795910400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-priority-deadline-for-fall-2027-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Priority deadline for Fall 2027'
+      options: {  }
+      target_uuid: 0fab7299-c712-537c-b86d-560c2f14677e
+      uri: 'internal:/dates/priority-deadline'
+  fw_row_image:
+    -
+      alt: 'Drawing of an application form with a pencil'
+      title: ''
+      width: 1600
+      height: 907
+      entity: 7e20b628-350a-5d20-ac3d-cfb95b3b3ec2
+  fw_row_kicker:
+    -
+      value: 'January 15, 2027'
+  fw_row_label:
+    -
+      value: 'Apply by this day to be considered for scholarships too.'
+  fw_row_list:
+    -
+      entity: fe7a8806-2730-5e65-b78e-6a6b464acd2f
+    -
+      entity: 29418d5d-5e94-54bf-908e-24f5ad5a02e3

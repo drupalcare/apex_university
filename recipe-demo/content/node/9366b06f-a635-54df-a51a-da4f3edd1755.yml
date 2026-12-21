@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9366b06f-a635-54df-a51a-da4f3edd1755
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    912d67e7-902d-5250-99f9-88d3623f1f48: node
+    73d0c678-439f-5a71-ba6e-9c211b279719: file
+    fe7a8806-2730-5e65-b78e-6a6b464acd2f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Winter commencement'
+  created:
+    -
+      value: 1795896000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-winter-commencement-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Winter commencement'
+      options: {  }
+      target_uuid: 912d67e7-902d-5250-99f9-88d3623f1f48
+      uri: 'internal:/dates/winter-commencement'
+  fw_row_image:
+    -
+      alt: 'Drawing of graduates in gowns throwing their caps on the lawn'
+      title: ''
+      width: 1600
+      height: 1600
+      entity: 73d0c678-439f-5a71-ba6e-9c211b279719
+  fw_row_kicker:
+    -
+      value: 'December 19, 2026'
+  fw_row_label:
+    -
+      value: 'Graduates who finish this term receive their degrees.'
+  fw_row_list:
+    -
+      entity: fe7a8806-2730-5e65-b78e-6a6b464acd2f

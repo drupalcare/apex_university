@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0c027e0a-388b-5409-8149-ae2342fe2012
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I see the campus before I apply?'
+  created:
+    -
+      value: 1796014800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-see-the-campus-before-i-apply
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. A student guide leads tours Monday to Friday at 10 am and 2 pm, and Saturday at 11 am.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can I see the campus before I apply?'
