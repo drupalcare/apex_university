@@ -573,6 +573,11 @@ body:is(.hx-pg-home, .hx-pg-landing-student-life) .apex-main .paragraphs-bundles
   body:is(.hx-pg-home, .hx-pg-landing-student-life) .apex-main .pb-pattern--3d-carousel-portfolio .pb-3d-carousel__ring {
     translate: 0 -3.4rem;
   }
+
+  /* At phone width the neighboring slides only show as cut fragments beside the card. */
+  body:is(.hx-pg-home, .hx-pg-landing-student-life) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio .pb-3d-carousel__slide:not(.pb-is-active) {
+    visibility: hidden;
+  }
 }
 
 body:is(.hx-pg-home, .hx-pg-listing-academics) .apex-main .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger {
@@ -595,6 +600,19 @@ body:is(.hx-pg-home, .hx-pg-listing-academics) .apex-main .vvj-pattern.vvjb.vvj-
 body:is(.hx-pg-home, .hx-pg-listing-academics) .apex-main .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-carousel-outer.vvjb-carousel-outer {
   justify-content: stretch;
   padding: 2rem 0 0;
+}
+
+/* The larger home text needs a taller item and the full summary, or the summary is cut through a line. */
+@container vvj-region (max-width: 540px) {
+  body.hx-pg-home .apex-main .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item {
+    height: 14.5rem;
+  }
+
+  body.hx-pg-home .apex-main .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item .vvj-summary {
+    display: block;
+    overflow: visible;
+    -webkit-line-clamp: none;
+  }
 }
 
 @container pb-pattern-region (min-width: 36rem) {

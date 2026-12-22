@@ -1218,7 +1218,7 @@
 }
 
 @media (max-width: 61.99rem) {
-  main {
+  body:not(.path-admin) .apex-page main.apex-main__slot--content {
     --apex-text-base: 1.125rem;
 
     font-size: var(--apex-text-base);
@@ -4812,4 +4812,76 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-listing-dates .paragraphs-bun
     inline-size: 100%;
     block-size: 100%;
   }
+}
+
+/* The band bleeds to the full width of the page; the colour of each band is in the scheme file. */
+.apex-page .hx-pg-about .hx-sc-band-two-columns-pinned-chapter,
+.apex-page .hx-pg-about .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-about .hx-sc-prose-simple:nth-child(5),
+.apex-page :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-contact .hx-sc-prose-simple,
+.apex-page .hx-pg-contact .hx-sc-features-grid-entries,
+.apex-page .hx-pg-page-cost-aid .hx-sc-intro-simple-table,
+.apex-page .hx-pg-page-cost-aid .hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-page-cost-aid .hx-sc-tabs-text-side,
+.apex-page .hx-pg-listing-dates .hx-sc-intro-simple-inset,
+.apex-page .hx-pg-page-date .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-guide-apply .hx-sc-prose-simple,
+.apex-page .hx-pg-landing-admissions .hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-landing-admissions .hx-sc-prose-simple:nth-child(6),
+.apex-page .hx-pg-landing-alumni .hx-sc-features-grid-icon-stats,
+.apex-page .hx-pg-landing-alumni .hx-sc-prose-simple:nth-child(3),
+.apex-page .hx-pg-landing-research .hx-sc-features-grid-icon-stats,
+.apex-page .hx-pg-landing-visit .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-landing-visit .hx-sc-prose-simple:nth-child(3),
+.apex-page .hx-pg-listing-academics .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-listing-academics .hx-sc-features-grid-index,
+.apex-page .hx-pg-listing-academics .hx-sc-features-two-columns-halves,
+.apex-page .hx-pg-listing-colleges .hx-sc-intro-simple-table,
+.apex-page :is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-nursing-clinics, .hx-pg-article-student-reopens) .hx-sc-features-two-columns-broadsheet,
+.apex-page .hx-pg-listing-news .hx-sc-rows-views-gazette,
+.apex-page :is(.hx-pg-page-program, .hx-pg-service-biology-bs, .hx-pg-service-certificate, .hx-pg-service-computer-bs, .hx-pg-service-elementary-bsed, .hx-pg-service-public-ma) .hx-sc-features-grid-icon-stats,
+.apex-page :is(.hx-pg-page-program, .hx-pg-service-biology-bs, .hx-pg-service-certificate, .hx-pg-service-computer-bs, .hx-pg-service-elementary-bsed, .hx-pg-service-public-ma) .hx-sc-features-two-columns-halves,
+.apex-page .hx-pg-contact .hx-sc-features-two-columns-layout,
+.apex-page .hx-pg-page-cost-aid .hx-sc-prose-simple:nth-child(3),
+.apex-page .hx-pg-page-cost-aid .hx-sc-band-grid,
+.apex-page .hx-pg-listing-dates .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-listing-dates .hx-sc-prose-simple:nth-child(3),
+.apex-page .hx-pg-page-date .hx-sc-prose-simple,
+.apex-page .hx-pg-page-date .hx-sc-rows-views-latest,
+.apex-page .hx-pg-guide-apply .hx-sc-features-two-columns-docked,
+.apex-page .hx-pg-page-help .hx-sc-features-three-columns-desk,
+.apex-page .hx-pg-landing-admissions .hx-sc-band-three-columns,
+.apex-page .hx-pg-landing-research .hx-sc-band-three-columns,
+.apex-page .hx-pg-landing-student-life .hx-sc-gallery-carousel-text-row,
+.apex-page .hx-pg-landing-visit .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-landing-visit .hx-sc-tabs-image-side,
+.apex-page .hx-pg-listing-academics .hx-sc-tabs-index,
+.apex-page .hx-pg-listing-colleges .hx-sc-gallery-carousel-three-d-showcase,
+.apex-page .hx-pg-listing-programs .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-listing-programs .hx-sc-features-grid-media-cards,
+.apex-page :is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-nursing-clinics, .hx-pg-article-student-reopens) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-nursing-clinics, .hx-pg-article-student-reopens) .hx-sc-rows-views-latest,
+.apex-page .hx-pg-listing-news .hx-sc-prose-simple,
+.apex-page .hx-pg-listing-news .hx-sc-tabs-image-side,
+.apex-page :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .hx-sc-features-grid-figures,
+.apex-page :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .hx-sc-links-link-more,
+.apex-page .hx-pg-page-cost-aid .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-page-date .hx-sc-intro-simple-lede,
+.apex-page .hx-pg-page-date .hx-sc-band-wg-dates,
+.apex-page .hx-pg-guide-apply .hx-sc-features-two-columns-media-row,
+.apex-page .hx-pg-page-help .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-admissions .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-student-life .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-visit .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-listing-academics .hx-sc-prose-simple:nth-child(7),
+.apex-page .hx-pg-listing-colleges .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-listing-colleges .hx-sc-rows-vvjt-contents,
+.apex-page .hx-pg-listing-programs .hx-sc-intro-simple-lede,
+.apex-page :is(.hx-pg-page-program, .hx-pg-service-biology-bs, .hx-pg-service-certificate, .hx-pg-service-computer-bs, .hx-pg-service-elementary-bsed, .hx-pg-service-public-ma) .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-alumni .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-landing-alumni .hx-sc-band-grid,
+.apex-page .hx-pg-landing-research .hx-sc-features-two-columns-media-row-reverse,
+.apex-page .hx-pg-listing-academics .hx-sc-features-two-columns-media-row-reverse {
+  clip-path: inset(0 -100vmax);
 }

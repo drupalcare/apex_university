@@ -311,7 +311,6 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-contact .hx-sc-features-two-columns-layout,
@@ -348,7 +347,6 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .hx-sc-features-grid-figures {
@@ -364,7 +362,6 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .hx-sc-links-link-more,
@@ -393,7 +390,6 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-landing-alumni .hx-sc-prose-simple:nth-child(4),
@@ -410,7 +406,6 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-landing-research .hx-sc-features-two-columns-media-row-reverse,
@@ -427,7 +422,6 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .paragraphs-bundles.hx-sc-hero-keyline .pb-u-image-full .pb-svg--art {
