@@ -217,7 +217,7 @@ body.hx-pg-about-design .apex-main .pb-sl-two-col--sticky-aside .pb-col-right .p
   }
 }
 
-body:is(.hx-pg-error-page, .hx-pg-landing-admissions, .hx-pg-landing-student-life, .hx-pg-page-cost-aid, .hx-pg-page-help, .hx-pg-page-program, .hx-pg-page-sitemap) .apex-main .pb-pattern--simple-action-band > .pb-ui-inner {
+body:is(.hx-pg-error-page, .hx-pg-landing-admissions, .hx-pg-landing-student-life, .hx-pg-page-cost-aid, .hx-pg-page-help, .hx-pg-page-program, .hx-pg-service-biology-bs, .hx-pg-service-certificate, .hx-pg-service-computer-bs, .hx-pg-service-elementary-bsed, .hx-pg-service-public-ma, .hx-pg-page-sitemap) .apex-main .pb-pattern--simple-action-band > .pb-ui-inner {
   background: none;
 }
 
@@ -225,7 +225,7 @@ body.hx-pg-listing-dates .apex-main .pb-sl-listing--changelog {
   background: none;
 }
 
-body:is(.hx-pg-error-page, .hx-pg-home, .hx-pg-landing-admissions, .hx-pg-landing-visit, .hx-pg-page-program, .hx-pg-page-sitemap) .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .pb-hero__text-inner .pb-content__kicker {
+body:is(.hx-pg-error-page, .hx-pg-home, .hx-pg-landing-admissions, .hx-pg-landing-visit, .hx-pg-page-program, .hx-pg-service-biology-bs, .hx-pg-service-certificate, .hx-pg-service-computer-bs, .hx-pg-service-elementary-bsed, .hx-pg-service-public-ma, .hx-pg-page-sitemap) .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .pb-hero__text-inner .pb-content__kicker {
   color: var(--r-button-text);
   background: var(--r-button-background);
 }
@@ -278,7 +278,7 @@ body.hx-pg-listing-colleges .apex-main .pb-pattern--slideshow-tide > .pb-ui-inne
   background: none;
 }
 
-body.hx-pg-article-tuition .apex-main .pb-sl-text--essay {
+body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-nursing-clinics, .hx-pg-article-student-reopens) .apex-main .pb-sl-text--essay {
   background: none;
 }
 
@@ -294,7 +294,7 @@ body.hx-pg-article-tuition .apex-main .pb-sl-text--essay {
 .apex-page .hx-pg-about .hx-sc-band-two-columns-pinned-chapter,
 .apex-page .hx-pg-about .hx-sc-prose-simple:nth-child(4),
 .apex-page .hx-pg-about .hx-sc-prose-simple:nth-child(5),
-.apex-page .hx-pg-service-center .hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-contact .hx-sc-prose-simple,
 .apex-page .hx-pg-contact .hx-sc-features-grid-entries,
 .apex-page .hx-pg-page-cost-aid .hx-sc-intro-simple-table,
@@ -314,10 +314,10 @@ body.hx-pg-article-tuition .apex-main .pb-sl-text--essay {
 .apex-page .hx-pg-listing-academics .hx-sc-features-grid-index,
 .apex-page .hx-pg-listing-academics .hx-sc-features-two-columns-halves,
 .apex-page .hx-pg-listing-colleges .hx-sc-intro-simple-table,
-.apex-page .hx-pg-article-tuition .hx-sc-features-two-columns-broadsheet,
+.apex-page :is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-nursing-clinics, .hx-pg-article-student-reopens) .hx-sc-features-two-columns-broadsheet,
 .apex-page .hx-pg-listing-news .hx-sc-rows-views-gazette,
-.apex-page .hx-pg-page-program .hx-sc-features-grid-icon-stats,
-.apex-page .hx-pg-page-program .hx-sc-features-two-columns-halves {
+.apex-page :is(.hx-pg-page-program, .hx-pg-service-biology-bs, .hx-pg-service-certificate, .hx-pg-service-computer-bs, .hx-pg-service-elementary-bsed, .hx-pg-service-public-ma) .hx-sc-features-grid-icon-stats,
+.apex-page :is(.hx-pg-page-program, .hx-pg-service-biology-bs, .hx-pg-service-certificate, .hx-pg-service-computer-bs, .hx-pg-service-elementary-bsed, .hx-pg-service-public-ma) .hx-sc-features-two-columns-halves {
   --r-background: var(--apex-scheme-ink-light);
   --r-text: var(--apex-scheme-ink-dark);
   --r-heading: var(--apex-scheme-primary);
@@ -351,8 +351,8 @@ body.hx-pg-article-tuition .apex-main .pb-sl-text--essay {
 .apex-page .hx-pg-listing-colleges .hx-sc-gallery-carousel-three-d-showcase,
 .apex-page .hx-pg-listing-programs .hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-listing-programs .hx-sc-features-grid-media-cards,
-.apex-page .hx-pg-article-tuition .hx-sc-prose-simple,
-.apex-page .hx-pg-article-tuition .hx-sc-rows-views-latest,
+.apex-page :is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-nursing-clinics, .hx-pg-article-student-reopens) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-nursing-clinics, .hx-pg-article-student-reopens) .hx-sc-rows-views-latest,
 .apex-page .hx-pg-listing-news .hx-sc-prose-simple,
 .apex-page .hx-pg-listing-news .hx-sc-tabs-image-side {
   --r-background: #e6f0f6;
@@ -370,7 +370,7 @@ body.hx-pg-article-tuition .apex-main .pb-sl-text--essay {
   clip-path: inset(0 -100vmax);
 }
 
-.apex-page .hx-pg-service-center .hx-sc-features-grid-figures {
+.apex-page :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .hx-sc-features-grid-figures {
   --r-background: var(--apex-scheme-secondary);
   --r-text: var(--apex-scheme-ink-light);
   --r-heading: var(--apex-scheme-ink-light);
@@ -386,7 +386,7 @@ body.hx-pg-article-tuition .apex-main .pb-sl-text--essay {
   clip-path: inset(0 -100vmax);
 }
 
-.apex-page .hx-pg-service-center .hx-sc-links-link-more,
+.apex-page :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .hx-sc-links-link-more,
 .apex-page .hx-pg-page-cost-aid .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-page-date .hx-sc-intro-simple-lede,
 .apex-page .hx-pg-page-date .hx-sc-band-wg-dates,
@@ -399,7 +399,7 @@ body.hx-pg-article-tuition .apex-main .pb-sl-text--essay {
 .apex-page .hx-pg-listing-colleges .hx-sc-prose-simple:nth-child(4),
 .apex-page .hx-pg-listing-colleges .hx-sc-rows-vvjt-contents,
 .apex-page .hx-pg-listing-programs .hx-sc-intro-simple-lede,
-.apex-page .hx-pg-page-program .hx-sc-prose-simple-action-band {
+.apex-page :is(.hx-pg-page-program, .hx-pg-service-biology-bs, .hx-pg-service-certificate, .hx-pg-service-computer-bs, .hx-pg-service-elementary-bsed, .hx-pg-service-public-ma) .hx-sc-prose-simple-action-band {
   --r-background: var(--apex-scheme-primary);
   --r-text: var(--apex-scheme-ink-light);
   --r-heading: var(--apex-scheme-ink-light);
