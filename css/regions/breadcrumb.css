@@ -1,11 +1,9 @@
 /**
  * @file
- * APEX University: the breadcrumb row on inner pages, layout and type only (colors: the region roles, set in the scheme file).
- * Values from the mockup's own breadcrumb rules (hatchout_eggs/mockups/sites/u/university/_work, every inner page).
+ * APEX University: the breadcrumb row on inner pages, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* No lines, a 48px row of 16px text with 44px links in the link color, as in the mockup. */
   .apex-breadcrumb {
     border: 0;
   }
@@ -22,7 +20,7 @@
     color: var(--r-link);
   }
 
-  /* The row is as tall as its links: no padding above or below, as in the mockup. */
+  /* The row is as tall as its links: no padding above or below. */
   .apex-breadcrumb > .apex-container__inner {
     padding-block: 0;
   }

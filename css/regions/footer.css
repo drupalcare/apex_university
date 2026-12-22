@@ -1,25 +1,17 @@
 /**
  * @file
- * APEX University: the footer columns (headings, menus, social links), layout and type only.
- *
- * Source: the approved mockup, mockups/view/university/v001/home.html.
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, University's own look; APEX has no setting for the footer
- * heading style or a menu shown as a column. The column widths are the APEX setting
- * layout__footer_3col, written by mockup-to-spec.py. Contact lines drawn with icons
- * are Paragraphs Bundles icons whose size is a field, never CSS (the icon list
- * in Paragraphs Bundles replaces them).
+ * APEX University: the footer columns, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* These regions keep the mockup's 1.125rem text on a phone (its body size at every width); APEX's fluid base would make it smaller. */
+  /* Keep the phone text size; APEX's fluid base would make it smaller. */
   :where(.apex-footer, .apex-nav-footer) {
     --apex-text-base: 1.125rem;
 
     font-size: 1.125rem;
   }
 
-  /* The columns sit in the footer container with the mockup's own spacing (.foot: padding-block clamp(2.5rem, 5vw, 4rem), gap 2.5rem and clamp(2rem, 5vw, 5rem)); the slots add none of their own (APEX gives each slot the region padding too). */
+  /* The slots add no spacing of their own, because APEX gives each slot the region padding too. */
   .apex-footer__inner.apex-grid {
     padding-block: clamp(2.5rem, 5vw, 4rem);
     gap: 2.5rem clamp(2rem, 5vw, 5rem);
@@ -29,7 +21,6 @@
     padding-block: 0;
   }
 
-  /* Column headings: the heading font at 1.35rem (21.6px) bold, 0.9rem above the lines, as in the mockup. */
   :where(.hx-sc-footer-block-block-footer-first-one, .hx-sc-menu-block-nav-on-this-site, .hx-sc-social-links) h2 {
     margin: 0 0 0.9rem;
     letter-spacing: 0;
@@ -39,20 +30,17 @@
     line-height: 1.12;
   }
 
-  /* Contact lines 36px high, icon and words centred (mockup .foot .ln: min-height 36px). */
   .hx-sc-footer-block-block-footer-first-one .pb-icon--line {
     display: flex;
     align-items: center;
     min-block-size: calc(var(--apex-px32) + var(--apex-px4));
   }
 
-  /* Menu links in the columns are normal weight, as in the mockup. */
+  /* Menu links in the columns are normal weight. */
   .hx-sc-menu-block-nav-on-this-site .apex-menu__link {
     font-weight: var(--apex-font-normal);
   }
 
-  /* Social links side by side from the left, 11px between them and 16px under the row, as in the mockup (.soc: gap
-   * .7rem). The 46px square and its icon: css/pb/footer-made-by.css (APEX's outline ring is set outside any layer). */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: calc(var(--apex-px10) + var(--apex-border-thin));
@@ -64,14 +52,12 @@
     padding: 0;
   }
 
-  /* The site menu: two columns of 48px lines, as in the mockup. */
   .hx-sc-menu-block-nav-on-this-site .apex-menu__menubar {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0 var(--apex-px24);
   }
 
-  /* Padding set on the menu itself (apex-menu-variables.css:46) so the line is 48px, not 50px. */
   :is(.hx-sc-menu-block-nav-on-this-site, .hx-sc-menu-block-nav-on-this-site .apex-menu) {
     --apex-menu-padding-block: var(--apex-px8);
   }
@@ -81,14 +67,13 @@
     min-block-size: var(--apex-px48);
   }
 
-  /* Footer columns 1fr, 1.1fr and 1.3fr from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */
+  /* APEX's three-column footer presets are equal or 1-2-1, so the columns are set here. */
   @media (min-width: 62rem) {
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1.3fr);
     }
   }
 
-  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
   @media (max-width: 47.99rem) {
     .hx-sc-copyright .apex-copyright-block {
       text-align: start;

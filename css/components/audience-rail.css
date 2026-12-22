@@ -1,10 +1,7 @@
 /**
  * @file
  * APEX University: the audience rail above the header, layout and type only.
- *
- * Markup: partials/_audience-rail.html.twig. Colors are not here: the scheme
- * file sets them (CSS-87, CSS-98). Quieter than the main menu on purpose:
- * small type, regular weight, no box.
+ * Quieter than the main menu on purpose: small type, regular weight, no box.
  */
 
 @layer apex.subtheme {
@@ -37,7 +34,7 @@
     outline-offset: var(--apex-px2);
   }
 
-  /* Touch screens: 48px targets (the theme's step above 44px). */
+  /* Touch screens: large touch targets. */
   @media (pointer: coarse) {
     .apex-university-rail__link {
       min-block-size: var(--apex-px48);

@@ -1,15 +1,9 @@
 /**
  * @file
  * APEX University: the main menu, layout and type only.
- *
- * Source: the approved mockup, mockups/view/university/v001/home.html.
- * Verdicts (CSS-10): SUB; the spacing uses the variables apex_menu reads (CSS-94);
- * no APEX setting gives the label weight.
  */
 
 @layer apex.subtheme {
-  /* About 22px between labels: 6px gap plus APEX's own label padding on each side (mockup 21.6px); links 48px high
-     (padding-block set on the menu itself, where apex_menu declares it: apex-menu-variables.css:46). */
   :is(.hx-sc-main-menu, .hx-sc-main-menu .apex-menu) {
     --apex-menu-toggler-size: var(--apex-px24);
     --apex-menu-toggler-icon-size: var(--apex-px16);
@@ -20,14 +14,13 @@
     gap: var(--apex-px6);
   }
 
-  /* Semibold labels, as in the mockup. */
+  /* Semibold labels. */
   .hx-sc-main-menu .apex-menu__link {
     align-items: center;
     min-block-size: var(--apex-px48);
     font-weight: var(--apex-font-semibold);
   }
 
-  /* The current page: its label underlined 3px, 6px below the text, as in the mockup. */
   .hx-sc-main-menu :where([aria-current="page"]:not([href*="#"])) .apex-menu__url-title,
   .hx-sc-main-menu :where(.is-active > .apex-menu__link:not([href*="#"])) .apex-menu__url-title {
     text-decoration-line: underline;
@@ -35,8 +28,8 @@
     text-underline-offset: var(--apex-px6);
   }
 
-  /* Links to sections of the home page (/#research and the like) are not the current page. APEX's menu marks them
-     active on the home page; the mockup draws only Home as current, so they keep the normal weight. */
+  /* Links to sections of the home page are not the current page. */
+  /* APEX's menu marks home page section links active; they keep the normal weight. */
   :where(.hx-sc-main-menu) .is-active > [href^="/#"] {
     font-weight: var(--apex-font-semibold);
   }
@@ -45,24 +38,17 @@
     font-weight: var(--apex-font-normal);
   }
 
-  /* Footer links are all normal weight in the mockup, the current page included. */
   :where(.apex-footer) [aria-current="page"],
   :where(.apex-footer) [aria-current="page"] .apex-menu__url-title {
     font-weight: var(--apex-font-normal);
   }
 
-  /* Below the fold (APEX's 1200 menu breakpoint) the menu button stays in the header row, as in the mockup (95px
-   * "Menu"); the open list drops under the header at full width. APEX puts the whole
-   * nav on its own row (apex_menu breakpoints/standard/apex-menu-standard-1200.css:138) and stretches the button
-   * (apex_theme css/base/apex-svg-toggle.css:21). */
   @media (max-width: 74.9988rem) {
-    /* The open list's links are 17px on every screen below the fold, as in the mockup (APEX's fluid base gives 14 to 15px). */
     .hx-sc-main-menu.apex-menu {
       --apex-menu-font-size: 1.0625rem;
     }
 
-    /* Below the fold no APEX rule reads that variable on the link (measured 15px at 390, the body size), so the link
-     * reads it here. */
+    /* No APEX rule reads this variable on the link below the fold, so the link reads it here. */
     .hx-sc-main-menu .apex-menu__link {
       font-size: var(--apex-menu-font-size);
     }

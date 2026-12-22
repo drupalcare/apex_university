@@ -1,30 +1,26 @@
 /* cspell:ignore headrow keyline vvjb */
 /**
  * @file
- * APEX University: color declarations of the theme's own CSS (website rule CSS-87).
- *
- * Only the scheme's own variables are read here; no color value and no new
- * color variable (CSS-98). Attached last, as the apex_university/scheme
- * library.
+ * APEX University: color declarations of the theme's own CSS.
  */
 
-/* The line under the header bar: the region's border color at 35%, as in the mockup. */
+/* The line under the header bar: the region's border color at 35%. */
 .apex-header {
   border-color: color-mix(in sRGB, var(--r-border) 35%, transparent);
 }
 
-/* Main menu and footer link icons: the region's border color, as in the mockup. */
+/* Main menu and footer link icons: the region's border color. */
 .hx-sc-main-menu .apex-menu__icon,
 .apex-footer .apex-menu__icon {
   color: var(--r-border);
 }
 
-/* The line above the footer menu row: the region's border color at 45%, as in the mockup (.low). */
+/* The line above the footer menu row: the region's border color at 45%. */
 .apex-nav-footer {
   border-color: color-mix(in sRGB, var(--r-border) 45%, transparent);
 }
 
-/* Audience rail (css/components/audience-rail.css sets its layout): page text and link colors. */
+/* Audience rail: page text and link colors. */
 .apex-university-rail {
   color: var(--r-text);
   background-color: var(--r-background);
@@ -39,18 +35,13 @@
   color: var(--r-link-hover);
 }
 
-/* The open phone menu drops under the header (css/regions/main-menu.css), so it carries the header's own ground. */
 @media (max-width: 74.9988rem) {
   .hx-sc-main-menu .apex-menu__responsive {
     background-color: var(--r-background);
   }
 }
 
-/* Home page content sections (css/pb/sections.css sets their layout). Each ground is a set of
-   the existing --r-* roles from the scheme's own variables (mockup .g-bur, .g-blue, .g-gold,
-   .g-sky and .g-white). Where the mockup uses a hex the scheme seeds do not give, that exact
-   hex is set as the role: #e9c77d border, #0d547d and #5e4c22 button text, #e6f0f6 sky,
-   #f9f9f9 tint (the colleges and quote bands). */
+/* Home page content sections. */
 :is(.hx-sc-hero-keyline, .hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger), .hx-sc-rows-vvjb-ledger, .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple, .hx-sc-features-two-columns-media-row-reverse) {
   --r-background: var(--apex-scheme-primary);
   --r-text: var(--apex-scheme-ink-light);
@@ -94,7 +85,7 @@
   --r-button-text: var(--apex-scheme-ink-light);
 }
 
-/* The tinted bands (mockup .g-tint, #f9f9f9): colleges heading row, the tabs and the quote. */
+/* The tinted bands: colleges heading row, the tabs and the quote. */
 :is(.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side), .hx-sc-tabs-image-side, .hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-graduate-i1)) {
   --r-background: #f9f9f9;
 }
@@ -126,7 +117,6 @@
   background-color: var(--r-background);
 }
 
-/* The headings take the heading role; the hero's picture window gets the border-color ring. */
 :is(.hx-sc-hero-keyline, .hx-sc-features-two-columns-media-row, .hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-layout) :is(h1, h2, h3, .pb-content__title) {
   color: var(--r-heading);
 }
@@ -147,7 +137,7 @@
   border-color: var(--r-border);
 }
 
-/* The 5px rule under each heading row (.headrow): the style and width are in css/pb/sections.css. */
+/* The rule under each heading row takes the heading color. */
 .hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side) .pb-content__full,
 .hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger) .pb-content__full,
 .hx-sc-prose-simple:has(+ .hx-sc-band-grid) .pb-content__full,
@@ -155,9 +145,7 @@
   border-block-end-color: var(--r-heading);
 }
 
-/* Shared look (round 19): VVJ accordion and tab controls. apex_form's apex-form-pb-button-revert.css gives every .button
-   inside a Paragraphs Bundles paragraph the theme's button surface (0,4,0, outside the layers), which also painted these
-   controls solid. Each rule below restores what the pattern's own stylesheet sets. */
+/* apex_form gives every .button inside a PB paragraph a solid surface outside the layers; these rules restore the pattern's own. */
 .apex-page .paragraphs-bundles .vvj-pattern .vvja-button.vvja-button {
   color: inherit;
   background-color: transparent;
@@ -187,22 +175,18 @@
   }
 }
 
-/* A heading's own field wrapper takes the heading's color; the bridge file gives a section's text color to every div. */
 .apex-page .paragraphs-bundles.paragraphs-bundles :is(h1, h2, h3, h4) :where(.apex-field, .field, .field__item) {
   color: inherit;
 }
 
-/* Section headings take the heading role, as in the mockups; Paragraphs Bundles sets them to the text color. */
 .apex-page .apex-main .paragraphs-bundles .pb-ui-inner :where(h2, h3, h4) {
   color: var(--r-heading);
 }
 
-/* Flip card figures take the pattern's own color for its dark ground, not the page's text color. */
 .apex-page .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures :is(.flipbox-front, .flipbox-back, .vvj-count) {
   color: var(--vvj-stage-color);
 }
 
-/* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
 .apex-page .apex-main .pb-sl-two-col dl {
   border-block-color: var(--r-border);
 }
@@ -287,10 +271,7 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
     border-inline-start-color: var(--r-border);
   }
 }
-/* End of the ported pattern colors. */
 
-/* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
-   as the region's own roles on that section; the ground runs to both screen edges. */
 .apex-page .hx-pg-about .hx-sc-band-two-columns-pinned-chapter,
 .apex-page .hx-pg-about .hx-sc-prose-simple:nth-child(4),
 .apex-page .hx-pg-about .hx-sc-prose-simple:nth-child(5),
@@ -449,9 +430,6 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
   clip-path: inset(0 -100vmax);
 }
 
-/* End of the generated band grounds. */
-
-/* Hero shield: the line around the picture in the light gold of the mockup. */
 .apex-page .paragraphs-bundles.hx-sc-hero-keyline .pb-u-image-full .pb-svg--art {
   outline-color: #e9c77d;
 }
@@ -462,8 +440,6 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
   color: var(--r-text);
 }
 
-/* Round 26, inner pages by their mockups */
-/* Mist hero: the page ground behind the words, the heading in the heading color. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist {
   --r-background: var(--apex-scheme-ink-light);
   --r-text: var(--apex-scheme-ink-dark);
@@ -478,7 +454,7 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
   color: var(--r-heading);
 }
 
-/* Icons stand bare on the card, as the mockups draw them; layout in css/pb/sections.css. */
+/* Icons stand bare on the card. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper {
   --apex-icon-ground: transparent;
 
@@ -512,7 +488,6 @@ body:is(.hx-pg-article-tuition, .hx-pg-article-first-day-spring, .hx-pg-article-
   color: #fff;
 }
 
-/* Inner openings on the light blue ground, the title in the heading color. */
 body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-sc-hero-capsule, .hx-sc-hero-caption).hx-sc-hero-capsule.hx-sc-hero-capsule,
 body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-sc-hero-capsule, .hx-sc-hero-caption).hx-sc-hero-caption.hx-sc-hero-caption {
   background-color: #e7f0f6;
@@ -526,7 +501,6 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-sc-hero-capsule.hx-sc-hero-capsu
   color: #7f0320;
 }
 
-/* Mastheads on white; tables with plain rows; list terms in the heading color. */
 body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
 body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead > .hero-bundle-inner {
   background-color: #fff;
@@ -586,7 +560,6 @@ body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-t
   background-color: #e7f0f6;
 }
 
-/* Flip cards and fact tables: the question on light gray, plain table rows. */
 body[class] .apex-page .apex-main .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box__front {
   background-color: #e8e8e8;
 }
@@ -601,7 +574,7 @@ body:not(.hx-pg-home) .apex-page .apex-main article.apex-ct-sections > .paragrap
   background-color: transparent;
 }
 
-/* Log in, round 32: the panel wears the heading color, its words the page ground. */
+/* Log in: the panel wears the heading color, its words the page ground. */
 body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
   border-color: var(--r-border);
 }
@@ -638,9 +611,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
   color: var(--r-link);
 }
 
-/* End of log in. */
-
-/* Last details, round 37. */
 body .apex-page .apex-main .hx-pg-page-help .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-three-columns-desk.hx-sc-features-three-columns-desk.hx-sc-features-three-columns-desk .pb-col-left li a {
   color: var(--r-text);
 }
@@ -663,7 +633,6 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   color: var(--r-heading);
 }
 
-/* Round 38, pages by their mockups */
 body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.hx-it-content-home-rows-news-2-i1) :is(.pb-col-left, .pb-col-right) .field--name-pb-content-body > p:has(+ h3) {
   color: var(--r-link);
 }
@@ -672,7 +641,6 @@ body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-features-two-co
   border-block-start-color: color-mix(in sRGB, var(--r-text) 35%, transparent);
 }
 
-/* Round 38b */
 body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table {
   --apex-table-bg-even: transparent;
 }
@@ -693,7 +661,6 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
   background: none;
 }
 
-/* Round 38c */
 @media (max-width: 47.9375rem) {
   body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns > *::after {
     background-color: var(--r-heading);
@@ -710,30 +677,26 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
   }
 }
 
-/* Round 39, pages by their mockups */
 @media (max-width: 47.9375rem) {
   body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-graduate-i1) .hx-it-content-home-quote-graduate-i2 .field--name-pb-content-body > p:first-child {
     color: var(--r-heading);
   }
 }
 
-/* Round 39b, pages by their mockups */
 @media (max-width: 47.9375rem) {
-  /* Home tasks: hairline between list rows, as in the mockup. */
+  /* Home tasks: hairline between list rows. */
   body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.pb-sl-grid--tasks.hx-sc-features-grid-tasks.hx-sc-features-grid-tasks .pb-icon__inner {
     border-color: color-mix(in sRGB, var(--r-border) 30%, transparent);
   }
 }
 
-/* Round 44, pages by their mockups (contact) */
 body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .form-actions input[type="submit"] {
   color: #fff;
   background-color: #126a9c;
 }
 
-/* Round 68, pages by their mockups */
 @media (max-width: 47.9375rem) {
-  /* Research hero text sits on the maroon ground, white text, as in the mockup. */
+  /* Research hero text sits on the maroon ground, white text. */
   body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.pb-hero.pb-pattern--hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-wrapper {
     color: #fff;
     background: #7f0320;

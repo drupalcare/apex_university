@@ -1,13 +1,6 @@
 /**
  * @file
  * APEX University: the footer "Theme demo by Flash Web Center" line as one sentence.
- *
- * The package builds the line from several Paragraphs Bundles paragraphs (the
- * words, an icon, the link, the company line, an icon, the Comptroller link);
- * the mockup prints them as one paragraph (mockups/view/university/v001/home.html,
- * p.llc). Paragraphs Bundles sets their display outside any cascade layer, so
- * this override lives here, also outside a layer, naming PB classes (CSS-88
- * exception).
  */
 
 .hx-sc-footer-block-block-socialicons-text :is(.paragraphs-bundles, .pb-ui-inner, .pb-content__full, .pb-icon__header, .icon-wrapper, .apex-field, p) {
@@ -16,27 +9,23 @@
   padding: 0;
 }
 
-/* The icon paragraphs: Paragraphs Bundles lays them out with four-class selectors, matched here plus the block class. */
+/* Paragraphs Bundles lays the icons out with four-class selectors; matched here. */
 .hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon.pb-icon--line :is(.pb-icon__inner, .pb-content__full, .pb-icon__header, .icon-wrapper, .apex-field) {
   display: inline;
 }
 
-/* The link icons sit on the text line. */
 .hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon .pb-svg {
   display: inline-flex;
   vertical-align: middle;
 }
 
-/* The credit text is 16px on a 1.55 line, as in the mockup (its legal line). */
 .hx-sc-footer-block-block-socialicons-text .field p,
 .hx-sc-footer-block-block-socialicons-text .field p a {
   font-size: 1rem;
   line-height: 1.55;
 }
 
-/* Social icons: a 46px square with a 1px line and a 23px logo in the middle, as in the mockup (.soc a: 46px, 1px border).
- * Set outside any layer because APEX's outline ring and its 55% logo are
- * (apex_social css/features/apex-social-fill-outline.css:18-28); the ring is on the icon, so the icon is the square. */
+/* Outside any layer, because APEX's outline ring and logo size are set outside any layer. */
 .hx-sc-social-links .apex-social--fill-outline .apex-social__icon {
   inline-size: calc(var(--apex-px48) - var(--apex-px2));
   block-size: calc(var(--apex-px48) - var(--apex-px2));
@@ -48,7 +37,6 @@
   block-size: 50%;
 }
 
-/* The link icons in the credit are 18px, as in the mockup. */
 .hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon .pb-svg,
 .hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon .pb-svg svg {
   inline-size: 1.125rem;
