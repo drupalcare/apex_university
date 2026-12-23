@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX University is a public university in Riverton with 169 degree and certificate programs, seven colleges and 18,400 students."}'
+      value: '{"description":"APEX University is a public university in Riverton with 169 degree and certificate programs, seven colleges and 18,400 students.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -52,9 +52,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: "<p>Choose from 169 degree and certificate programs in seven colleges and schools. Applications for Fall 2027 are open, and the priority deadline is January\_15,\_2027.</p>"
@@ -112,9 +109,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -131,9 +125,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: "<p>Apply by the priority deadline, January\_15,\_2027.</p>"
@@ -197,9 +188,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Guided tours run six days a week, with a student guide.</p>'
@@ -263,9 +251,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Published prices, and what financial aid can cover.</p>'
@@ -329,9 +314,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>169 programs, from certificate to doctorate.</p>'
@@ -410,9 +392,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2 id="colleges">Seven colleges and schools</h2><p>Pick one to see what it teaches and how big it is. Together they offer all 169 programs.</p>'
@@ -438,9 +417,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -457,9 +433,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -476,9 +449,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-arts-and-sciences-e78226'
@@ -506,9 +476,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>62 programs in 14 departments. Read history, psychology, biology or mathematics, study a language, or work in art, music and theater. Most students who are still deciding start here.</p>'
@@ -551,9 +518,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -570,9 +534,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-engineering-and-computing-0ba4f5'
@@ -600,9 +561,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>24 programs in six departments, from civil and mechanical engineering to software and cybersecurity. Computer Science is taught as a mathematics degree that produces programmers.</p>'
@@ -645,9 +603,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -664,9 +619,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-business-a16197'
@@ -694,9 +646,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>19 programs in five departments, including accounting, finance, management and marketing. Many students choose the general degree, the Bachelor of Business Administration.</p>'
@@ -739,9 +688,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -758,9 +704,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-health-sciences-and-nursing-29738d'
@@ -788,9 +731,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>21 programs in five departments. Nursing students spend 800 supervised hours at twelve clinical sites, and others study public health, exercise science, nutrition or social work.</p>'
@@ -833,9 +773,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -852,9 +789,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-education-d03605'
@@ -882,9 +816,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>16 programs in four departments for future teachers, special educators and school leaders. Elementary Education includes a full year of student teaching in a local school.</p>'
@@ -927,9 +858,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -946,9 +874,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-agriculture-and-environment-8dd444'
@@ -976,9 +901,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>15 programs in four departments. Students study farming, geology, veterinary technology and environmental science, and some join the survey of 900 miles of river.</p>'
@@ -1021,9 +943,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -1040,9 +959,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-public-affairs-295721'
@@ -1070,9 +986,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>12 programs in three departments, including public administration, criminal justice and political science. The master’s degree in public administration fits around a government job.</p>'
@@ -1133,9 +1046,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1152,9 +1062,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_university:university-watershed-map-ebfc5e'
@@ -1183,9 +1090,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="research">900 miles of river, mapped by students</h2><p>A $4.2 million federal grant pays for the survey. Dr. Naomi Whitfield and eleven undergraduates are measuring drought risk for the 41 towns that take their water from the Cascade watershed.</p><dl><dt>miles of river</dt><dd>900</dd><dt>towns</dt><dd>41</dd><dt>undergraduates</dt><dd>11</dd></dl>'
@@ -1269,9 +1173,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_3dcar_lheight:
             -
               value: '500'
@@ -1294,9 +1195,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>800 supervised clinical hours in a class of 96. Last year 94 percent passed the license exam on the first try.</p>'
@@ -1348,9 +1246,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A mathematics degree that produces programmers. Data Structures is the course that tests whether it suits you.</p>'
@@ -1402,9 +1297,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Half of each class hopes for medical school. We publish how many apply and how many get in.</p>'
@@ -1456,9 +1348,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A full year of student teaching. It is unpaid and leaves little time for a job, so plan ahead.</p>'
@@ -1510,9 +1399,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>39 credits, part time over three years, written for people who already work in government.</p>'
@@ -1564,9 +1450,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Two terms and 32 credits, for the trade itself. The credits do not count toward a degree here.</p>'
@@ -1649,9 +1532,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1668,9 +1548,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>students enrolled</p>'
@@ -1729,9 +1606,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>students to faculty</p>'
@@ -1790,9 +1664,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>living alumni</p>'
@@ -1851,9 +1722,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>graduate within six years</p>'
@@ -1912,9 +1780,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>in jobs or graduate school</p>'
@@ -1973,9 +1838,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>median starting salary</p>'
@@ -2049,9 +1911,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Office of Institutional Research, Fall 2026. The last two figures come from a survey of 3,410 graduates in the class of 2025.</p>'
@@ -2077,9 +1936,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -2096,9 +1952,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_university:university-marisol-vega-4c07a5'
@@ -2127,9 +1980,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>I wrote my first production code in a Kessler Hall basement lab at 2 am, with two professors still in the building. Four years later I was leading that same kind of team.</p><p>Sample Marisol Vega, B.S. Computer Science, 2019</p>'
@@ -2206,9 +2056,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2 id="dates">Dates to know</h2><p>The days that decide your application, your aid and your first term.</p>'
@@ -2234,9 +2081,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_timeline_dates
@@ -2263,9 +2107,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2 id="cost">What it costs</h2><p>Four questions families ask first. Turn a card over for the answer.</p>'
@@ -2291,9 +2132,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -2310,9 +2148,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -2329,9 +2164,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Tuition rose 1.9 percent for 2026-27. We list the in-state and out-of-state price side by side, and every figure carries the year it applies to.</p>'
@@ -2358,9 +2190,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>In-state or out-of-state, what does a year cost?</p>'
@@ -2386,9 +2215,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-published-price'
@@ -2437,9 +2263,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -2456,9 +2279,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>One page shows what aid usually covers and what a family at your income pays after it. Every figure carries the year it applies to.</p>'
@@ -2485,9 +2305,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>What will a family like mine really pay?</p>'
@@ -2513,9 +2330,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-family-price'
@@ -2564,9 +2378,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -2583,9 +2394,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>41 programs run fully online at $395 a credit. You learn from the same faculty and earn the same transcript as students on campus.</p>'
@@ -2612,9 +2420,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Is it cheaper to study from home?</p>'
@@ -2640,9 +2445,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-study-online'
@@ -2691,9 +2493,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -2710,9 +2509,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Applying takes about 40 minutes and needs no test score. It is free if the fee is a barrier for you.</p>'
@@ -2739,9 +2535,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Do I pay before I even start?</p>'
@@ -2767,9 +2560,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_university:university-apply'
@@ -2833,9 +2623,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2 id="news">University news</h2><p>Stories from the campus and the towns around it.</p>'
@@ -2861,9 +2648,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -2880,9 +2664,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_university:university-student-union-7a7c08'
@@ -2910,9 +2691,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Student life</p><h3>Ridgeway Student Union reopens after a $31 million renovation</h3><p>Two dining venues, a 24-hour study floor, and an elevator that now reaches the food pantry in the basement.</p>'
@@ -2939,9 +2717,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Health</p><h3>Nursing students staff four rural health screening clinics</h3><p>Nursing students complete 800 supervised clinical hours in a class of 96. Last year 94 percent passed the license exam on the first try.</p><p>Board of Trustees</p><h3>Board approves 2026-27 tuition at a 1.9 percent increase</h3><p>In-state and out-of-state prices are published side by side, and every figure carries the year it applies to.</p><p>Student life</p><h3>The first day, from the desk that takes the calls</h3><p>Spring classes begin on Tuesday, January 19, 2027. Students have until Friday, January 29 to add or drop a class.</p>'
@@ -3015,9 +2790,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -3034,9 +2806,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="visit">See the campus for yourself</h2><p>Walk the 320 acres with a student guide, look inside the labs and ask anything. Tours run six days a week.</p><dl><dt>Monday to Friday</dt><dd>10 am</dd><dt>Monday to Friday</dt><dd>2 pm</dd><dt>Saturday</dt><dd>11 am</dd></dl>'
@@ -3073,9 +2842,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_university:university-campus-tour-3ed9c3'

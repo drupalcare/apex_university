@@ -439,4 +439,4 @@ default:
       value: 'How the APEX University demo was made: what is invented, which Drupal patterns build the pages, and where to get the free theme.'
   field_meta_tags:
     -
-      value: '{"description":"How the APEX University demo was made: what is invented, which Drupal patterns build the pages, and where to get the free theme."}'
+      value: '{"description":"How the APEX University demo was made: what is invented, which Drupal patterns build the pages, and where to get the free theme.","robots":"index, follow"}'
