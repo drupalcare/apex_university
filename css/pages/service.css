@@ -1,0 +1,113 @@
+/* cspell:ignore headrow keyline vvjb */
+/**
+ * @file
+ * APEX University: Service and programme pages.
+ */
+
+/* An empty label field prints an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-links-link-more.hx-sc-links-link-more.hx-sc-links-link-more {
+    padding-block-start: 1.5rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block: 5.5rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures {
+    padding-block: 5.5rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline {
+    padding-block-end: 5.4rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline .pb-accordion__heading {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline .pb-accordion__button {
+    padding-block: 0.625rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline .pb-grid__expand-button {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline .pb-accordion__toggle-all {
+    margin-block-end: 0;
+    padding-block: 0.25rem;
+  }
+}
+
+/* Programs cards on a phone: square picture cropped from the middle. */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption {
+    padding-block: 2.4375rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption .hero-bundle-inner {
+    block-size: 25rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption .pb-u-image-full,
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption .pb-svg--art {
+    position: relative;
+    overflow: hidden;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption .pb-svg--art > svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 82%;
+    translate: -82% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block: 5.4375rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-image__wrapper {
+    aspect-ratio: auto;
+    block-size: 14.5625rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple__inner {
+    padding-block: 1.625rem;
+    padding-inline: 1.5rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-content__title {
+    margin-block-end: 0.8rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .apex-field--text-formatted p {
+    margin-block: 0;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .apex-table__wrapper,
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .apex-table__wrapper table {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right :is(th, td) {
+    padding-block: 0.40625rem;
+    padding-inline: 0.6094rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures {
+    padding-block: 3rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-service-center, .hx-pg-service-applied-learning, .hx-pg-service-cascade-materials, .hx-pg-service-rural-policy) .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-auto-flow: row;
+    gap: 2rem;
+  }
+}

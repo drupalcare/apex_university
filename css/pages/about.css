@@ -1,0 +1,134 @@
+/* cspell:ignore headrow keyline vvjb */
+/**
+ * @file
+ * APEX University: About pages.
+ */
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  padding-block-start: 3.5rem;
+}
+
+.apex-page .hx-pg-about-design .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist {
+  padding-block-start: 6rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures {
+    padding-block-start: 6.5rem;
+  }
+}
+
+/* About: each picture with its own title below it. */
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair .pb-image__wrapper.pb-image__wrapper {
+  aspect-ratio: auto;
+}
+
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair .pb-image__wrapper .pb-svg--art {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  inline-size: 100%;
+  aspect-ratio: 8 / 5;
+}
+
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair .pb-card__image-title {
+  position: static;
+  inline-size: 100%;
+}
+
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair .pb-card__image-title h3.pb-content__title {
+  margin: 0;
+  padding: 12px 24px;
+  text-align: start;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-ui-inner {
+  border: 0;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right table {
+  display: table;
+  inline-size: 100%;
+  font-size: 1rem;
+}
+
+body .apex-page .apex-main article.hx-pg-about-design.hx-pg-about-design {
+  margin-inline: calc(var(--apex-region-padding-inline) * -2);
+  margin-block: calc(var(--apex-region-padding-block) * -2);
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  padding-inline: var(--apex-region-padding-inline);
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table {
+  font-size: 1.125rem;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table :is(th, td) {
+  padding: 0.8rem 0.8rem 0.8rem 0;
+  border-block-end-width: 1px;
+  border-block-end-style: solid;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table th {
+  font-weight: 700;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table thead th {
+  border-block-end-width: 3px;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table td a {
+  text-decoration: none;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  padding-block-start: 5.4rem;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > h2 {
+  margin-block: 0 0.8rem;
+  line-height: 1.15;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > h2:not(:first-child) {
+  margin-block-start: 3rem;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > p {
+  margin-block: 0;
+  line-height: 1.5;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > p + p {
+  margin-block-start: 1rem;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > p + .apex-table-content,
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > p + table {
+  margin-block-start: 1.5rem;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside table {
+  margin-block-end: 0;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right table {
+  font-size: 1.125rem;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-layout-col__content > div + div {
+  margin-block-start: 1.3rem;
+}
+
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .apex-table__wrapper {
+  margin-block: 1.5rem 0;
+}
+/* The log-in page drops the stacked wrapper spacing. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist {
+    padding-block: 0;
+  }
+}

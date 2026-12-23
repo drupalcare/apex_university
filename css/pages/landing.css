@@ -1,0 +1,522 @@
+/* cspell:ignore headrow keyline vvjb */
+/**
+ * @file
+ * APEX University: Landing pages: one topic, sector or campaign each.
+ */
+
+/* Fixed type scale, so sizes are set here and not through the fluid --apex-text-* tokens. */
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:is(:has(h2):has(+ .hx-sc-prose-simple), :has(h2):has(+ .hx-sc-rows-vvja-faq), :has(+ .hx-sc-tabs-image-side)) {
+  padding-block: clamp(3rem, 6vw, 5.5rem) 0;
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:is(:has(h2):has(+ .hx-sc-prose-simple), :has(h2):has(+ .hx-sc-rows-vvja-faq), :has(+ .hx-sc-tabs-image-side)) .pb-content__full {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.8rem 3rem;
+  padding-inline: 0;
+  padding-block-end: 1.3rem;
+  border-block-end: 5px solid var(--r-heading);
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:is(:has(h2):has(+ .hx-sc-prose-simple), :has(h2):has(+ .hx-sc-rows-vvja-faq), :has(+ .hx-sc-tabs-image-side)) :is(h2, .field--name-pb-content-body, p) {
+  inline-size: auto;
+  margin: 0;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:is(:has(h2):has(+ .hx-sc-prose-simple), :has(h2):has(+ .hx-sc-rows-vvja-faq), :has(+ .hx-sc-tabs-image-side)) h2 {
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:is(:has(h2):has(+ .hx-sc-prose-simple), :has(h2):has(+ .hx-sc-rows-vvja-faq), :has(+ .hx-sc-tabs-image-side)) p {
+  max-inline-size: 40rem;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:has(ol) {
+  padding-block: 3.5rem calc(clamp(3rem, 6vw, 5.5rem) + 2.5rem);
+  padding-inline: 0;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:has(ol) .field--name-pb-content-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:has(ol) .field--name-pb-content-body p {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.55;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:has(ol) .field--name-pb-content-body p:first-child {
+  color: var(--r-heading);
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:has(ol) ol {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-prose-simple:has(ol) li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 1.2rem 0.6rem;
+  text-align: center;
+  border: 1px solid var(--r-border);
+  font-size: 1.25rem;
+  line-height: 1.55;
+  min-block-size: 7.8rem;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-sl.hx-sc-tabs-image-side .pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-sl.hx-sc-tabs-image-side .pb-tabs__panel {
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-sl.hx-sc-tabs-image-side .pb-tabs__panel .pb-svg svg {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-sl.hx-sc-tabs-image-side .pb-tabs__panel .paragraph--type--simple-bundle {
+  margin-block-start: 1.4rem;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-sl.hx-sc-tabs-image-side .pb-tabs__panel .field--name-pb-content-body {
+  font-size: 1.125rem;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-sl.hx-sc-tabs-image-side .pb-tabs__panel .paragraph--type--simple-bundle .pb-content__full {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 2rem;
+  }
+
+  .hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-sl.hx-sc-tabs-image-side .pb-tabs__panel .paragraph--type--simple-bundle h3 {
+    margin: 0;
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+}
+
+/* Fixed type scale, so sizes are set here and not through the fluid --apex-text-* tokens. */
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-rows-vvja-faq {
+  padding-block: 3.5rem clamp(3rem, 6vw, 5.5rem);
+  padding-inline: 0;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.hx-sc-rows-vvja-faq .vvj-pattern--vvja-faq {
+  max-inline-size: none;
+  padding-inline: 0;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-pattern--simple-action-band {
+  padding-block: clamp(3rem, 6vw, 5.5rem);
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-pattern--simple-action-band .pb-content__title {
+  font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3rem);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-pattern--simple-action-band p {
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-sl.hx-sc-tabs-image-side .pb-tabs__tablist {
+    align-self: stretch;
+  }
+
+  .hx-pg-landing-visit.hx-pg-landing-visit.hx-pg-landing-visit .paragraphs-bundles.pb-sl.hx-sc-tabs-image-side .pb-tabs__tab {
+    flex: 1 1 auto;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .pb-3d-flip-box h3 {
+    font-size: 1.25rem;
+    line-height: 1.25;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .pb-3d-flip-box p {
+    font-size: 1.35rem;
+    line-height: 1.4;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns {
+    padding-block: 7.86rem;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-band-three-columns > .pb-ui-inner h2 {
+    margin-block-end: 1.95rem;
+    font-size: 3rem;
+    line-height: 1.12;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-band-three-columns .pb-three-columns {
+    padding-block-start: 3.75rem;
+    column-gap: 2.456rem;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-band-three-columns .pb-layout-col__content {
+    gap: 1rem;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-band-three-columns h3 {
+    font-size: 1.5rem;
+    line-height: 1.25;
+    margin-block: 0 0.4rem;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-band-three-columns p {
+    font-size: 1.25rem;
+    line-height: 1.45;
+    margin-block: 0;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple {
+    padding-block-start: 5.4rem;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple + .hx-sc-prose-simple {
+    padding-block-end: 5.4rem;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple + .hx-sc-prose-simple ol {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 0;
+    column-gap: 0;
+    list-style: none;
+    margin-block: 4.4rem 0;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple + .hx-sc-prose-simple li {
+    margin: 0;
+    padding: 0.75rem 1rem 0 0;
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple + .hx-sc-prose-simple li p {
+    margin: 0;
+    font-size: 1.25rem;
+    line-height: 1.45;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-faq) {
+    padding-block: 5.4rem 0;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .paragraphs-bundles.hx-sc-rows-vvja-faq {
+    padding-block-end: 5.4rem;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .paragraphs-bundles.pb-pattern--simple-action-band {
+    padding-block: 2.4rem;
+  }
+
+  .hx-pg-landing-admissions.hx-pg-landing-admissions .paragraphs-bundles.pb-pattern--simple-action-band h2 {
+    font-size: 3rem;
+    line-height: 1.12;
+  }
+
+  .apex-page .hx-pg-landing-visit .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side {
+    padding-block-end: 9rem;
+  }
+
+  .apex-page .hx-pg-landing-student-life .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side {
+    padding-block-start: 4.5rem;
+  }
+}
+
+/* Student life: the cards keep the page gutter. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-student-life .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band a {
+  border-radius: 0;
+}
+
+/* Square button on the last band of program and help pages. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0;
+  aspect-ratio: 7 / 3;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper svg {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: 50%;
+  inline-size: 100%;
+  block-size: auto;
+  translate: 0 -50%;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-landing-research, .hx-pg-landing-admissions) .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns {
+  gap: 38px;
+  counter-reset: step;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-landing-research, .hx-pg-landing-admissions) .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns > * {
+  counter-increment: step;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-landing-research, .hx-pg-landing-admissions) .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns > *::before {
+  display: grid;
+  place-items: center;
+  margin-block-end: 16px;
+  content: counter(step);
+  color: #fff;
+  border-radius: 50%;
+  background-color: #2b2024;
+  font-size: 0.875rem;
+  font-weight: 700;
+  inline-size: 44px;
+  block-size: 44px;
+}
+/* Admissions steps: a timeline down the left edge. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns {
+    padding-block: 3rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns h2.pb-content__title {
+    margin-block-end: 2rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns {
+    gap: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns > * {
+    position: relative;
+    padding-inline-start: 60px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns > *::before {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 0;
+    margin: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns > *:not(:last-child)::after {
+    position: absolute;
+    inset-block: 52px -12px;
+    inset-inline-start: 21px;
+    content: "";
+    inline-size: 2px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-card-text-section {
+    margin-block-start: 1rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns h3.pb-content__title {
+    margin-block-end: 0.4rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-card-text-section p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol {
+    margin-block: 2rem 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol > li {
+    margin: 0;
+    padding: 0 0 0.8rem 0.8rem;
+    border-inline-start: 2px dashed transparent;
+    font-family: inherit;
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.45;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol > li:nth-child(2) {
+    border-inline-start-style: solid;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol > li::first-line {
+    font-family: var(--apex-font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple ol > li p {
+    margin: 0;
+    font-family: inherit;
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.45;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .hx-sc-band-three-columns + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple + .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
+    padding-block: 0 5rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .pb-pattern.pb-pattern--hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .pb-pattern.pb-pattern--hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full .pb-svg {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    block-size: 303px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-admissions .pb-pattern.pb-pattern--hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full .pb-svg > svg {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline: 0;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}
+
+/* Programs cards on a phone: square picture cropped from the middle. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-landing-student-life .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule {
+    padding-block-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
+    padding-block: 5.4rem 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side {
+    padding-block-start: 3rem;
+    padding-block-end: 5.4rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel {
+    padding: 2rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio {
+    padding-block-end: 5.4rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-content__title {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-content__lede p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row .pb-carousel__slide {
+    --pb-sl-card-pad: 1.5rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row .pb-carousel__slide p {
+    margin-block: 0.625rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row {
+    padding-block-end: 7.75rem;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-student-life .hx-sc-hero-capsule.hx-sc-hero-capsule .pb-hero__text-inner p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .hx-sc-hero-capsule.hx-sc-hero-capsule .pb-u-image-full {
+    max-inline-size: 16.3rem;
+    margin-inline: auto;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-content__lede p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row .pb-carousel__slide {
+    --pb-sl-card-pad: 1.5rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row .pb-carousel__slide p {
+    margin-block: 0.625rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-student-life .paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row {
+    padding-block-end: 3.4rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns {
+    gap: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns > * {
+    position: relative;
+    padding-inline-start: 60px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns > *::before {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 0;
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns .pb-card-text-section {
+    margin-block-start: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns .pb-card-text-section h3 {
+    margin-block-end: 6.4px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns.hx-sc-band-three-columns .pb-three-columns .pb-card-text-section p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full {
+    block-size: 400px;
+    min-block-size: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full .pb-svg,
+  body .apex-page .apex-main .hx-pg-landing-research .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full svg {
+    inline-size: 100%;
+    block-size: 100%;
+  }
+}
