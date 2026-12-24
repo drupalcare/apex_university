@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX University is a public university in Riverton with 169 degree and certificate programs, seven colleges and 18,400 students.","robots":"index, follow"}'
+      value: '{"description":"APEX University is a public university in Riverton with 169 degree and certificate programs, seven colleges and 18,400 students."}'
   pb_content_type_body:
     -
       entity:
