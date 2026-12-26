@@ -949,7 +949,7 @@
   font-family: var(--apex-font-heading);
 }
 
-.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats h3.pb-content__title > .field--name-pb-content-title {
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats :is(h2, h3).pb-content__title > .field--name-pb-content-title {
   font-size: clamp(1.7096rem, 1.4378rem + 1.12vw, 2.4414rem);
 }
 
@@ -1079,7 +1079,8 @@
   font-size: clamp(1.9rem, 1.4914rem + 1.68vw, 3rem);
 }
 
-.apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > h3 {
+.apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > h3,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > h2#subjects {
   font-size: clamp(1.9rem, 1.4914rem + 1.68vw, 3rem);
   line-height: 1.05;
 }
@@ -1771,7 +1772,7 @@ body[class] .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .para
   padding-inline: 0;
 }
 
-body[class] .apex-page .apex-main .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(h2):not(.hx-sc-prose-simple-action-band) {
+body[class] .apex-page .apex-main .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(h2:where(:not(#subjects))):not(.hx-sc-prose-simple-action-band) {
   padding-inline: clamp(1.25rem, 4vw, 57.6px);
 }
 

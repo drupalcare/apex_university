@@ -182,7 +182,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>The application takes about 40 minutes and needs no test score. Send it by this date and you are considered for scholarships with it.</p><table><tbody><tr><th scope="row">Date</th><td>Friday, January 15, 2027</td></tr><tr><th scope="row">Time</th><td>Until midnight, Riverton time</td></tr><tr><th scope="row">Place</th><td>Online: <a href="/admissions/how-to-apply">how to apply</a></td></tr><tr><th scope="row">Office</th><td>Admissions, <a href="tel:+15555550100">(555) 555-0100</a></td></tr></tbody></table><p>Missed it? The regular deadline is <a href="/dates/regular-decision-deadline">March 1, 2027</a>.</p>'
+                      value: '<p>The application takes about 40 minutes and needs no test score. Send it by this date and you are considered for scholarships with it.</p><table><caption>Priority deadline date, time, place and office</caption><tbody><tr><th scope="row">Date</th><td>Friday, January 15, 2027</td></tr><tr><th scope="row">Time</th><td>Until midnight, Riverton time</td></tr><tr><th scope="row">Place</th><td>Online: <a href="/admissions/how-to-apply">how to apply</a></td></tr><tr><th scope="row">Office</th><td>Admissions, <a href="tel:+15555550100">(555) 555-0100</a></td></tr></tbody></table><p>Missed it? The regular deadline is <a href="/dates/regular-decision-deadline">March 1, 2027</a>.</p>'
                       format: fw_full
                   pb_content_title:
                     -

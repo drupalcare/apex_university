@@ -182,7 +182,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>This is the last day to apply for Fall 2027, and the deadline for the federal aid form. The application takes about 40 minutes and needs no test score. If you plan to ask for aid, send the aid form by the same day.</p><table><tbody><tr><th scope="row">Date</th><td>Monday, March 1, 2027</td></tr><tr><th scope="row">Time</th><td>Until 11:59 pm, Riverton time</td></tr><tr><th scope="row">Place</th><td>Online: how to apply</td></tr><tr><th scope="row">Office</th><td>Admissions, (555) 555-0100</td></tr></tbody></table><p><a href="/dates/priority-deadline">Applying for scholarships too? The priority deadline is January 15, 2027.</a></p>'
+                      value: '<p>This is the last day to apply for Fall 2027, and the deadline for the federal aid form. The application takes about 40 minutes and needs no test score. If you plan to ask for aid, send the aid form by the same day.</p><table><caption>Regular deadline date, time, place and office</caption><tbody><tr><th scope="row">Date</th><td>Monday, March 1, 2027</td></tr><tr><th scope="row">Time</th><td>Until 11:59 pm, Riverton time</td></tr><tr><th scope="row">Place</th><td>Online: how to apply</td></tr><tr><th scope="row">Office</th><td>Admissions, (555) 555-0100</td></tr></tbody></table><p><a href="/dates/priority-deadline">Applying for scholarships too? The priority deadline is January 15, 2027.</a></p>'
                       format: fw_full
                   pb_content_title:
                     -

@@ -20,7 +20,7 @@ default:
       value: 'Cascade Materials Laboratory'
   created:
     -
-      value: 1797227499
+      value: 1798177403
   promote:
     -
       value: false
@@ -161,7 +161,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>Bridges, pipes and roofs are made of materials that someone tested. The laboratory bends, heats, freezes and breaks samples until they fail, then writes down where and why. Undergraduates help run the test frames.</p><table><tbody><tr><th scope="row">Director</th><td>Dr. Ruth Calloway</td></tr><tr><th scope="row">Team</th><td>Eight undergraduates</td></tr><tr><th scope="row">Based in</th><td>College of Engineering and Computing</td></tr><tr><th scope="row">Focus</th><td>Metals, concrete and plastics under load, heat and cold</td></tr></tbody></table>'
+                      value: '<p>Bridges, pipes and roofs are made of materials that someone tested. The laboratory bends, heats, freezes and breaks samples until they fail, then writes down where and why. Undergraduates help run the test frames.</p><table><caption>Facts about the Cascade Materials Laboratory</caption><tbody><tr><th scope="row">Director</th><td>Dr. Ruth Calloway</td></tr><tr><th scope="row">Team</th><td>Eight undergraduates</td></tr><tr><th scope="row">Based in</th><td>College of Engineering and Computing</td></tr><tr><th scope="row">Focus</th><td>Metals, concrete and plastics under load, heat and cold</td></tr></tbody></table>'
                       format: fw_full
                   pb_content_title:
                     -

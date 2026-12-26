@@ -20,7 +20,7 @@ default:
       value: 'Center for Applied Machine Learning'
   created:
     -
-      value: 1797227499
+      value: 1798177403
   promote:
     -
       value: false
@@ -161,7 +161,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>A map of 41 towns, a season of river readings and a stack of test results all hide patterns. The center writes programs that look for them and shows what they found in plain pictures. Computing students work with the other centers'' teams.</p><table><tbody><tr><th scope="row">Director</th><td>Dr. Daniel Ferreira</td></tr><tr><th scope="row">Team</th><td>Seven undergraduates</td></tr><tr><th scope="row">Based in</th><td>College of Engineering and Computing</td></tr><tr><th scope="row">Focus</th><td>Patterns in maps, records and test results</td></tr></tbody></table>'
+                      value: '<p>A map of 41 towns, a season of river readings and a stack of test results all hide patterns. The center writes programs that look for them and shows what they found in plain pictures. Computing students work with the other centers'' teams.</p><table><caption>Facts about the Center for Applied Machine Learning</caption><tbody><tr><th scope="row">Director</th><td>Dr. Daniel Ferreira</td></tr><tr><th scope="row">Team</th><td>Seven undergraduates</td></tr><tr><th scope="row">Based in</th><td>College of Engineering and Computing</td></tr><tr><th scope="row">Focus</th><td>Patterns in maps, records and test results</td></tr></tbody></table>'
                       format: fw_full
                   pb_content_title:
                     -

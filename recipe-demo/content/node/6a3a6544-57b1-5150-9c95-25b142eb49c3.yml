@@ -22,7 +22,7 @@ default:
       value: 'Nursing (B.S.)'
   created:
     -
-      value: 1797227499
+      value: 1798177403
   promote:
     -
       value: false
@@ -184,7 +184,7 @@ default:
                       value: left
                   pb_content_title_tag:
                     -
-                      value: h3
+                      value: h2
                   pb_display_bg_opacity:
                     -
                       value: 100
@@ -248,7 +248,7 @@ default:
                       value: left
                   pb_content_title_tag:
                     -
-                      value: h3
+                      value: h2
                   pb_display_bg_opacity:
                     -
                       value: 100
@@ -312,7 +312,7 @@ default:
                       value: left
                   pb_content_title_tag:
                     -
-                      value: h3
+                      value: h2
                   pb_display_bg_opacity:
                     -
                       value: 100
@@ -376,7 +376,7 @@ default:
                       value: left
                   pb_content_title_tag:
                     -
-                      value: h3
+                      value: h2
                   pb_display_bg_opacity:
                     -
                       value: 100

@@ -20,7 +20,7 @@ default:
       value: 'Institute for Rural Health Policy'
   created:
     -
-      value: 1797227499
+      value: 1798177403
   promote:
     -
       value: false
@@ -161,7 +161,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>In a river town the nearest doctor can be an hour away. The institute studies that distance and which small changes help most, so towns and counties have plain facts when they decide. Nursing students help at screening clinics along the way.</p><table><tbody><tr><th scope="row">Director</th><td>Dr. Hannah Brandt</td></tr><tr><th scope="row">Team</th><td>Six undergraduates</td></tr><tr><th scope="row">Based in</th><td>College of Health Sciences and Nursing</td></tr><tr><th scope="row">Focus</th><td>Health care in small towns and farm country</td></tr></tbody></table>'
+                      value: '<p>In a river town the nearest doctor can be an hour away. The institute studies that distance and which small changes help most, so towns and counties have plain facts when they decide. Nursing students help at screening clinics along the way.</p><table><caption>Facts about the Institute for Rural Health Policy</caption><tbody><tr><th scope="row">Director</th><td>Dr. Hannah Brandt</td></tr><tr><th scope="row">Team</th><td>Six undergraduates</td></tr><tr><th scope="row">Based in</th><td>College of Health Sciences and Nursing</td></tr><tr><th scope="row">Focus</th><td>Health care in small towns and farm country</td></tr></tbody></table>'
                       format: fw_full
                   pb_content_title:
                     -

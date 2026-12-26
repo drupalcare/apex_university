@@ -18,7 +18,7 @@ default:
       value: Academics
   created:
     -
-      value: 1797227499
+      value: 1798177403
   promote:
     -
       value: false
@@ -119,7 +119,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<h3 id="subjects">Start with a subject</h3>'
+              value: '<h2 id="subjects">Start with a subject</h2>'
               format: fw_basic
           pb_display_bg_opacity:
             -

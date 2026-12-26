@@ -182,7 +182,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>If you expect to finish this term, check your degree with your advisor, then with the Office of the Registrar. The Registrar''s office has the details for graduates and for the guests who come with them.</p><table><tbody><tr><th scope="row">Date</th><td>Saturday, December 19, 2026</td></tr><tr><th scope="row">Time</th><td>Starts at 9:00 am. The Registrar sends each graduate the full schedule.</td></tr><tr><th scope="row">Place</th><td>The commencement lawn, on the Riverton campus</td></tr><tr><th scope="row">Office</th><td>Office of the Registrar, (555) 555-0140</td></tr></tbody></table><p><a href="/dates/early-action-decisions">The next day, Early Action decisions are released: December 20, 2026.</a></p>'
+                      value: '<p>If you expect to finish this term, check your degree with your advisor, then with the Office of the Registrar. The Registrar''s office has the details for graduates and for the guests who come with them.</p><table><caption>Winter commencement date, time, place and office</caption><tbody><tr><th scope="row">Date</th><td>Saturday, December 19, 2026</td></tr><tr><th scope="row">Time</th><td>Starts at 9:00 am. The Registrar sends each graduate the full schedule.</td></tr><tr><th scope="row">Place</th><td>The commencement lawn, on the Riverton campus</td></tr><tr><th scope="row">Office</th><td>Office of the Registrar, (555) 555-0140</td></tr></tbody></table><p><a href="/dates/early-action-decisions">The next day, Early Action decisions are released: December 20, 2026.</a></p>'
                       format: fw_full
                   pb_content_title:
                     -

@@ -20,7 +20,7 @@ default:
       value: 'Center for Water and Climate Resilience'
   created:
     -
-      value: 1797227499
+      value: 1798177403
   promote:
     -
       value: false
@@ -161,7 +161,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>Every town on the Cascade drinks from the same river. In a dry year, some run short weeks before others. The center measures the whole river, so each town can see its risk and plan ahead.</p><table><tbody><tr><th scope="row">Director</th><td>Dr. Naomi Whitfield</td></tr><tr><th scope="row">Team</th><td>Eleven undergraduates</td></tr><tr><th scope="row">Based in</th><td><a href="/academics/colleges">College of Agriculture and Environmental Science</a></td></tr><tr><th scope="row">Focus</th><td>Rivers, drought and town water</td></tr></tbody></table>'
+                      value: '<p>Every town on the Cascade drinks from the same river. In a dry year, some run short weeks before others. The center measures the whole river, so each town can see its risk and plan ahead.</p><table><caption>Facts about the Center for Water and Climate Resilience</caption><tbody><tr><th scope="row">Director</th><td>Dr. Naomi Whitfield</td></tr><tr><th scope="row">Team</th><td>Eleven undergraduates</td></tr><tr><th scope="row">Based in</th><td><a href="/academics/colleges">College of Agriculture and Environmental Science</a></td></tr><tr><th scope="row">Focus</th><td>Rivers, drought and town water</td></tr></tbody></table>'
                       format: fw_full
                   pb_content_title:
                     -

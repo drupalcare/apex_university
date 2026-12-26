@@ -19,7 +19,7 @@ default:
       value: 'Fall classes begin'
   created:
     -
-      value: 1797227499
+      value: 1798177403
   promote:
     -
       value: false
@@ -182,7 +182,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>The first day of teaching for the Fall 2027 term. Look up your classes before the day, and check the room. If a class looks wrong on your schedule, speak to your advisor first. New students can ask the front desk where to go.</p><table><tbody><tr><th scope="row">Date</th><td>Monday, August 23, 2027</td></tr><tr><th scope="row">Time</th><td>The first class period starts at 9:00 am. Your own schedule may differ.</td></tr><tr><th scope="row">Place</th><td>On campus, in Riverton</td></tr><tr><th scope="row">Office</th><td>Office of the Registrar, (555) 555-0140</td></tr></tbody></table><p><a href="/admissions/how-to-apply">Not a student yet? Read how to apply.</a></p>'
+                      value: '<p>The first day of teaching for the Fall 2027 term. Look up your classes before the day, and check the room. If a class looks wrong on your schedule, speak to your advisor first. New students can ask the front desk where to go.</p><table><caption>Fall class start date, time, place and office</caption><tbody><tr><th scope="row">Date</th><td>Monday, August 23, 2027</td></tr><tr><th scope="row">Time</th><td>The first class period starts at 9:00 am. Your own schedule may differ.</td></tr><tr><th scope="row">Place</th><td>On campus, in Riverton</td></tr><tr><th scope="row">Office</th><td>Office of the Registrar, (555) 555-0140</td></tr></tbody></table><p><a href="/admissions/how-to-apply">Not a student yet? Read how to apply.</a></p>'
                       format: fw_full
                   pb_content_title:
                     -
