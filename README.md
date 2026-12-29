@@ -62,6 +62,34 @@ The theme's settings are at `/admin/appearance/settings/apex_university`. Most
 of them are provided by the APEX modules that APEX Theme depends on. If the
 module that owns a setting is not enabled, the control does not appear.
 
+## Build a new site from a recipe
+
+APEX University ships two Drupal recipes in the theme folder. Use them on a new site
+only: both check the site's configuration strictly and stop when it differs,
+so they do not suit a site that already has its own content types and
+settings. On an existing site, follow the Install steps above.
+
+- `recipe` installs the modules, content types, views, block placements and
+  theme settings of the APEX University demo site and sets APEX University as the default
+  theme. It adds no content. Choose it to build your own site on the same
+  structure.
+- `recipe-demo` applies `recipe`, then adds the demo site's pages, menu links, blocks, taxonomy terms and sample images.
+  Choose it to explore a full copy of the demo site, then replace the content
+  with your own.
+
+To apply one:
+
+1. Install Drupal with the Minimal profile.
+2. Add the theme with Composer, as in Install step 1. Composer also fetches
+   every module the recipes use.
+3. From the project root, apply the recipe:
+
+   ```
+   drush recipe:apply web/themes/contrib/apex_university/recipe-demo
+   ```
+
+   Use `recipe` in place of `recipe-demo` for the structure without content.
+
 ## Contributing and security
 
 See `CONTRIBUTING.md` and `SECURITY.md` in this folder.
