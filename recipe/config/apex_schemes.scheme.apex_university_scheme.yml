@@ -2,7 +2,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: apex_university_scheme
-label: apex_university_scheme
+label: 'APEX University'
 description: ''
 weight: 0
 created: 1797227625
