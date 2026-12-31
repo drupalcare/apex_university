@@ -19,7 +19,7 @@ provider: null
 plugin: apex_social_icons
 settings:
   id: apex_social_icons
-  label: 'Made by Flash Web Center'
+  label: 'Follow us'
   label_display: visible
   provider: apex_social
   social__links:
@@ -108,31 +108,6 @@ settings:
       url: contact@example.com
       weight: 16
       enabled: false
-    0:
-      platform: linkedin
-      url: 'https://www.linkedin.com/company/flash-web-center'
-      weight: 0
-      enabled: true
-    1:
-      platform: facebook
-      url: 'https://www.facebook.com/flashwebcenter'
-      weight: 1
-      enabled: true
-    2:
-      platform: youtube
-      url: 'https://www.youtube.com/user/flashwebcenter'
-      weight: 2
-      enabled: true
-    3:
-      platform: instagram
-      url: 'https://www.instagram.com/flashwebcenter'
-      weight: 3
-      enabled: true
-    4:
-      platform: twitter
-      url: 'https://x.com/flashwebcenter'
-      weight: 4
-      enabled: true
   social__size: large
   social__color_mode: custom
   social__custom_color: '#ffffff'

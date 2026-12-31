@@ -201,7 +201,9 @@ default:
                             -
                               uri: 'https://flashwebcenter.com/'
                               title: 'Flash Web Center'
-                              options: {  }
+                              options:
+                                attributes:
+                                  rel: nofollow
                           pb_display_css_classes:
                             -
                               value: hx-it-content-about-design-prose-design-i1-i2
@@ -417,7 +419,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h2 id="yours">Make it yours</h2><p>The theme is free on <a href="https://www.drupal.org/project/apex_university">Drupal.org</a>. Change the colors, swap the logo, keep the patterns you like and leave the rest. If you would rather have someone build it with you, <a href="https://flashwebcenter.com/">Flash Web Center</a> makes Drupal sites like this one.</p>'
+                      value: '<h2 id="yours">Make it yours</h2><p>The theme is free on <a href="https://www.drupal.org/project/apex_university">Drupal.org</a>. Change the colors, swap the logo, keep the patterns you like and leave the rest. If you would rather have someone build it with you, <a href="https://flashwebcenter.com/" rel="nofollow">Flash Web Center</a> makes Drupal sites like this one.</p>'
                       format: fw_basic
                   pb_display_bg_opacity:
                     -

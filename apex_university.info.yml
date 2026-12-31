@@ -3,7 +3,7 @@ type: theme
 description: 'Sub-theme of APEX Theme for universities and colleges. <a href="https://docs.flashwebcenter.com/apex-university">Documentation</a>, <a href="https://university.flashwebcenter.com">Live demo</a>'
 package: APEX
 base theme: apex_theme
-core_version_requirement: ^11.3 || ^12
+core_version_requirement: ^11.5 || ^12
 # This theme has no .theme file. The PHP it relies on lives in the apex module.
 dependencies:
   - apex:apex_subtheme_helper

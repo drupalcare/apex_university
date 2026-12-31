@@ -30,6 +30,82 @@ install:
 config:
   strict: true
   actions:
+    block.block.apex_university_page_title:
+      setProperties:
+        visibility:
+          request_path:
+            id: request_path
+            negate: true
+            pages: |-
+              <front>
+              /about
+              /about-this-design
+              /academics
+              /academics/colleges
+              /academics/programs
+              /academics/programs/biology-bs
+              /academics/programs/computer-science-bs
+              /academics/programs/elementary-education-bsed
+              /academics/programs/nursing-bs
+              /academics/programs/public-administration-ma
+              /academics/programs/welding-technology-certificate
+              /admissions
+              /admissions/cost-and-aid
+              /admissions/how-to-apply
+              /alumni
+              /contact
+              /dates
+              /dates/early-action-decisions
+              /dates/fall-classes-begin
+              /dates/fall-final-exams
+              /dates/priority-deadline
+              /dates/regular-decision-deadline
+              /dates/spring-classes-begin
+              /dates/winter-commencement
+              /help
+              /news
+              /news/first-day-of-spring
+              /news/nursing-rural-clinics
+              /news/student-union-reopens
+              /news/tuition-2026-27
+              /research
+              /research/centers/applied-machine-learning
+              /research/centers/cascade-materials
+              /research/centers/rural-health-policy
+              /research/centers/water-and-climate
+              /search
+              /sitemap
+              /student-life
+              /user/login
+              /visit
+    metatag.metatag_defaults.front:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.title: 'Drupal University Theme Demo | APEX University'
+    metatag.metatag_defaults.global:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.description: 'APEX University: an introduction to the site, its pages and how to get in touch.'
+        tags.og_image: '[site:url]themes/contrib/apex_university/images/social-card.png'
+        tags.twitter_cards_image: '[site:url]themes/contrib/apex_university/images/social-card.png'
+    simple_sitemap.bundle_settings.default.node.apex_article:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_event:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_faq:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_landing_page:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_service:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.pb_content:
+      simpleConfigUpdate:
+        index: false
     views.view.apex_vl_article:
       setProperties:
         display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Article (card layout) on the APEX University site: browse the full list and open any entry to read it in full.'
